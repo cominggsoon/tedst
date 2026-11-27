@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Conoce al equipo médico de Numen Medical Clinic. Medicina estética de precisión con un enfoque humano y personalizado.">
+  <title>Equipo — Numen Medical Clinic</title>
+  <link rel="icon" type="image/png" href="img/logos/monograma.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/main.css">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-9DQ3HTP6N4"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-9DQ3HTP6N4');</script>
+  <style>
+  /* ── EQUIPO ───────────────────────── */
+
+  /* Intro filosofía */
+  .philosophy {
+    padding: 6rem 0;
+    background: var(--cream);
+  }
+  .philosophy__inner {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 6rem; align-items: center;
+  }
+  .philosophy__quote {
+    font-size: clamp(1.3rem, 2.5vw, 2rem);
+    font-weight: 300; line-height: 1.5; letter-spacing: 0.03em;
+    color: var(--text);
+  }
+  .philosophy__quote em { font-style: italic; color: var(--wine); }
+  .philosophy__text p {
+    font-size: 0.85rem; line-height: 1.9; color: var(--muted); margin-bottom: 1.2rem;
+  }
+
+  /* Team grid */
+  .team { padding: 6rem 0; background: var(--white); }
+  .team__grid {
+    display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 3rem; margin-top: 3rem;
+  }
+  .member {
+    display: flex; flex-direction: column;
+  }
+  .member__photo {
+    aspect-ratio: 3/4; background: var(--stone);
+    overflow: hidden; position: relative; margin-bottom: 1.5rem;
+  }
+  .member__photo img {
+    width: 100%; height: 100%; object-fit: cover; object-position: top;
+    transition: transform 0.6s var(--ease);
+  }
+  .member:hover .member__photo img { transform: scale(1.03); }
+  .member__photo-placeholder {
+    width: 100%; height: 100%;
+    display: flex; align-items: center; justify-content: center;
+    color: var(--muted); font-size: 0.6rem; letter-spacing: 0.2em;
+    text-transform: uppercase;
+  }
+  .member__label { margin-bottom: 0.4rem; }
+  .member__name {
+    font-size: 1.1rem; font-weight: 400; letter-spacing: 0.05em;
+    margin-bottom: 0.4rem;
+  }
+  .member__role {
+    font-size: 0.72rem; letter-spacing: 0.15em; text-transform: uppercase;
+    color: var(--wine); font-weight: 500; margin-bottom: 1rem;
+  }
+  .member__bio {
+    font-size: 0.8rem; line-height: 1.8; color: var(--muted);
+  }
+  .member__creds {
+    margin-top: 1.2rem; display: flex; flex-direction: column; gap: 0.4rem;
+  }
+  .member__cred {
+    font-size: 0.68rem; color: var(--muted); display: flex; gap: 0.5rem; align-items: baseline;
+  }
+  .member__cred::before { content: '—'; color: var(--wine); flex-shrink: 0; }
+
+  /* Valores */
+  .values { padding: 6rem 0; background: var(--black); color: #fff; }
+  .values__grid {
+    display: grid; grid-template-columns: repeat(4, 1fr); gap: 2rem; margin-top: 3rem;
+  }
+  .value {
+    padding: 2rem 0; border-top: 1px solid rgba(255,255,255,0.1);
+  }
+  .value__num {
+    font-family: 'Bebas Neue', sans-serif; font-size: 2rem;
+    color: var(--wine); margin-bottom: 1rem; display: block;
+  }
+  .value__title {
+    font-size: 0.75rem; letter-spacing: 0.15em; text-transform: uppercase;
+    font-weight: 500; margin-bottom: 0.8rem;
+  }
+  .value__text { font-size: 0.78rem; opacity: 0.4; line-height: 1.8; }
+
+  /* Strip clínica */
+  .clinic-strip {
+    display: grid; grid-template-columns: 1fr 1fr; min-height: 500px;
+  }
+  .clinic-strip__img {
+    overflow: hidden;
+  }
+  .clinic-strip__img img {
+    width: 100%; height: 100%; object-fit: cover;
+    display: block; transition: transform 0.6s var(--ease);
+  }
+  .clinic-strip__img:hover img { transform: scale(1.03); }
+  .clinic-strip__text {
+    background: var(--wine); padding: 5rem 4rem;
+    display: flex; flex-direction: column; justify-content: center;
+    color: #fff;
+  }
+  .clinic-strip__text .h-section { color: #fff; margin: 1rem 0; }
+  .clinic-strip__text p { font-size: 0.82rem; line-height: 1.9; opacity: 0.65; margin-bottom: 2rem; }
+
+  @media (max-width: 1024px) {
+    .values__grid { grid-template-columns: 1fr 1fr; }
+    .philosophy__inner { gap: 3rem; }
+  }
+  @media (max-width: 768px) {
+    .philosophy__inner { grid-template-columns: 1fr; }
+    .team__grid { grid-template-columns: 1fr; }
+    .clinic-strip { grid-template-columns: 1fr; }
+    .clinic-strip__img { min-height: 300px; }
+    .clinic-strip__text { padding: 3rem 2rem; }
+    .values__grid { grid-template-columns: 1fr 1fr; }
+  }
+  @media (max-width: 480px) {
+    .values__grid { grid-template-columns: 1fr; }
+  }
+  </style>
+</head>
+<body>
+
+<!-- NAV -->
+<header class="nav nav--light" id="nav">
+  <div class="nav__inner">
+    <a href="index.html" class="nav__logo">
+      <img src="img/logos/logo-negro.png" alt="Numen"
+           onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+      <span class="nav__logo-fb" style="display:none">NUMEN</span>
+    </a>
+    <nav class="nav__links">
+      <a href="tratamientos.html" class="nav__link" data-page="tratamientos.html">Tratamientos</a>
+      <a href="equipo.html"       class="nav__link" data-page="equipo.html">Equipo</a>
+      <a href="formaciones.html"  class="nav__link" data-page="formaciones.html">Formaciones</a>
+      <a href="regala.html"       class="nav__link" data-page="regala.html">Regala Numen</a>
+      <a href="contacto.html"     class="nav__link" data-page="contacto.html">Contacto</a>
+    </nav>
+    <div class="nav__right">
+      <a href="https://www.instagram.com/numen.clinic" target="_blank" rel="noopener" class="nav__ig" aria-label="Instagram">
+        <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+      </a>
+      <a href="contacto.html" class="btn btn--wine nav__cta">Pedir cita</a>
+    </div>
+    <button class="nav__burger" id="nav-burger" aria-label="Menú">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<div class="nav__mobile" id="nav-mobile">
+  <span class="nav__mobile-close" id="nav-mobile-close">✕</span>
+  <a href="tratamientos.html" class="nav__link">Tratamientos</a>
+  <a href="equipo.html"       class="nav__link">Equipo</a>
+  <a href="formaciones.html"  class="nav__link">Formaciones</a>
+  <a href="regala.html"       class="nav__link">Regala Numen</a>
+  <a href="contacto.html"     class="nav__link">Contacto</a>
+  <a href="contacto.html" class="btn btn--wine">Pedir cita</a>
+</div>
+
+<!-- PAGE HERO -->
+<section class="page-hero">
+  <div class="page-hero__bg" style="background-image:url('img/clinic/logo-pared.jpg')"></div>
+  <div class="container">
+    <div class="page-hero__content">
+      <span class="label page-hero__label">Numen Medical Clinic</span>
+      <h1 class="h-display page-hero__title">Conócenos</h1>
+      <p class="page-hero__sub">El equipo detrás de cada tratamiento</p>
+    </div>
+  </div>
+</section>
+
+<!-- FILOSOFÍA -->
+<section class="philosophy">
+  <div class="container">
+    <div class="philosophy__inner">
+      <div class="philosophy__quote reveal">
+        "La medicina estética no cambia quién eres.<br>
+        <em>Te devuelve cómo te sientes.</em>"
+      </div>
+      <div class="philosophy__text reveal d1">
+        <span class="label" style="display:block;margin-bottom:1rem">Nuestra filosofía</span>
+        <p>En Numen creemos que la medicina estética bien entendida no tiene que ver con la perfección. Tiene que ver con el bienestar, con sentirte reconocible en el espejo, con recuperar esa versión de ti que se te escapa con el paso del tiempo.</p>
+        <p>Por eso cada tratamiento comienza con escucha. Nunca proponemos sin conocer. Nunca actuamos sin que tú lo comprendas y lo elijas.</p>
+        <p>Combinamos la exigencia de la medicina con la calidez de un espacio que apetece visitar. Porque cuidarse debería sentirse bien desde el primer momento.</p>
+        <div class="divider"></div>
+        <a href="contacto.html" class="btn btn--outline">Primera valoración gratuita</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EQUIPO -->
+<section class="team">
+  <div class="container">
+    <div class="reveal">
+      <span class="label">Quiénes somos</span>
+      <h2 class="h-section" style="margin-top:0.8rem;max-width:500px">El equipo médico de Numen</h2>
+    </div>
+    <div class="team__grid">
+
+      <!-- MÉDICO 1 — placeholder, listo para foto -->
+      <div class="member reveal">
+        <div class="member__photo">
+          <!-- Reemplaza con: <img src="img/equipo/doctora.jpg" alt="Dra. [Nombre]"> -->
+          <div class="member__photo-placeholder">
+            Foto próximamente
+          </div>
+        </div>
+        <span class="label member__label">Fundadora &amp; Directora Médica</span>
+        <h3 class="member__name">Dra. [Nombre Apellido]</h3>
+        <div class="member__role">Médico Especialista en Estética</div>
+        <p class="member__bio">
+          Médico con formación en medicina estética avanzada y un enfoque centrado en la naturalidad y el bien-aging. Apasionada por los resultados que se notan pero no se ven, que mejoran sin cambiar.
+        </p>
+        <div class="member__creds">
+          <span class="member__cred">Licenciada en Medicina y Cirugía</span>
+          <span class="member__cred">Máster en Medicina Estética</span>
+          <span class="member__cred">Formación avanzada en técnicas inyectables</span>
+          <span class="member__cred">Miembro de la SEME</span>
+        </div>
+      </div>
+
+      <!-- SLOT para segundo miembro del equipo -->
+      <div class="member reveal d1">
+        <div class="member__photo">
+          <div class="member__photo-placeholder">
+            Foto próximamente
+          </div>
+        </div>
+        <span class="label member__label">Equipo Numen</span>
+        <h3 class="member__name">[Nombre Apellido]</h3>
+        <div class="member__role">[Especialidad / Rol]</div>
+        <p class="member__bio">
+          Espacio reservado para el resto del equipo. Añade aquí a las personas que forman parte de Numen.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- VALORES -->
+<section class="values">
+  <div class="container">
+    <div class="reveal">
+      <span class="label" style="color:rgba(255,255,255,0.3)">Lo que nos define</span>
+      <h2 class="h-section" style="color:#fff;margin-top:0.8rem">Nuestros valores</h2>
+    </div>
+    <div class="values__grid">
+      <div class="value reveal">
+        <span class="value__num">01</span>
+        <div class="value__title">Medicina primero</div>
+        <p class="value__text">Somos médicos antes que estetas. Cada decisión parte del conocimiento clínico y del respeto por tu salud.</p>
+      </div>
+      <div class="value reveal d1">
+        <span class="value__num">02</span>
+        <div class="value__title">Naturalidad</div>
+        <p class="value__text">Buscamos resultados que mejoren sin alterar. Que se noten en cómo te sientes, no en que pareces otra persona.</p>
+      </div>
+      <div class="value reveal d2">
+        <span class="value__num">03</span>
+        <div class="value__title">Personalización</div>
+        <p class="value__text">No hay protocolos fijos. Cada plan se diseña para ti, tu anatomía, tu estilo de vida y tus objetivos.</p>
+      </div>
+      <div class="value reveal d3">
+        <span class="value__num">04</span>
+        <div class="value__title">Espacio y experiencia</div>
+        <p class="value__text">Cuidamos cada detalle del entorno porque la experiencia forma parte del tratamiento. Numen es un lugar en el que apetece estar.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STRIP CLÍNICA -->
+<div class="clinic-strip">
+  <div class="clinic-strip__img">
+    <img src="img/clinic/lavabo.jpg" alt="Espacio Numen Medical Clinic">
+  </div>
+  <div class="clinic-strip__text">
+    <span class="label" style="color:rgba(255,255,255,0.3)">Tu primera visita</span>
+    <h2 class="h-section">Empieza con una valoración gratuita</h2>
+    <p>Sin compromiso. Cuéntanos tus objetivos y te explicamos qué puede hacer Numen por ti. La primera cita es nuestra forma de conocernos.</p>
+    <a href="contacto.html" class="btn btn--outline-white">Reservar ahora</a>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer__inner">
+      <div>
+        <img src="img/logos/logo-blanco.png" alt="Numen" class="footer__brand-logo" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+        <span class="footer__brand-logo-fb" style="display:none">NUMEN</span>
+        <p class="footer__tagline">Medicina estética y wellness premium.<br>Valdemoro, Madrid.</p>
+      </div>
+      <div>
+        <span class="footer__col-title">Clínica</span>
+        <nav class="footer__links">
+          <a href="tratamientos.html" class="footer__link">Tratamientos</a>
+          <a href="equipo.html"       class="footer__link">Equipo</a>
+          <a href="formaciones.html"  class="footer__link">Formaciones</a>
+          <a href="regala.html"       class="footer__link">Regala Numen</a>
+        </nav>
+      </div>
+      <div>
+        <span class="footer__col-title">Contacto</span>
+        <div class="footer__links">
+          <a href="contacto.html" class="footer__link">Pedir cita</a>
+          <span class="footer__link">Calle Narváez 6, Valdemoro</span>
+          <a href="https://www.instagram.com/numen.clinic" target="_blank" rel="noopener" class="footer__link">@numen.clinic</a>
+        </div>
+      </div>
+      <div>
+        <span class="footer__col-title">Legal</span>
+        <div class="footer__links">
+          <a href="#" class="footer__link">Aviso legal</a>
+          <a href="#" class="footer__link">Privacidad</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span class="footer__copy">© 2026 Numen Medical Clinic · Todos los derechos reservados</span>
+      <span class="footer__wine-mark" aria-hidden="true"></span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

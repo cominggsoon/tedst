@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Catálogo completo de tratamientos de medicina estética en Numen Medical Clinic, Valdemoro. Rellenos, HIFU, IPL, bienestar y más.">
+  <title>Tratamientos — Numen Medical Clinic</title>
+  <link rel="icon" type="image/png" href="img/logos/monograma.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/main.css">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-9DQ3HTP6N4"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-9DQ3HTP6N4');</script>
+  <style>
+  /* ── TRATAMIENTOS ───────────────────── */
+  .treats-nav {
+    position: sticky; top: var(--nav-h); z-index: 50;
+    background: var(--white); border-bottom: 1px solid var(--stone);
+    overflow-x: auto; -webkit-overflow-scrolling: touch;
+  }
+  .treats-nav::-webkit-scrollbar { display: none; }
+  .treats-nav__inner {
+    display: flex; gap: 0; max-width: var(--container); margin: 0 auto; padding: 0 2rem;
+  }
+  .treats-nav__btn {
+    flex-shrink: 0;
+    padding: 1rem 1.5rem;
+    font-size: 0.58rem; letter-spacing: 0.22em; text-transform: uppercase; font-weight: 500;
+    color: var(--muted); border-bottom: 2px solid transparent;
+    transition: all 0.2s; white-space: nowrap; cursor: pointer;
+  }
+  .treats-nav__btn:hover, .treats-nav__btn.active {
+    color: var(--wine); border-bottom-color: var(--wine);
+  }
+
+  /* Categoría */
+  .cat-section { padding: 4rem 0 2rem; }
+  .cat-section:first-of-type { padding-top: 2rem; }
+  .cat-header {
+    display: flex; align-items: baseline; gap: 2rem;
+    margin-bottom: 2.5rem; padding-bottom: 1rem;
+    border-bottom: 1px solid var(--stone);
+  }
+  .cat-header__num {
+    font-family: 'Bebas Neue', sans-serif; font-size: 3rem;
+    color: var(--stone); line-height: 1; flex-shrink: 0;
+  }
+  .cat-header__info {}
+  .cat-header__title {
+    font-size: clamp(1.1rem, 2vw, 1.5rem); font-weight: 300;
+    letter-spacing: 0.08em; margin-bottom: 0.4rem;
+  }
+  .cat-header__desc { font-size: 0.78rem; color: var(--muted); line-height: 1.6; }
+
+  /* Grid de tratamientos */
+  .treats-grid {
+    display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 1px; background: var(--stone);
+    margin-bottom: 1px;
+  }
+  .treat {
+    background: var(--white); padding: 1.8rem 1.6rem;
+    transition: background 0.25s var(--ease);
+    position: relative;
+  }
+  .treat:hover { background: var(--cream); }
+  .treat__name {
+    font-size: 0.75rem; letter-spacing: 0.1em; text-transform: uppercase;
+    font-weight: 500; color: var(--text); margin-bottom: 0.5rem; line-height: 1.4;
+  }
+  .treat__desc { font-size: 0.75rem; color: var(--muted); line-height: 1.6; }
+  .treat__tag {
+    display: inline-block; margin-top: 0.8rem;
+    font-size: 0.52rem; letter-spacing: 0.18em; text-transform: uppercase;
+    color: var(--wine); font-weight: 500;
+  }
+
+  /* Tarjeta especial — valoración gratuita */
+  .treat--featured {
+    background: var(--wine); color: #fff;
+  }
+  .treat--featured:hover { background: var(--wine-l); }
+  .treat--featured .treat__name { color: #fff; }
+  .treat--featured .treat__desc { color: rgba(255,255,255,0.65); }
+  .treat--featured .treat__tag { color: rgba(255,255,255,0.7); }
+
+  /* CTA sección */
+  .treats-cta {
+    text-align: center; padding: 4rem 0;
+    background: var(--black); color: #fff; margin-top: 4rem;
+  }
+  .treats-cta h2 { color: #fff; margin: 0.8rem 0 0.5rem; }
+  .treats-cta p { opacity: 0.4; font-size: 0.82rem; margin-bottom: 2rem; }
+
+  @media (max-width: 768px) {
+    .treats-grid { grid-template-columns: 1fr 1fr; }
+    .cat-header { gap: 1rem; }
+    .cat-header__num { font-size: 2rem; }
+  }
+  @media (max-width: 480px) {
+    .treats-grid { grid-template-columns: 1fr; }
+  }
+  </style>
+</head>
+<body>
+
+<!-- NAV (light) -->
+<header class="nav nav--light" id="nav">
+  <div class="nav__inner">
+    <a href="index.html" class="nav__logo">
+      <img src="img/logos/logo-negro.png" alt="Numen"
+           onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+      <span class="nav__logo-fb" style="display:none">NUMEN</span>
+    </a>
+    <nav class="nav__links">
+      <a href="tratamientos.html" class="nav__link" data-page="tratamientos.html">Tratamientos</a>
+      <a href="equipo.html"       class="nav__link" data-page="equipo.html">Equipo</a>
+      <a href="formaciones.html"  class="nav__link" data-page="formaciones.html">Formaciones</a>
+      <a href="regala.html"       class="nav__link" data-page="regala.html">Regala Numen</a>
+      <a href="contacto.html"     class="nav__link" data-page="contacto.html">Contacto</a>
+    </nav>
+    <div class="nav__right">
+      <a href="https://www.instagram.com/numen.clinic" target="_blank" rel="noopener" class="nav__ig" aria-label="Instagram">
+        <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+      </a>
+      <a href="contacto.html" class="btn btn--wine nav__cta">Pedir cita</a>
+    </div>
+    <button class="nav__burger" id="nav-burger" aria-label="Menú">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<div class="nav__mobile" id="nav-mobile">
+  <span class="nav__mobile-close" id="nav-mobile-close">✕</span>
+  <a href="tratamientos.html" class="nav__link">Tratamientos</a>
+  <a href="equipo.html"       class="nav__link">Equipo</a>
+  <a href="formaciones.html"  class="nav__link">Formaciones</a>
+  <a href="regala.html"       class="nav__link">Regala Numen</a>
+  <a href="contacto.html"     class="nav__link">Contacto</a>
+  <a href="contacto.html" class="btn btn--wine">Pedir cita</a>
+</div>
+
+<!-- PAGE HERO -->
+<section class="page-hero">
+  <div class="page-hero__bg" style="background-image:url('img/clinic/sala-nm.jpg')"></div>
+  <div class="container">
+    <div class="page-hero__content">
+      <span class="label page-hero__label">Numen Medical Clinic</span>
+      <h1 class="h-display page-hero__title">Tratamientos</h1>
+      <p class="page-hero__sub">Medicina estética avanzada · Wellness · Well-aging</p>
+    </div>
+  </div>
+</section>
+
+<!-- NAV CATEGORÍAS (sticky) -->
+<nav class="treats-nav" aria-label="Categorías de tratamientos">
+  <div class="treats-nav__inner">
+    <button class="treats-nav__btn active" data-target="valoracion">Primera Valoración</button>
+    <button class="treats-nav__btn" data-target="labios">Labios</button>
+    <button class="treats-nav__btn" data-target="facial">Facial & Volumen</button>
+    <button class="treats-nav__btn" data-target="regeneracion">Regeneración</button>
+    <button class="treats-nav__btn" data-target="piel">Piel & Manchas</button>
+    <button class="treats-nav__btn" data-target="tecnologia">Tecnología</button>
+    <button class="treats-nav__btn" data-target="corporal">Corporal</button>
+    <button class="treats-nav__btn" data-target="wellness">Wellness</button>
+  </div>
+</nav>
+
+<!-- CONTENIDO -->
+<main style="padding-bottom:0">
+  <div class="container">
+
+    <!-- PRIMERA VALORACIÓN -->
+    <div class="cat-section" id="valoracion">
+      <div class="cat-header reveal">
+        <span class="cat-header__num">★</span>
+        <div class="cat-header__info">
+          <h2 class="cat-header__title">Primera Valoración — Gratuita</h2>
+          <p class="cat-header__desc">El primer paso es escucharte. Sin compromiso, sin presión. Te contamos qué puede hacer Numen por ti.</p>
+        </div>
+      </div>
+      <div class="treats-grid">
+        <div class="treat treat--featured reveal">
+          <div class="treat__name">Primera Valoración Médica</div>
+          <div class="treat__desc">Consulta personalizada con nuestra médico. Analizamos tu piel, escuchamos tus objetivos y diseñamos un plan a tu medida.</div>
+          <span class="treat__tag">Completamente gratuita →</span>
+        </div>
+        <div class="treat reveal d1">
+          <div class="treat__name">Asesoría Skin Care Personalizada</div>
+          <div class="treat__desc">Revisión de tu rutina actual y recomendaciones de productos y activos según tu tipo de piel y objetivos.</div>
+        </div>
+        <div class="treat reveal d2">
+          <div class="treat__name">Consulta Cosmetología Online</div>
+          <div class="treat__desc">Asesoramiento dermocosmético en formato online, cómodo y accesible desde donde estés.</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- LABIOS -->
+    <div class="cat-section" id="labios">
+      <div class="cat-header reveal">
+        <span class="cat-header__num">01</span>
+        <div class="cat-header__info">
+          <h2 class="cat-header__title">Labios</h2>
+          <p class="cat-header__desc">Hidratación, volumen, definición y armonía labial con ácido hialurónico de alta calidad.</p>
+        </div>
+      </div>
+      <div class="treats-grid">
+        <div class="treat reveal"><div class="treat__name">Hidratación Labios</div><div class="treat__desc">Hidratación profunda con ácido hialurónico de baja densidad para labios suaves y naturales.</div></div>
+        <div class="treat reveal d1"><div class="treat__name">Aumento Labios</div><div class="treat__desc">Volumen y definición natural adaptado a tu anatomía facial. Resultado inmediato.</div></div>
+        <div class="treat reveal d2"><div class="treat__name">½ Vial Labios</div><div class="treat__desc">Resultado sutil y natural para quienes buscan una mejora discreta.</div></div>
+        <div class="treat reveal d3"><div class="treat__name">Segundo Vial Labios</div><div class="treat__desc">Para resultados de mayor volumen o retoque de tratamiento previo.</div></div>
+        <div class="treat reveal"><div class="treat__name">Labios + Código de Barras</div><div class="treat__desc">Tratamiento combinado para arrugas periorales y definición del contorno labial.</div></div>
+        <div class="treat reveal d1"><div class="treat__name">Retirada de Relleno</div><div class="treat__desc">Disolución segura de ácido hialurónico con hialuronidasa en caso de no estar satisfecha con el resultado.</div></div>
+      </div>
+    </div>
+
+    <!-- FACIAL & VOLUMEN -->
+    <div class="cat-section" id="facial">
+      <div class="cat-header reveal">
+        <span class="cat-header__num">02</span>
+        <div class="cat-header__info">
+          <h2 class="cat-header__title">Facial & Volumen</h2>
+          <p class="cat-header__desc">Rellenos, neuromoduladores y técnicas avanzadas para una armonización facial natural.</p>
+        </div>
+      </div>
+      <div class="treats-grid">
+        <div class="treat reveal"><div class="treat__name">Pómulos 1 Vial</div><div class="treat__desc">Restauración o realce del volumen malar para un rostro más definido y juvenil.</div></div>
+        <div class="treat reveal d1"><div class="treat__name">Marioneta</div><div class="treat__desc">Corrección de los surcos de marioneta que aportan un aspecto cansado o triste.</div></div>
+        <div class="treat reveal d2"><div class="treat__name">Surcos Nasogenianos</div><div class="treat__desc">Relleno de los pliegues nasolabiales para un aspecto más descansado y fresco.</div></div>
+        <div class="treat reveal"><div class="treat__name">Ojeras con AH</div><div class="treat__desc">Atenuación de ojeras hundidas o coloreadas mediante ácido hialurónico en el valle lacrimal.</div></div>
+        <div class="treat reveal d1"><div class="treat__name">Fosa Temporal</div><div class="treat__desc">Relleno de la depresión temporal para un rostro más equilibrado y rejuvenecido.</div></div>
+        <div class="treat reveal d2"><div class="treat__name">Rinomodelación</div><div class="treat__desc">Corrección sin cirugía de irregularidades nasales para una nariz más armónica.</div></div>
+        <div class="treat reveal"><div class="treat__name">Mentón</div><div class="treat__desc">Proyección y definición del mentón para equilibrar el perfil facial.</div></div>
+        <div class="treat reveal d1"><div class="treat__name">Mentón 2 Viales</div><div class="treat__desc">Mayor proyección y corrección para casos que requieren mayor volumen.</div></div>
+        <div class="treat reveal d2"><div class="treat__name">Mandíbula 2 Viales</div><div class="treat__desc">Definición mandibular para un óvalo facial más marcado.</div></div>
+        <div class="treat reveal"><div class="treat__name">Mandíbula 3 Viales</div><div class="treat__desc">Tratamiento de mayor cobertura para mandíbulas que requieren más definición.</div></div>
+        <div class="treat reveal d1"><div class="treat__name">Mandíbula 4 Viales</div><div class="treat__desc">Plan completo de armonización mandibular para una transformación notable.</div></div>
+        <div class="treat reveal d2"><div class="treat__name">Neuromoduladores Facial</div><div class="treat__desc">Toxina botulínica para suavizar arrugas de expresión de forma natural y controlada.</div></div>
+        <div class="treat reveal"><div class="treat__name">Bruxismo</div><div class="treat__desc">Infiltración del masetero para aliviar el bruxismo y afinar el óvalo facial.</div></div>
+        <div class="treat reveal d1"><div class="treat__name">Trapecio</div><div class="treat__desc">Relajación del músculo trapecio con neuromodulador para aliviar tensión y estilizar el cuello.</div></div>
+        <div class="treat reveal d2"><div class="treat__name">Sonrisa Gingival</div><div class="treat__desc">Corrección de la sonrisa que muestra exceso de encía mediante neuromodulador.</div></div>
+      </div>
+    </div>
+
+    <!-- REGENERACIÓN -->
+    <div class="cat-section" id="regeneracion">
+      <div class="cat-header reveal">
+        <span class="cat-header__num">03</span>
+        <div class="cat-header__info">
+          <h2 class="cat-header__title">Regeneración & Bioestimulación</h2>
+          <p class="cat-header__desc">Los tratamientos más avanzados para estimular la producción de colágeno y rejuvenecer la piel desde dentro.</p>
+        </div>
+      </div>
+      <div class="treats-grid">
+        <div class="treat reveal"><div class="treat__name">Bioestimulador Facial</div><div class="treat__desc">Estimulación de la producción de colágeno propio para una piel más firme y luminosa.</div></div>
+        <div class="treat reveal d1"><div class="treat__name">Bioestimulador Cuello</div><div class="treat__desc">Regeneración y firmeza en zona cervical con bioestimuladores dérmicos avanzados.</div></div>
+        <div class="treat reveal d2"><div class="treat__name">Sculptra</div><div class="treat__desc">Bioestimulador de poli-L-láctico para restaurar volúmenes perdidos de forma gradual y natural.</div></div>
+        <div class="treat reveal"><div class="treat__name">Hidroxiapatita Cálcica</div><div class="treat__desc">Relleno bioestimulador de larga duración que rellena y estimula colágeno simultáneamente.</div></div>
+        <div class="treat reveal d1"><div class="treat__name">Profhilo</div><div class="treat__desc">Remodelador tisular con alto contenido en ácido hialurónico para una hidratación profunda y efecto tensor.</div></div>
+        <div class="treat reveal d2"><div class="treat__name">Skinbooster Croma</div><div class="treat__desc">Hidratación profunda con ácido hialurónico no reticulado para una piel radiante y tersa.</div></div>
+        <div class="treat reveal"><div class="treat__name">Skinbooster</div><div class="treat__desc">Microinyecciones de ácido hialurónico para una hidratación duradera desde las capas profundas.</div></div>
+        <div class="treat reveal d1"><div class="treat__name">Exosomas</div><div class="treat__desc">Tecnología de vanguardia con vesículas extracelulares para regeneración celular avanzada.</div></div>
+        <div class="treat reveal d2"><div class="treat__name">NCTF 135</div><div class="treat__desc">Cóctel de revitalización con más de 50 nutrientes esenciales para una piel nutrida y luminosa.</div></div>
+        <div class="treat reveal"><div class="treat__name">Vitaminas Faciales Cytocare</div><div class="treat__desc">Revitalización con complejos vitamínicos inyectables para recuperar el tono y la vitalidad.</div></div>
+        <div class="treat reveal d1"><div class="treat__name">PRP (Plasma Rico en Plaquetas)</div><div class="treat__desc">Regeneración con tu propio plasma para mejorar textura, luminosidad y cicatrices.</div></div>
+        <div class="treat reveal d2"><div class="treat__name">Polinucleótidos Facial</div><div class="treat__desc">Regeneración tisular profunda con PDRN para mejorar textura, hidratación y elasticidad.</div></div>
+        <div class="treat reveal"><div class="treat__name">Polinucleótidos Ojera</div><div class="treat__desc">Tratamiento específico para la delicada zona periorbitaria, reduciendo ojeras y mejorando la calidad de la piel.</div></div>
+        <div class="treat reveal d1"><div class="treat__name">Colágeno Karisma</div><div class="treat__desc">Estimulación del colágeno dérmico con tecnología Karisma para recuperar firmeza y elasticidad.</div></div>
+        <div class="treat reveal d2"><div class="treat__name">Hilos PDO</div><div class="treat__desc">Hilos de polidioxanona para bioestimulación y mejora de la textura cutánea.</div></div>
+        <div class="treat reveal"><div class="treat__name">Hilos Tensores</div><div class="treat__desc">Lifting no quirúrgico con hilos para tensar y reposicionar los tejidos flácidos.</div></div>
+      </div>
+    </div>
+
+    <!-- PIEL & MANCHAS -->
+    <div class="cat-section" id="piel">
+      <div class="cat-header reveal">
+        <span class="cat-header__num">04</span>
+        <div class="cat-header__info">
+          <h2 class="cat-header__title">Piel, Manchas & Peeling</h2>
+          <p class="cat-header__desc">Tratamientos especializados en la corrección de imperfecciones, manchas, acné y rejuvenecimiento cutáneo.</p>
+        </div>
+      </div>
+      <div class="treats-grid">
+        <div class="treat reveal"><div class="treat__name">Peeling BioRePeel</div><div class="treat__desc">Peeling bifásico de nueva generación, sin tiempo de recuperación, para textura uniforme y luminosa.</div></div>
+        <div class="treat reveal d1"><div class="treat__name">Peeling Mediderma</div><div class="treat__desc">Exfoliación química médica para renovar la piel y mejorar manchas, textura y tono.</div></div>
+        <div class="treat reveal d2"><div class="treat__name">Peeling Periocular</div><div class="treat__desc">Tratamiento específico para la zona del contorno de ojos, suavizando arrugas finas y manchas.</div></div>
+        <div class="treat reveal"><div class="treat__name">Cosmelan</div><div class="treat__desc">Tratamiento despigmentante profesional de alta eficacia para manchas hormonales y solares.</div></div>
+        <div class="treat reveal d1"><div class="treat__name">Dermamelan</div><div class="treat__desc">Sistema avanzado de despigmentación para manchas resistentes, melasma y hiperpigmentación.</div></div>
+        <div class="treat reveal d2"><div class="treat__name">Acnelan</div><div class="treat__desc">Protocolo especializado para piel acneica: controla el acné activo y mejora cicatrices y marcas.</div></div>
+        <div class="treat reveal"><div class="treat__name">Microneedling</div><div class="treat__desc">Microagujación controlada para estimular el colágeno, mejorar textura y reducir cicatrices.</div></div>
+        <div class="treat reveal d1"><div class="treat__name">Mesoterapia Facial</div><div class="treat__desc">Microinyecciones de cócteles activos para nutrición, hidratación y luminosidad.</div></div>
+        <div class="treat reveal d2"><div class="treat__name">Mesoterapia Periocular</div><div class="treat__desc">Tratamiento específico para el contorno de ojos: ojeras, bolsas y arrugas finas.</div></div>
+        <div class="treat reveal"><div class="treat__name">Higiene Facial</div><div class="treat__desc">Limpieza profunda profesional con extracción, exfoliación e hidratación adaptada a tu piel.</div></div>
+        <div class="treat reveal d1"><div class="treat__name">Tratamiento Antiedad</div><div class="treat__desc">Protocolo facial completo centrado en la prevención y corrección de los signos del envejecimiento.</div></div>
+        <div class="treat reveal d2"><div class="treat__name">Tratamiento Piel Sensible</div><div class="treat__desc">Protocolo calmante y regenerador para pieles reactivas, con rojeces o dermatitis.</div></div>
+      </div>
+    </div>
+
+    <!-- TECNOLOGÍA -->
+    <div class="cat-section" id="tecnologia">
+      <div class="cat-header reveal">
+        <span class="cat-header__num">05</span>
+        <div class="cat-header__info">
+          <h2 class="cat-header__title">Tecnología & Dispositivos</h2>
+          <p class="cat-header__desc">Alta tecnología para resultados visibles sin cirugía ni tiempo de recuperación.</p>
+        </div>
+      </div>
+      <div class="treats-grid">
+        <div class="treat reveal"><div class="treat__name">HIFU Zona Facial Pequeña</div><div class="treat__desc">Ultrasonidos focalizados para tensar y elevar zonas localizadas del rostro.</div></div>
+        <div class="treat reveal d1"><div class="treat__name">HIFU Cuello y Escote</div><div class="treat__desc">Tensado y rejuvenecimiento del cuello y escote con ultrasonidos de alta intensidad.</div></div>
+        <div class="treat reveal d2"><div class="treat__name">HIFU Facial Completo</div><div class="treat__desc">Lifting no quirúrgico con HIFU en todo el rostro para un efecto tensor global.</div></div>
+        <div class="treat reveal"><div class="treat__name">HIFU Pack Facial + Cuello y Escote</div><div class="treat__desc">Tratamiento completo facial y cervical para un resultado lifting integral.</div></div>
+        <div class="treat reveal d1"><div class="treat__name">HIFU Zona Corporal Pequeña</div><div class="treat__desc">Reafirmación localizada en brazos, rodillas, abdomen u otras zonas pequeñas.</div></div>
+        <div class="treat reveal d2"><div class="treat__name">HIFU Zona Corporal Grande</div><div class="treat__desc">Tratamiento de reafirmación en zonas amplias como muslos, abdomen o glúteos.</div></div>
+        <div class="treat reveal"><div class="treat__name">IPL Zona Pequeña</div><div class="treat__desc">Luz pulsada intensa para manchas, rojeces y mejora de la textura en zonas localizadas.</div></div>
+        <div class="treat reveal d1"><div class="treat__name">IPL Manos</div><div class="treat__desc">Rejuvenecimiento de las manos eliminando manchas solares y mejorando el tono.</div></div>
+        <div class="treat reveal d2"><div class="treat__name">IPL Cara</div><div class="treat__desc">Fotorejuvenecimiento facial completo para manchas, rosácea y poros dilatados.</div></div>
+        <div class="treat reveal"><div class="treat__name">IPL Cuello y Escote</div><div class="treat__desc">Fotorejuvenecimiento de cuello y escote para un aspecto uniforme y luminoso.</div></div>
+        <div class="treat reveal d1"><div class="treat__name">IPL Cara + Cuello + Escote</div><div class="treat__desc">Tratamiento completo de fotorejuvenecimiento de cara, cuello y escote.</div></div>
+        <div class="treat reveal d2"><div class="treat__name">ProFacial</div><div class="treat__desc">Tratamiento multifunción: hidratación, exfoliación, infusión de activos y estimulación en una sola sesión.</div></div>
+      </div>
+    </div>
+
+    <!-- CORPORAL -->
+    <div class="cat-section" id="corporal">
+      <div class="cat-header reveal">
+        <span class="cat-header__num">06</span>
+        <div class="cat-header__info">
+          <h2 class="cat-header__title">Corporal & Bienestar Físico</h2>
+          <p class="cat-header__desc">Tratamientos para el cuerpo que combinan medicina estética, drenaje y bienestar.</p>
+        </div>
+      </div>
+      <div class="treats-grid">
+        <div class="treat reveal"><div class="treat__name">Presoterapia</div><div class="treat__desc">Drenaje linfático neumático para eliminar retención de líquidos, reducir la celulitis y mejorar la circulación.</div></div>
+        <div class="treat reveal d1"><div class="treat__name">Maderoterapia</div><div class="treat__desc">Masaje corporal con instrumentos de madera para modelar, drenar y mejorar la textura de la piel.</div></div>
+        <div class="treat reveal d2"><div class="treat__name">Aumento de Glúteos</div><div class="treat__desc">Relleno con ácido hialurónico de alta densidad para un efecto lifting y volumen natural en glúteos.</div></div>
+        <div class="treat reveal"><div class="treat__name">Mesoterapia Corporal</div><div class="treat__desc">Microinyecciones de activos lipolíticos y reafirmantes para zonas localizadas de grasa o celulitis.</div></div>
+      </div>
+    </div>
+
+    <!-- WELLNESS -->
+    <div class="cat-section" id="wellness">
+      <div class="cat-header reveal">
+        <span class="cat-header__num">07</span>
+        <div class="cat-header__info">
+          <h2 class="cat-header__title">Wellness & Programas</h2>
+          <p class="cat-header__desc">Medicina y bienestar integrados para cuidar tu salud desde dentro.</p>
+        </div>
+      </div>
+      <div class="treats-grid">
+        <div class="treat reveal"><div class="treat__name">Plan de Adelgazamiento</div><div class="treat__desc">Programa médico personalizado de pérdida de peso con seguimiento, nutrición y apoyo farmacológico si es necesario.</div></div>
+        <div class="treat reveal d1"><div class="treat__name">Mesoterapia Capilar</div><div class="treat__desc">Microinyecciones de activos anticaída y estimulantes del crecimiento capilar directamente en el cuero cabelludo.</div></div>
+        <div class="treat reveal d2" style="display:none"><div class="treat__name"></div></div>
+      </div>
+    </div>
+
+  </div><!-- /container -->
+
+  <!-- CTA -->
+  <div class="treats-cta">
+    <div class="container">
+      <span class="label" style="color:rgba(255,255,255,0.3)">Tu primera cita</span>
+      <h2 class="h-section">Primera valoración gratuita</h2>
+      <p>Cuéntanos tus objetivos. Te diseñamos un plan personalizado.</p>
+      <a href="contacto.html" class="btn btn--wine">Reservar ahora</a>
+    </div>
+  </div>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer__inner">
+      <div>
+        <img src="img/logos/logo-blanco.png" alt="Numen" class="footer__brand-logo" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+        <span class="footer__brand-logo-fb" style="display:none">NUMEN</span>
+        <p class="footer__tagline">Medicina estética y wellness premium.<br>Valdemoro, Madrid.</p>
+      </div>
+      <div>
+        <span class="footer__col-title">Clínica</span>
+        <nav class="footer__links">
+          <a href="tratamientos.html" class="footer__link">Tratamientos</a>
+          <a href="equipo.html"       class="footer__link">Equipo</a>
+          <a href="formaciones.html"  class="footer__link">Formaciones</a>
+          <a href="regala.html"       class="footer__link">Regala Numen</a>
+        </nav>
+      </div>
+      <div>
+        <span class="footer__col-title">Contacto</span>
+        <div class="footer__links">
+          <a href="contacto.html" class="footer__link">Pedir cita</a>
+          <span class="footer__link">Calle Narváez 6, Valdemoro</span>
+          <a href="https://www.instagram.com/numen.clinic" target="_blank" rel="noopener" class="footer__link">@numen.clinic</a>
+        </div>
+      </div>
+      <div>
+        <span class="footer__col-title">Legal</span>
+        <div class="footer__links">
+          <a href="#" class="footer__link">Aviso legal</a>
+          <a href="#" class="footer__link">Privacidad</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span class="footer__copy">© 2026 Numen Medical Clinic · Todos los derechos reservados</span>
+      <span class="footer__wine-mark" aria-hidden="true"></span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script>
+  // Filtro categorías — scroll suave
+  document.querySelectorAll('.treats-nav__btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('.treats-nav__btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      const target = document.getElementById(btn.dataset.target);
+      if (target) {
+        const offset = document.querySelector('.treats-nav').offsetHeight + document.getElementById('nav').offsetHeight;
+        window.scrollTo({ top: target.offsetTop - offset - 16, behavior: 'smooth' });
+      }
+    });
+  });
+
+  // Highlight active category on scroll
+  const catSections = document.querySelectorAll('.cat-section');
+  const navBtns = document.querySelectorAll('.treats-nav__btn');
+  window.addEventListener('scroll', () => {
+    let current = '';
+    catSections.forEach(s => {
+      if (window.scrollY >= s.offsetTop - 180) current = s.id;
+    });
+    navBtns.forEach(b => b.classList.toggle('active', b.dataset.target === current));
+  }, { passive: true });
+</script>
+</body>
+</html>

@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Formaciones en medicina estética para profesionales médicos. Numen Medical Clinic, Valdemoro. Talleres prácticos y cursos avanzados.">
+  <title>Formaciones — Numen Medical Clinic</title>
+  <link rel="icon" type="image/png" href="img/logos/monograma.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/main.css">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-9DQ3HTP6N4"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-9DQ3HTP6N4');</script>
+  <style>
+  /* ── FORMACIONES ───────────────────── */
+
+  /* Intro */
+  .form-intro {
+    padding: 6rem 0; background: var(--white);
+  }
+  .form-intro__inner {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 6rem; align-items: center;
+  }
+  .form-intro__heading { max-width: 440px; }
+  .form-intro__heading .h-section { margin: 1rem 0 1.5rem; }
+  .form-intro__heading p { font-size: 0.85rem; line-height: 1.9; color: var(--muted); margin-bottom: 1.5rem; }
+  .form-intro__img { overflow: hidden; }
+  .form-intro__img img { width: 100%; aspect-ratio: 3/4; object-fit: cover; display: block; }
+
+  /* Para quién */
+  .for-who {
+    padding: 5rem 0; background: var(--cream);
+  }
+  .for-who__grid {
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; margin-top: 3rem;
+  }
+  .for-who__card {
+    background: var(--white); padding: 2.5rem 2rem;
+    border-top: 2px solid var(--wine);
+  }
+  .for-who__icon {
+    font-size: 1.6rem; margin-bottom: 1.2rem; display: block;
+  }
+  .for-who__title {
+    font-size: 0.75rem; letter-spacing: 0.15em; text-transform: uppercase;
+    font-weight: 500; margin-bottom: 0.8rem;
+  }
+  .for-who__text { font-size: 0.8rem; color: var(--muted); line-height: 1.8; }
+
+  /* Formaciones */
+  .courses { padding: 6rem 0; }
+  .course-list { margin-top: 3rem; display: flex; flex-direction: column; gap: 1px; }
+  .course {
+    display: grid; grid-template-columns: 1fr 2fr auto;
+    gap: 3rem; align-items: center;
+    padding: 2.5rem 0; border-top: 1px solid var(--stone);
+    transition: background 0.2s;
+  }
+  .course:last-child { border-bottom: 1px solid var(--stone); }
+  .course:hover { background: var(--cream); padding-left: 1rem; padding-right: 1rem; margin: 0 -1rem; }
+  .course__title {
+    font-size: 0.85rem; letter-spacing: 0.08em; font-weight: 500;
+  }
+  .course__meta { display: flex; flex-direction: column; gap: 0.4rem; }
+  .course__desc { font-size: 0.78rem; color: var(--muted); line-height: 1.7; }
+  .course__tags { display: flex; gap: 0.6rem; flex-wrap: wrap; margin-top: 0.6rem; }
+  .course__tag {
+    font-size: 0.55rem; letter-spacing: 0.18em; text-transform: uppercase;
+    color: var(--wine); border: 1px solid var(--wine); padding: 0.25rem 0.6rem;
+  }
+  .course__cta { flex-shrink: 0; }
+
+  /* Próximos eventos */
+  .events { padding: 5rem 0; background: var(--black); color: #fff; }
+  .events__list { margin-top: 3rem; display: flex; flex-direction: column; gap: 1px; }
+  .event {
+    display: grid; grid-template-columns: 100px 1fr auto;
+    gap: 2.5rem; align-items: center;
+    padding: 2rem 0; border-top: 1px solid rgba(255,255,255,0.08);
+  }
+  .event:last-child { border-bottom: 1px solid rgba(255,255,255,0.08); }
+  .event__date {
+    text-align: center;
+  }
+  .event__day {
+    font-family: 'Bebas Neue', sans-serif; font-size: 2.4rem; line-height: 1;
+    color: var(--wine); display: block;
+  }
+  .event__month {
+    font-size: 0.6rem; letter-spacing: 0.2em; text-transform: uppercase; opacity: 0.4;
+  }
+  .event__info {}
+  .event__title { font-size: 0.85rem; letter-spacing: 0.08em; margin-bottom: 0.4rem; }
+  .event__sub { font-size: 0.75rem; opacity: 0.4; }
+  .event__badge {
+    font-size: 0.55rem; letter-spacing: 0.18em; text-transform: uppercase;
+    color: #fff; background: var(--wine); padding: 0.3rem 0.8rem;
+    white-space: nowrap;
+  }
+  .event__badge--soon { background: transparent; border: 1px solid rgba(255,255,255,0.2); }
+
+  /* Contacto formaciones */
+  .form-contact { padding: 6rem 0; background: var(--wine); color: #fff; text-align: center; }
+  .form-contact .h-section { color: #fff; margin: 1rem 0 0.8rem; }
+  .form-contact p { font-size: 0.82rem; opacity: 0.65; margin-bottom: 2.5rem; max-width: 480px; margin-left: auto; margin-right: auto; }
+  .form-contact__form {
+    display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;
+    max-width: 540px; margin: 0 auto;
+  }
+  .form-contact__input {
+    flex: 1; min-width: 200px;
+    background: rgba(255,255,255,0.12); border: 1px solid rgba(255,255,255,0.2);
+    color: #fff; padding: 0.9rem 1.2rem;
+    font-size: 0.75rem; letter-spacing: 0.05em;
+    font-family: inherit; outline: none;
+  }
+  .form-contact__input::placeholder { color: rgba(255,255,255,0.4); }
+  .form-contact__input:focus { border-color: rgba(255,255,255,0.5); }
+
+  @media (max-width: 1024px) {
+    .course { grid-template-columns: 1fr 1fr; }
+    .course__cta { grid-column: 1 / -1; }
+  }
+  @media (max-width: 768px) {
+    .form-intro__inner { grid-template-columns: 1fr; }
+    .form-intro__img { order: -1; }
+    .for-who__grid { grid-template-columns: 1fr; }
+    .course { grid-template-columns: 1fr; gap: 1rem; }
+    .event { grid-template-columns: 70px 1fr; }
+    .event__badge { display: none; }
+  }
+  </style>
+</head>
+<body>
+
+<!-- NAV -->
+<header class="nav nav--light" id="nav">
+  <div class="nav__inner">
+    <a href="index.html" class="nav__logo">
+      <img src="img/logos/logo-negro.png" alt="Numen"
+           onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+      <span class="nav__logo-fb" style="display:none">NUMEN</span>
+    </a>
+    <nav class="nav__links">
+      <a href="tratamientos.html" class="nav__link" data-page="tratamientos.html">Tratamientos</a>
+      <a href="equipo.html"       class="nav__link" data-page="equipo.html">Equipo</a>
+      <a href="formaciones.html"  class="nav__link" data-page="formaciones.html">Formaciones</a>
+      <a href="regala.html"       class="nav__link" data-page="regala.html">Regala Numen</a>
+      <a href="contacto.html"     class="nav__link" data-page="contacto.html">Contacto</a>
+    </nav>
+    <div class="nav__right">
+      <a href="https://www.instagram.com/numen.clinic" target="_blank" rel="noopener" class="nav__ig" aria-label="Instagram">
+        <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+      </a>
+      <a href="contacto.html" class="btn btn--wine nav__cta">Pedir cita</a>
+    </div>
+    <button class="nav__burger" id="nav-burger" aria-label="Menú">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<div class="nav__mobile" id="nav-mobile">
+  <span class="nav__mobile-close" id="nav-mobile-close">✕</span>
+  <a href="tratamientos.html" class="nav__link">Tratamientos</a>
+  <a href="equipo.html"       class="nav__link">Equipo</a>
+  <a href="formaciones.html"  class="nav__link">Formaciones</a>
+  <a href="regala.html"       class="nav__link">Regala Numen</a>
+  <a href="contacto.html"     class="nav__link">Contacto</a>
+  <a href="contacto.html" class="btn btn--wine">Pedir cita</a>
+</div>
+
+<!-- PAGE HERO -->
+<section class="page-hero">
+  <div class="page-hero__bg" style="background-image:url('img/clinic/sala-nm.jpg')"></div>
+  <div class="container">
+    <div class="page-hero__content">
+      <span class="label page-hero__label">Para profesionales médicos</span>
+      <h1 class="h-display page-hero__title">Formaciones</h1>
+      <p class="page-hero__sub">Talleres prácticos · Cursos avanzados · Medicina estética</p>
+    </div>
+  </div>
+</section>
+
+<!-- INTRO -->
+<section class="form-intro">
+  <div class="container">
+    <div class="form-intro__inner">
+      <div class="form-intro__heading reveal">
+        <span class="label">Numen Training</span>
+        <h2 class="h-section">Formación práctica desde la clínica</h2>
+        <p>Numen nació también con una vocación formativa. Creemos que compartir el conocimiento eleva a toda la especialidad y, en última instancia, beneficia a los pacientes.</p>
+        <p>Nuestros talleres están pensados para médicos que ya ejercen y quieren incorporar técnicas de medicina estética avanzada a su práctica clínica, o para quienes quieren perfeccionar lo que ya saben.</p>
+        <div class="divider"></div>
+        <a href="#contacto-form" class="btn btn--wine">Solicitar información</a>
+      </div>
+      <div class="form-intro__img reveal d1">
+        <img src="img/clinic/recepcion.jpg" alt="Numen Medical Clinic — espacio de formación">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PARA QUIÉN -->
+<section class="for-who">
+  <div class="container">
+    <div class="reveal">
+      <span class="label">¿Para quién?</span>
+      <h2 class="h-section" style="margin-top:0.8rem">Formación médica especializada</h2>
+    </div>
+    <div class="for-who__grid">
+      <div class="for-who__card reveal">
+        <span class="for-who__icon">⚕️</span>
+        <div class="for-who__title">Médicos generales</div>
+        <p class="for-who__text">Que quieren incorporar la medicina estética como área de actividad, con una base técnica sólida y segura.</p>
+      </div>
+      <div class="for-who__card reveal d1">
+        <span class="for-who__icon">🔬</span>
+        <div class="for-who__title">Especialistas en formación</div>
+        <p class="for-who__text">Dermólogos, cirujanos o médicos de otras especialidades que quieren ampliar su técnica en estética facial.</p>
+      </div>
+      <div class="for-who__card reveal d2">
+        <span class="for-who__icon">✦</span>
+        <div class="for-who__title">Profesionales ya activos</div>
+        <p class="for-who__text">Que buscan perfeccionar técnicas concretas, aprender nuevos protocolos o trabajar con productos específicos.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CURSOS -->
+<section class="courses">
+  <div class="container">
+    <div class="reveal">
+      <span class="label">Catálogo</span>
+      <h2 class="h-section" style="margin-top:0.8rem">Talleres y cursos disponibles</h2>
+    </div>
+    <div class="course-list">
+
+      <div class="course reveal">
+        <div class="course__title">Introducción a Toxina Botulínica</div>
+        <div class="course__meta">
+          <div class="course__desc">Fundamentos teóricos y práctica supervisada con toxina botulínica en zonas faciales superiores e inferiores. Incluye anatomía, indicaciones y manejo de complicaciones.</div>
+          <div class="course__tags">
+            <span class="course__tag">Presencial</span>
+            <span class="course__tag">Práctica incluida</span>
+            <span class="course__tag">Principiantes</span>
+          </div>
+        </div>
+        <div class="course__cta">
+          <a href="#contacto-form" class="btn btn--outline">Consultar</a>
+        </div>
+      </div>
+
+      <div class="course reveal">
+        <div class="course__title">Rellenos con Ácido Hialurónico</div>
+        <div class="course__meta">
+          <div class="course__desc">Técnicas de inyección con AH para labios, surcos, pómulos y mandíbula. Fundamentos de armonización facial y manejo de complicaciones con hialuronidasa.</div>
+          <div class="course__tags">
+            <span class="course__tag">Presencial</span>
+            <span class="course__tag">Práctica incluida</span>
+            <span class="course__tag">Básico-avanzado</span>
+          </div>
+        </div>
+        <div class="course__cta">
+          <a href="#contacto-form" class="btn btn--outline">Consultar</a>
+        </div>
+      </div>
+
+      <div class="course reveal">
+        <div class="course__title">Bioestimuladores y Regeneración</div>
+        <div class="course__meta">
+          <div class="course__desc">Profhilo, Sculptra, polinucleótidos, PRP y exosomas. Protocolos de aplicación, combinación de técnicas y seguimiento del paciente.</div>
+          <div class="course__tags">
+            <span class="course__tag">Presencial</span>
+            <span class="course__tag">Avanzado</span>
+          </div>
+        </div>
+        <div class="course__cta">
+          <a href="#contacto-form" class="btn btn--outline">Consultar</a>
+        </div>
+      </div>
+
+      <div class="course reveal">
+        <div class="course__title">Taller Personalizado</div>
+        <div class="course__meta">
+          <div class="course__desc">¿Tienes una necesidad formativa concreta? Diseñamos un taller a medida para tu nivel y objetivos. Grupos reducidos o formato individual.</div>
+          <div class="course__tags">
+            <span class="course__tag">A medida</span>
+            <span class="course__tag">Flexible</span>
+          </div>
+        </div>
+        <div class="course__cta">
+          <a href="#contacto-form" class="btn btn--outline">Consultar</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- PRÓXIMOS EVENTOS -->
+<section class="events">
+  <div class="container">
+    <div class="reveal">
+      <span class="label" style="color:rgba(255,255,255,0.3)">Agenda</span>
+      <h2 class="h-section" style="color:#fff;margin-top:0.8rem">Próximas fechas</h2>
+    </div>
+    <div class="events__list">
+      <div class="event reveal">
+        <div class="event__date">
+          <span class="event__day">—</span>
+          <span class="event__month">Próximamente</span>
+        </div>
+        <div class="event__info">
+          <div class="event__title">Próximas fechas en preparación</div>
+          <div class="event__sub">Contáctanos para ser de los primeros en conocerlas</div>
+        </div>
+        <span class="event__badge event__badge--soon">Próximas fechas</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACTO FORMACIONES -->
+<section class="form-contact" id="contacto-form">
+  <div class="container">
+    <span class="label" style="color:rgba(255,255,255,0.3)">¿Te interesa?</span>
+    <h2 class="h-section">Solicita información</h2>
+    <p>Deja tu correo y te contamos todo sobre próximas fechas, precios y contenidos.</p>
+    <form class="form-contact__form" action="https://formspree.io/f/maenbjvd" method="POST">
+      <input type="hidden" name="tipo" value="Consulta formaciones">
+      <input class="form-contact__input" type="text" name="nombre" placeholder="Tu nombre" required>
+      <input class="form-contact__input" type="email" name="email" placeholder="Tu correo" required>
+      <button type="submit" class="btn btn--outline-white">Solicitar info</button>
+    </form>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer__inner">
+      <div>
+        <img src="img/logos/logo-blanco.png" alt="Numen" class="footer__brand-logo" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+        <span class="footer__brand-logo-fb" style="display:none">NUMEN</span>
+        <p class="footer__tagline">Medicina estética y wellness premium.<br>Valdemoro, Madrid.</p>
+      </div>
+      <div>
+        <span class="footer__col-title">Clínica</span>
+        <nav class="footer__links">
+          <a href="tratamientos.html" class="footer__link">Tratamientos</a>
+          <a href="equipo.html"       class="footer__link">Equipo</a>
+          <a href="formaciones.html"  class="footer__link">Formaciones</a>
+          <a href="regala.html"       class="footer__link">Regala Numen</a>
+        </nav>
+      </div>
+      <div>
+        <span class="footer__col-title">Contacto</span>
+        <div class="footer__links">
+          <a href="contacto.html" class="footer__link">Pedir cita</a>
+          <span class="footer__link">Calle Narváez 6, Valdemoro</span>
+          <a href="https://www.instagram.com/numen.clinic" target="_blank" rel="noopener" class="footer__link">@numen.clinic</a>
+        </div>
+      </div>
+      <div>
+        <span class="footer__col-title">Legal</span>
+        <div class="footer__links">
+          <a href="#" class="footer__link">Aviso legal</a>
+          <a href="#" class="footer__link">Privacidad</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span class="footer__copy">© 2026 Numen Medical Clinic · Todos los derechos reservados</span>
+      <span class="footer__wine-mark" aria-hidden="true"></span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,211 @@
+/* ═══════════════════════════════════════════════
+   NUMEN MEDICAL CLINIC — CSS PRINCIPAL v2
+   "Lujo silencioso"
+═══════════════════════════════════════════════ */
+
+/* ── RESET ──────────────────────────────────── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; font-size: 16px; }
+body {
+  font-family: 'Montserrat', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  font-weight: 300;
+  -webkit-font-smoothing: antialiased;
+  color: var(--text);
+  background: var(--bg);
+}
+a { text-decoration: none; color: inherit; }
+ul { list-style: none; }
+img { display: block; max-width: 100%; }
+button { cursor: pointer; border: none; background: none; font-family: inherit; }
+
+/* ── TOKENS ──────────────────────────────────── */
+:root {
+  --black:  #000000;
+  --white:  #FFFFFF;
+  --wine:   #491620;
+  --wine-l: #6b2130;
+  --warm:   #D7D0CA;
+  --cream:  #F5F2EE;
+  --stone:  #E8E3DD;
+  --muted:  #9A9088;
+  --text:   #1a1410;
+  --bg:     #FFFFFF;
+  --nav-h:  72px;
+  --ease:   cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  --container: 1200px;
+  --section-pad: 7rem 0;
+}
+
+/* ── TIPOGRAFÍA ──────────────────────────────── */
+.label {
+  font-size: 0.6rem; letter-spacing: 0.3em; text-transform: uppercase;
+  font-weight: 500; color: var(--muted);
+}
+.h-display {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: clamp(2.8rem, 6vw, 5rem);
+  line-height: 1.0; letter-spacing: 0.04em;
+}
+.h-section {
+  font-size: clamp(1.6rem, 3vw, 2.4rem);
+  font-weight: 300; letter-spacing: 0.08em;
+  line-height: 1.2;
+}
+.body-sm { font-size: 0.82rem; font-weight: 300; line-height: 1.8; color: var(--muted); }
+
+/* ── LAYOUT ──────────────────────────────────── */
+.container { max-width: var(--container); margin: 0 auto; padding: 0 2rem; }
+.section { padding: var(--section-pad); }
+.section--dark { background: var(--black); color: var(--white); }
+.section--cream { background: var(--cream); }
+.section--stone { background: var(--stone); }
+.divider {
+  width: 40px; height: 1px; background: var(--wine); margin: 1.5rem 0;
+}
+.divider--center { margin: 1.5rem auto; }
+
+/* ── BOTONES ──────────────────────────────────── */
+.btn {
+  display: inline-block;
+  font-size: 0.62rem; letter-spacing: 0.25em; text-transform: uppercase;
+  font-weight: 500; padding: 0.9rem 2.2rem;
+  transition: all 0.3s var(--ease);
+}
+.btn--wine { background: var(--wine); color: #fff; }
+.btn--wine:hover { background: var(--wine-l); }
+.btn--outline { border: 1px solid currentColor; }
+.btn--outline:hover { background: var(--wine); border-color: var(--wine); color: #fff; }
+.btn--outline-white { border: 1px solid rgba(255,255,255,0.4); color: #fff; }
+.btn--outline-white:hover { background: #fff; color: var(--black); border-color: #fff; }
+.btn--ghost-dark { border: 1px solid rgba(0,0,0,0.2); color: var(--text); }
+.btn--ghost-dark:hover { background: var(--wine); border-color: var(--wine); color: #fff; }
+
+/* ── NAV ──────────────────────────────────────── */
+.nav {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+  height: var(--nav-h);
+  transition: background 0.4s var(--ease), box-shadow 0.4s var(--ease);
+}
+.nav.scrolled {
+  background: rgba(255,255,255,0.97);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 1px 0 rgba(0,0,0,0.06);
+}
+.nav.nav--light { background: rgba(255,255,255,0.97); box-shadow: 0 1px 0 rgba(0,0,0,0.06); }
+.nav__inner {
+  max-width: var(--container); margin: 0 auto;
+  padding: 0 2rem;
+  height: 100%; display: flex; align-items: center; justify-content: space-between;
+}
+.nav__logo { display: flex; align-items: center; }
+.nav__logo img { height: 36px; width: auto; }
+.nav__logo-fb { font-family: 'Bebas Neue', sans-serif; font-size: 1.6rem; letter-spacing: 0.1em; }
+.nav__links {
+  display: flex; align-items: center; gap: 2.5rem;
+}
+.nav__link {
+  font-size: 0.6rem; letter-spacing: 0.22em; text-transform: uppercase;
+  font-weight: 500; opacity: 0.55; transition: opacity 0.2s;
+  position: relative;
+}
+.nav__link::after {
+  content: ''; position: absolute; bottom: -3px; left: 0; right: 0;
+  height: 1px; background: var(--wine);
+  transform: scaleX(0); transform-origin: left;
+  transition: transform 0.3s var(--ease);
+}
+.nav__link:hover, .nav__link.active { opacity: 1; }
+.nav__link:hover::after, .nav__link.active::after { transform: scaleX(1); }
+.nav__right { display: flex; align-items: center; gap: 1.2rem; }
+.nav__ig {
+  display: flex; align-items: center; justify-content: center;
+  width: 34px; height: 34px; opacity: 0.5; transition: opacity 0.2s;
+}
+.nav__ig svg { width: 16px; height: 16px; fill: currentColor; }
+.nav__ig:hover { opacity: 1; }
+.nav__cta { font-size: 0.6rem; padding: 0.65rem 1.4rem; }
+
+/* Nav dark (sobre hero oscuro) */
+.nav--dark .nav__link,
+.nav--dark .nav__logo-fb,
+.nav--dark .nav__ig { color: #fff; }
+.nav--dark:not(.scrolled) .nav__logo img { filter: brightness(10); }
+
+/* Hamburger móvil */
+.nav__burger { display: none; flex-direction: column; gap: 5px; padding: 4px; }
+.nav__burger span { display: block; width: 22px; height: 1px; background: currentColor; transition: all 0.3s; }
+
+/* Mobile nav */
+.nav__mobile {
+  display: none; position: fixed; inset: 0; z-index: 99;
+  background: var(--black); flex-direction: column;
+  align-items: center; justify-content: center; gap: 2.5rem;
+}
+.nav__mobile.open { display: flex; }
+.nav__mobile .nav__link { font-size: 1.2rem; letter-spacing: 0.15em; opacity: 0.8; color: #fff; }
+.nav__mobile .nav__link:hover { opacity: 1; }
+.nav__mobile-close {
+  position: absolute; top: 1.5rem; right: 2rem;
+  font-size: 1.5rem; color: #fff; opacity: 0.5; cursor: pointer;
+}
+
+/* ── FOOTER ──────────────────────────────────── */
+.footer { background: var(--black); color: #fff; padding: 5rem 0 2rem; }
+.footer__inner {
+  display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 3rem;
+  padding-bottom: 3rem; border-bottom: 1px solid rgba(255,255,255,0.08);
+  margin-bottom: 2rem;
+}
+.footer__brand-logo { height: 32px; width: auto; margin-bottom: 1.5rem; }
+.footer__brand-logo-fb { font-family: 'Bebas Neue', sans-serif; font-size: 1.8rem; letter-spacing: 0.1em; margin-bottom: 1.5rem; }
+.footer__tagline { font-size: 0.78rem; font-weight: 300; opacity: 0.4; line-height: 1.7; max-width: 220px; }
+.footer__col-title { font-size: 0.58rem; letter-spacing: 0.28em; text-transform: uppercase; opacity: 0.3; display: block; margin-bottom: 1.2rem; }
+.footer__links { display: flex; flex-direction: column; gap: 0.7rem; }
+.footer__link { font-size: 0.78rem; font-weight: 300; opacity: 0.5; transition: opacity 0.2s; }
+.footer__link:hover { opacity: 1; }
+.footer__bottom { display: flex; justify-content: space-between; align-items: center; }
+.footer__copy { font-size: 0.6rem; opacity: 0.2; letter-spacing: 0.1em; }
+.footer__wine-mark { width: 24px; height: 1px; background: var(--wine); }
+
+/* ── REVEAL ANIMATIONS ───────────────────────── */
+.reveal { opacity: 0; transform: translateY(28px); transition: opacity 0.7s var(--ease), transform 0.7s var(--ease); }
+.reveal.is-visible { opacity: 1; transform: translateY(0); }
+.d1 { transition-delay: 0.1s; }
+.d2 { transition-delay: 0.2s; }
+.d3 { transition-delay: 0.3s; }
+.d4 { transition-delay: 0.4s; }
+
+/* ── PAGE HERO (páginas interiores) ───────────── */
+.page-hero {
+  min-height: 45vh; display: flex; align-items: flex-end;
+  background: var(--black); color: #fff;
+  padding-top: var(--nav-h);
+  padding-bottom: 4rem;
+  position: relative; overflow: hidden;
+}
+.page-hero__bg {
+  position: absolute; inset: 0;
+  background-size: cover; background-position: center;
+  opacity: 0.25;
+}
+.page-hero__content { position: relative; z-index: 2; }
+.page-hero__label { color: rgba(255,255,255,0.4); margin-bottom: 1rem; }
+.page-hero__title { color: #fff; margin-bottom: 0.5rem; }
+.page-hero__sub { font-size: 0.85rem; opacity: 0.45; font-weight: 300; letter-spacing: 0.05em; }
+
+/* ── RESPONSIVE ──────────────────────────────── */
+@media (max-width: 1024px) {
+  .footer__inner { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 768px) {
+  :root { --nav-h: 64px; --section-pad: 4.5rem 0; }
+  .nav__links { display: none; }
+  .nav__cta { display: none; }
+  .nav__burger { display: flex; }
+  .footer__inner { grid-template-columns: 1fr; gap: 2rem; }
+  .footer__bottom { flex-direction: column; gap: 1rem; text-align: center; }
+}
+@media (max-width: 480px) {
+  .container { padding: 0 1.25rem; }
+  .nav__cta { font-size: 0.55rem; padding: 0.5rem 1rem; letter-spacing: 0.12em; white-space: nowrap; }
+}

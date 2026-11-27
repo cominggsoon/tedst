@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Regala una experiencia Numen. Bonos regalo para tratamientos de medicina estética y wellness. El regalo que cuida.">
+  <title>Regala Numen — Numen Medical Clinic</title>
+  <link rel="icon" type="image/png" href="img/logos/monograma.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/main.css">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-9DQ3HTP6N4"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-9DQ3HTP6N4');</script>
+  <style>
+  /* ── REGALA NUMEN ───────────────────── */
+
+  /* Hero personalizado — no oscuro */
+  .gift-hero {
+    background: var(--black);
+    min-height: 55vh; display: flex; align-items: center;
+    padding-top: var(--nav-h); position: relative; overflow: hidden;
+  }
+  .gift-hero__bg {
+    position: absolute; inset: 0;
+    background-image: url('img/clinic/flores.jpg');
+    background-size: cover; background-position: center;
+    opacity: 0.18;
+  }
+  .gift-hero__inner {
+    position: relative; z-index: 2;
+    max-width: var(--container); margin: 0 auto; padding: 4rem 2rem;
+    display: flex; flex-direction: column; align-items: flex-start;
+  }
+  .gift-hero__title { color: #fff; margin: 1rem 0; }
+  .gift-hero__sub {
+    font-size: clamp(1.1rem, 2vw, 1.6rem); font-weight: 300;
+    color: rgba(255,255,255,0.5); line-height: 1.4; max-width: 500px;
+    margin-bottom: 2.5rem;
+  }
+
+  /* Propuesta de valor */
+  .gift-value {
+    padding: 5rem 0; background: var(--cream);
+  }
+  .gift-value__inner {
+    display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 3rem;
+  }
+  .gift-value__item { text-align: center; padding: 1rem; }
+  .gift-value__icon {
+    font-size: 2rem; display: block; margin-bottom: 1.2rem;
+  }
+  .gift-value__title {
+    font-size: 0.72rem; letter-spacing: 0.18em; text-transform: uppercase;
+    font-weight: 500; margin-bottom: 0.6rem;
+  }
+  .gift-value__text { font-size: 0.78rem; color: var(--muted); line-height: 1.8; }
+
+  /* Opciones de bono */
+  .gift-options { padding: 6rem 0; }
+  .gift-options__header {
+    text-align: center; margin-bottom: 4rem;
+  }
+  .gift-options__header .h-section { margin-top: 0.8rem; }
+  .gift-options__grid {
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem;
+  }
+  .gift-card {
+    border: 1px solid var(--stone);
+    display: flex; flex-direction: column;
+    transition: transform 0.3s var(--ease), box-shadow 0.3s var(--ease);
+  }
+  .gift-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 20px 60px rgba(0,0,0,0.08);
+  }
+  .gift-card--featured {
+    border-color: var(--wine); background: var(--wine);
+  }
+  .gift-card__top {
+    padding: 2.5rem 2rem 2rem;
+    border-bottom: 1px solid var(--stone);
+    flex: 1;
+  }
+  .gift-card--featured .gift-card__top { border-bottom-color: rgba(255,255,255,0.15); }
+  .gift-card__label {
+    font-size: 0.55rem; letter-spacing: 0.25em; text-transform: uppercase;
+    color: var(--muted); margin-bottom: 0.8rem; display: block;
+  }
+  .gift-card--featured .gift-card__label { color: rgba(255,255,255,0.4); }
+  .gift-card__name {
+    font-size: 1rem; font-weight: 400; letter-spacing: 0.05em;
+    margin-bottom: 0.5rem;
+  }
+  .gift-card--featured .gift-card__name { color: #fff; }
+  .gift-card__price {
+    font-family: 'Bebas Neue', sans-serif; font-size: 2.4rem;
+    color: var(--wine); line-height: 1; margin-bottom: 1.2rem;
+  }
+  .gift-card--featured .gift-card__price { color: rgba(255,255,255,0.7); }
+  .gift-card__includes { display: flex; flex-direction: column; gap: 0.5rem; }
+  .gift-card__inc {
+    font-size: 0.75rem; color: var(--muted); display: flex; gap: 0.6rem; align-items: baseline;
+  }
+  .gift-card--featured .gift-card__inc { color: rgba(255,255,255,0.6); }
+  .gift-card__inc::before { content: '✓'; color: var(--wine); flex-shrink: 0; }
+  .gift-card--featured .gift-card__inc::before { color: rgba(255,255,255,0.4); }
+  .gift-card__bottom {
+    padding: 1.5rem 2rem;
+  }
+  .gift-card__bottom .btn { width: 100%; text-align: center; }
+  .gift-card--featured .gift-card__bottom .btn { background: #fff; color: var(--wine); }
+  .gift-card--featured .gift-card__bottom .btn:hover { background: var(--cream); }
+
+  /* Personalizado */
+  .gift-custom {
+    padding: 5rem 0; background: var(--black); color: #fff;
+  }
+  .gift-custom__inner {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 5rem; align-items: center;
+  }
+  .gift-custom__text .h-section { color: #fff; margin: 1rem 0 1.2rem; }
+  .gift-custom__text p { font-size: 0.82rem; line-height: 1.9; opacity: 0.5; margin-bottom: 2rem; }
+  .gift-custom__form {
+    display: flex; flex-direction: column; gap: 1rem;
+  }
+  .gift-custom__field {
+    background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.12);
+    color: #fff; padding: 1rem 1.2rem;
+    font-size: 0.75rem; letter-spacing: 0.05em;
+    font-family: inherit; outline: none; resize: vertical;
+    transition: border-color 0.2s;
+  }
+  .gift-custom__field::placeholder { color: rgba(255,255,255,0.3); }
+  .gift-custom__field:focus { border-color: rgba(255,255,255,0.3); }
+  .gift-custom__field select { appearance: none; }
+
+  /* Strip imagen */
+  .gift-strip {
+    display: grid; grid-template-columns: 1fr 1fr;
+    min-height: 400px;
+  }
+  .gift-strip__img { overflow: hidden; }
+  .gift-strip__img img { width: 100%; height: 100%; object-fit: cover; }
+  .gift-strip__text {
+    background: var(--cream); padding: 4rem;
+    display: flex; flex-direction: column; justify-content: center;
+  }
+  .gift-strip__text .h-section { margin: 0.8rem 0 1rem; }
+  .gift-strip__text p { font-size: 0.82rem; color: var(--muted); line-height: 1.8; margin-bottom: 2rem; }
+
+  @media (max-width: 1024px) {
+    .gift-options__grid { grid-template-columns: 1fr 1fr; }
+    .gift-value__inner { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 768px) {
+    .gift-options__grid { grid-template-columns: 1fr; }
+    .gift-custom__inner { grid-template-columns: 1fr; }
+    .gift-strip { grid-template-columns: 1fr; }
+    .gift-strip__img { min-height: 250px; }
+    .gift-strip__text { padding: 3rem 2rem; }
+  }
+  </style>
+</head>
+<body>
+
+<!-- NAV -->
+<header class="nav nav--dark" id="nav">
+  <div class="nav__inner">
+    <a href="index.html" class="nav__logo">
+      <img src="img/logos/logo-blanco.png" alt="Numen"
+           onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+      <span class="nav__logo-fb" style="display:none">NUMEN</span>
+    </a>
+    <nav class="nav__links">
+      <a href="tratamientos.html" class="nav__link" data-page="tratamientos.html">Tratamientos</a>
+      <a href="equipo.html"       class="nav__link" data-page="equipo.html">Equipo</a>
+      <a href="formaciones.html"  class="nav__link" data-page="formaciones.html">Formaciones</a>
+      <a href="regala.html"       class="nav__link" data-page="regala.html">Regala Numen</a>
+      <a href="contacto.html"     class="nav__link" data-page="contacto.html">Contacto</a>
+    </nav>
+    <div class="nav__right">
+      <a href="https://www.instagram.com/numen.clinic" target="_blank" rel="noopener" class="nav__ig" aria-label="Instagram">
+        <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+      </a>
+      <a href="contacto.html" class="btn btn--outline-white nav__cta">Pedir cita</a>
+    </div>
+    <button class="nav__burger" id="nav-burger" aria-label="Menú" style="color:#fff">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<div class="nav__mobile" id="nav-mobile">
+  <span class="nav__mobile-close" id="nav-mobile-close">✕</span>
+  <a href="tratamientos.html" class="nav__link">Tratamientos</a>
+  <a href="equipo.html"       class="nav__link">Equipo</a>
+  <a href="formaciones.html"  class="nav__link">Formaciones</a>
+  <a href="regala.html"       class="nav__link">Regala Numen</a>
+  <a href="contacto.html"     class="nav__link">Contacto</a>
+  <a href="contacto.html" class="btn btn--wine">Pedir cita</a>
+</div>
+
+<!-- GIFT HERO -->
+<section class="gift-hero">
+  <div class="gift-hero__bg"></div>
+  <div class="gift-hero__inner">
+    <span class="label" style="color:rgba(255,255,255,0.3)">El regalo que cuida</span>
+    <h1 class="h-display gift-hero__title">Regala Numen</h1>
+    <p class="gift-hero__sub">Un bono regalo para quien te importa. Bienestar, medicina estética y una experiencia que se recuerda.</p>
+    <a href="#bonos" class="btn btn--wine">Ver bonos regalo</a>
+  </div>
+</section>
+
+<!-- VALOR -->
+<section class="gift-value">
+  <div class="container">
+    <div class="gift-value__inner">
+      <div class="gift-value__item reveal">
+        <span class="gift-value__icon">✦</span>
+        <div class="gift-value__title">Personalizable</div>
+        <p class="gift-value__text">Elige un bono cerrado o un importe a medida. La persona que lo recibe decide cómo usarlo.</p>
+      </div>
+      <div class="gift-value__item reveal d1">
+        <span class="gift-value__icon">◇</span>
+        <div class="gift-value__title">Presentación elegante</div>
+        <p class="gift-value__text">Entrega física en clínica o envío digital con diseño exclusivo Numen. Listo para regalar.</p>
+      </div>
+      <div class="gift-value__item reveal d2">
+        <span class="gift-value__icon">○</span>
+        <div class="gift-value__title">Sin caducidad (1 año)</div>
+        <p class="gift-value__text">Válido durante 12 meses desde la fecha de compra. Sin prisas.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BONOS -->
+<section class="gift-options" id="bonos">
+  <div class="container">
+    <div class="gift-options__header reveal">
+      <span class="label">Elige tu bono</span>
+      <h2 class="h-section">Bonos regalo Numen</h2>
+    </div>
+    <div class="gift-options__grid">
+
+      <div class="gift-card reveal">
+        <div class="gift-card__top">
+          <span class="gift-card__label">Bono Essentials</span>
+          <div class="gift-card__name">Bono Bienestar</div>
+          <div class="gift-card__price">150€</div>
+          <div class="gift-card__includes">
+            <span class="gift-card__inc">Válido para cualquier tratamiento</span>
+            <span class="gift-card__inc">Primera valoración incluida</span>
+            <span class="gift-card__inc">12 meses de validez</span>
+          </div>
+        </div>
+        <div class="gift-card__bottom">
+          <a href="#solicitar-bono" class="btn btn--outline">Solicitar este bono</a>
+        </div>
+      </div>
+
+      <div class="gift-card gift-card--featured reveal d1">
+        <div class="gift-card__top">
+          <span class="gift-card__label">★ Más popular</span>
+          <div class="gift-card__name">Bono Numen Experience</div>
+          <div class="gift-card__price">300€</div>
+          <div class="gift-card__includes">
+            <span class="gift-card__inc">Válido para cualquier tratamiento</span>
+            <span class="gift-card__inc">Primera valoración incluida</span>
+            <span class="gift-card__inc">12 meses de validez</span>
+            <span class="gift-card__inc">Presentación exclusiva en caja</span>
+          </div>
+        </div>
+        <div class="gift-card__bottom">
+          <a href="#solicitar-bono" class="btn">Solicitar este bono</a>
+        </div>
+      </div>
+
+      <div class="gift-card reveal d2">
+        <div class="gift-card__top">
+          <span class="gift-card__label">Bono Premium</span>
+          <div class="gift-card__name">Bono Lujo</div>
+          <div class="gift-card__price">500€</div>
+          <div class="gift-card__includes">
+            <span class="gift-card__inc">Válido para cualquier tratamiento</span>
+            <span class="gift-card__inc">Consulta personalizada incluida</span>
+            <span class="gift-card__inc">12 meses de validez</span>
+            <span class="gift-card__inc">Presentación exclusiva en caja</span>
+            <span class="gift-card__inc">Envío a domicilio</span>
+          </div>
+        </div>
+        <div class="gift-card__bottom">
+          <a href="#solicitar-bono" class="btn btn--outline">Solicitar este bono</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- IMAGEN CENTRO -->
+<div class="gift-strip">
+  <div class="gift-strip__img">
+    <img src="img/clinic/escaparate.jpg" alt="A little time for you — Numen Medical Clinic">
+  </div>
+  <div class="gift-strip__text">
+    <span class="label">La experiencia Numen</span>
+    <h2 class="h-section">Un tiempo para ti</h2>
+    <p>"A little time for you." Eso es lo que significa Numen para nuestras pacientes: un espacio para parar, cuidarse y salir sintiéndose bien.</p>
+    <p>Cuando regalas Numen, no regalas un tratamiento. Regalas esa sensación.</p>
+  </div>
+</div>
+
+<!-- FORMULARIO BONO PERSONALIZADO -->
+<section class="gift-custom" id="solicitar-bono">
+  <div class="container">
+    <div class="gift-custom__inner">
+      <div class="gift-custom__text reveal">
+        <span class="label" style="color:rgba(255,255,255,0.3)">Solicitar bono</span>
+        <h2 class="h-section">Personaliza tu regalo</h2>
+        <p>Rellena el formulario y nos ponemos en contacto contigo para gestionar el pago y la entrega de tu bono regalo. También puedes llamarnos o escribirnos directamente.</p>
+        <p style="margin-top:0;font-size:0.75rem;opacity:0.4">Próximamente disponible con pago online directo.</p>
+      </div>
+      <form class="gift-custom__form reveal d1" action="https://formspree.io/f/maenbjvd" method="POST">
+        <input type="hidden" name="tipo" value="Solicitud bono regalo">
+        <input class="gift-custom__field" type="text" name="nombre" placeholder="Tu nombre" required>
+        <input class="gift-custom__field" type="email" name="email" placeholder="Tu correo" required>
+        <input class="gift-custom__field" type="tel" name="telefono" placeholder="Tu teléfono (opcional)">
+        <select class="gift-custom__field" name="bono" required style="background:rgba(255,255,255,0.07);color:rgba(255,255,255,0.7)">
+          <option value="" disabled selected>¿Qué bono te interesa?</option>
+          <option value="Bono Bienestar 150€">Bono Bienestar — 150€</option>
+          <option value="Numen Experience 300€">Numen Experience — 300€</option>
+          <option value="Bono Lujo 500€">Bono Lujo — 500€</option>
+          <option value="Importe personalizado">Importe personalizado</option>
+        </select>
+        <textarea class="gift-custom__field" name="mensaje" placeholder="¿Algún deseo especial? (opcional)" rows="3"></textarea>
+        <button type="submit" class="btn btn--wine">Solicitar bono regalo</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer__inner">
+      <div>
+        <img src="img/logos/logo-blanco.png" alt="Numen" class="footer__brand-logo" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+        <span class="footer__brand-logo-fb" style="display:none">NUMEN</span>
+        <p class="footer__tagline">Medicina estética y wellness premium.<br>Valdemoro, Madrid.</p>
+      </div>
+      <div>
+        <span class="footer__col-title">Clínica</span>
+        <nav class="footer__links">
+          <a href="tratamientos.html" class="footer__link">Tratamientos</a>
+          <a href="equipo.html"       class="footer__link">Equipo</a>
+          <a href="formaciones.html"  class="footer__link">Formaciones</a>
+          <a href="regala.html"       class="footer__link">Regala Numen</a>
+        </nav>
+      </div>
+      <div>
+        <span class="footer__col-title">Contacto</span>
+        <div class="footer__links">
+          <a href="contacto.html" class="footer__link">Pedir cita</a>
+          <span class="footer__link">Calle Narváez 6, Valdemoro</span>
+          <a href="https://www.instagram.com/numen.clinic" target="_blank" rel="noopener" class="footer__link">@numen.clinic</a>
+        </div>
+      </div>
+      <div>
+        <span class="footer__col-title">Legal</span>
+        <div class="footer__links">
+          <a href="#" class="footer__link">Aviso legal</a>
+          <a href="#" class="footer__link">Privacidad</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span class="footer__copy">© 2026 Numen Medical Clinic · Todos los derechos reservados</span>
+      <span class="footer__wine-mark" aria-hidden="true"></span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script>
+  // Nav cambia a light al pasar el hero
+  const navEl = document.getElementById('nav');
+  window.addEventListener('scroll', () => {
+    const heroH = document.querySelector('.gift-hero').offsetHeight;
+    if (window.scrollY > heroH * 0.8) {
+      navEl.classList.remove('nav--dark'); navEl.classList.add('nav--light');
+      navEl.querySelector('.nav__logo img').src = 'img/logos/logo-negro.png';
+      navEl.querySelector('.nav__burger').style.color = '';
+    } else {
+      navEl.classList.add('nav--dark'); navEl.classList.remove('nav--light');
+      navEl.querySelector('.nav__logo img').src = 'img/logos/logo-blanco.png';
+      navEl.querySelector('.nav__burger').style.color = '#fff';
+    }
+  }, { passive: true });
+</script>
+</body>
+</html>
