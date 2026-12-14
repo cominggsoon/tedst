@@ -6,12 +6,8 @@
   <meta name="description" content="Conoce al equipo médico de Numen Medical Clinic. Medicina estética de precisión con un enfoque humano y personalizado.">
   <title>Equipo — Numen Medical Clinic</title>
   <link rel="icon" type="image/png" href="img/logos/monograma.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/fonts.css">
   <link rel="stylesheet" href="css/main.css">
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-9DQ3HTP6N4"></script>
-  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-9DQ3HTP6N4');</script>
   <style>
   /* ── EQUIPO ───────────────────────── */
 
@@ -137,17 +133,18 @@
 <!-- NAV -->
 <header class="nav nav--light" id="nav">
   <div class="nav__inner">
-    <a href="index.html" class="nav__logo">
-      <img src="img/logos/logo-negro.png" alt="Numen"
-           onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
-      <span class="nav__logo-fb" style="display:none">NUMEN</span>
+    <a href="index.html" class="nav__logo" aria-label="Numen Medical Clinic — inicio">
+      <img class="logo-w" src="img/logos/wordmark-blanco.png" alt="Numen Medical Clinic">
+      <img class="logo-k" src="img/logos/wordmark-negro.png" alt="" aria-hidden="true">
     </a>
     <nav class="nav__links">
       <a href="tratamientos.html" class="nav__link" data-page="tratamientos.html">Tratamientos</a>
-      <a href="equipo.html"       class="nav__link" data-page="equipo.html">Equipo</a>
-      <a href="formaciones.html"  class="nav__link" data-page="formaciones.html">Formaciones</a>
-      <a href="regala.html"       class="nav__link" data-page="regala.html">Regala Numen</a>
-      <a href="contacto.html"     class="nav__link" data-page="contacto.html">Contacto</a>
+      <a href="equipo.html" class="nav__link" data-page="equipo.html">Equipo</a>
+      <a href="eventos.html" class="nav__link" data-page="eventos.html">Eventos</a>
+      <a href="club.html" class="nav__link" data-page="club.html">Club Numen</a>
+      <a href="formaciones.html" class="nav__link" data-page="formaciones.html">Formaciones</a>
+      <a href="regala.html" class="nav__link" data-page="regala.html">Regala</a>
+      <a href="contacto.html" class="nav__link" data-page="contacto.html">Contacto</a>
     </nav>
     <div class="nav__right">
       <a href="https://www.instagram.com/numen.clinic" target="_blank" rel="noopener" class="nav__ig" aria-label="Instagram">
@@ -164,10 +161,12 @@
 <div class="nav__mobile" id="nav-mobile">
   <span class="nav__mobile-close" id="nav-mobile-close">✕</span>
   <a href="tratamientos.html" class="nav__link">Tratamientos</a>
-  <a href="equipo.html"       class="nav__link">Equipo</a>
-  <a href="formaciones.html"  class="nav__link">Formaciones</a>
-  <a href="regala.html"       class="nav__link">Regala Numen</a>
-  <a href="contacto.html"     class="nav__link">Contacto</a>
+  <a href="equipo.html" class="nav__link">Equipo</a>
+  <a href="eventos.html" class="nav__link">Eventos</a>
+  <a href="club.html" class="nav__link">Club Numen</a>
+  <a href="formaciones.html" class="nav__link">Formaciones</a>
+  <a href="regala.html" class="nav__link">Regala</a>
+  <a href="contacto.html" class="nav__link">Contacto</a>
   <a href="contacto.html" class="btn btn--wine">Pedir cita</a>
 </div>
 
@@ -220,17 +219,14 @@
             Foto próximamente
           </div>
         </div>
-        <span class="label member__label">Fundadora &amp; Directora Médica</span>
-        <h3 class="member__name">Dra. [Nombre Apellido]</h3>
-        <div class="member__role">Médico Especialista en Estética</div>
+        <span class="label member__label">Directora Médica</span>
+        <h3 class="member__name">Dra. Cristina Rodríguez Alonso</h3>
+        <div class="member__role">Médica · Directora médica</div>
         <p class="member__bio">
-          Médico con formación en medicina estética avanzada y un enfoque centrado en la naturalidad y el bien-aging. Apasionada por los resultados que se notan pero no se ven, que mejoran sin cambiar.
+          Directora médica de Numen. Cada plan de tratamiento parte de su valoración personalizada: escuchar primero, proponer después.
         </p>
         <div class="member__creds">
-          <span class="member__cred">Licenciada en Medicina y Cirugía</span>
-          <span class="member__cred">Máster en Medicina Estética</span>
-          <span class="member__cred">Formación avanzada en técnicas inyectables</span>
-          <span class="member__cred">Miembro de la SEME</span>
+          <span class="member__cred">Médica colegiada n.º 282882830 · Colegio Oficial de Médicos de Madrid</span>
         </div>
       </div>
 
@@ -303,17 +299,18 @@
   <div class="container">
     <div class="footer__inner">
       <div>
-        <img src="img/logos/logo-blanco.png" alt="Numen" class="footer__brand-logo" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
-        <span class="footer__brand-logo-fb" style="display:none">NUMEN</span>
+        <img src="img/logos/wordmark-blanco.png" alt="Numen Medical Clinic" class="footer__brand-logo">
         <p class="footer__tagline">Medicina estética y wellness premium.<br>Valdemoro, Madrid.</p>
       </div>
       <div>
         <span class="footer__col-title">Clínica</span>
         <nav class="footer__links">
           <a href="tratamientos.html" class="footer__link">Tratamientos</a>
-          <a href="equipo.html"       class="footer__link">Equipo</a>
-          <a href="formaciones.html"  class="footer__link">Formaciones</a>
-          <a href="regala.html"       class="footer__link">Regala Numen</a>
+          <a href="equipo.html" class="footer__link">Equipo</a>
+          <a href="eventos.html" class="footer__link">Eventos</a>
+          <a href="club.html" class="footer__link">Club Numen</a>
+          <a href="formaciones.html" class="footer__link">Formaciones</a>
+          <a href="regala.html" class="footer__link">Regala Numen</a>
         </nav>
       </div>
       <div>
@@ -327,8 +324,10 @@
       <div>
         <span class="footer__col-title">Legal</span>
         <div class="footer__links">
-          <a href="#" class="footer__link">Aviso legal</a>
-          <a href="#" class="footer__link">Privacidad</a>
+          <a href="aviso-legal.html" class="footer__link">Aviso legal</a>
+          <a href="privacidad.html" class="footer__link">Privacidad</a>
+          <a href="cookies.html" class="footer__link">Cookies</a>
+          <button type="button" class="footer__btn" data-cookie-settings>Configurar cookies</button>
         </div>
       </div>
     </div>
@@ -340,5 +339,6 @@
 </footer>
 
 <script src="js/main.js"></script>
+<script src="js/consent.js"></script>
 </body>
 </html>

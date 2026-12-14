@@ -6,12 +6,8 @@
   <meta name="description" content="Pide cita en Numen Medical Clinic, Valdemoro. Primera valoración gratuita. Medicina estética y wellness en Madrid.">
   <title>Contacto & Cita — Numen Medical Clinic</title>
   <link rel="icon" type="image/png" href="img/logos/monograma.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/fonts.css">
   <link rel="stylesheet" href="css/main.css">
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-9DQ3HTP6N4"></script>
-  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-9DQ3HTP6N4');</script>
   <style>
   /* ── CONTACTO ───────────────────────── */
 
@@ -26,9 +22,6 @@
     background: var(--black); color: #fff;
     padding: 6rem 4rem; display: flex; flex-direction: column; justify-content: center;
     padding-top: calc(var(--nav-h) + 4rem);
-  }
-  .contact-info__logo {
-    height: 28px; width: auto; margin-bottom: 4rem; opacity: 0.6;
   }
   .contact-info .h-section { color: #fff; margin: 1rem 0 2rem; }
 
@@ -148,27 +141,28 @@
 <body>
 
 <!-- NAV -->
-<header class="nav nav--dark" id="nav">
+<header class="nav nav--light" id="nav">
   <div class="nav__inner">
-    <a href="index.html" class="nav__logo">
-      <img src="img/logos/logo-blanco.png" alt="Numen"
-           onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
-      <span class="nav__logo-fb" style="display:none">NUMEN</span>
+    <a href="index.html" class="nav__logo" aria-label="Numen Medical Clinic — inicio">
+      <img class="logo-w" src="img/logos/wordmark-blanco.png" alt="Numen Medical Clinic">
+      <img class="logo-k" src="img/logos/wordmark-negro.png" alt="" aria-hidden="true">
     </a>
     <nav class="nav__links">
       <a href="tratamientos.html" class="nav__link" data-page="tratamientos.html">Tratamientos</a>
-      <a href="equipo.html"       class="nav__link" data-page="equipo.html">Equipo</a>
-      <a href="formaciones.html"  class="nav__link" data-page="formaciones.html">Formaciones</a>
-      <a href="regala.html"       class="nav__link" data-page="regala.html">Regala Numen</a>
-      <a href="contacto.html"     class="nav__link" data-page="contacto.html">Contacto</a>
+      <a href="equipo.html" class="nav__link" data-page="equipo.html">Equipo</a>
+      <a href="eventos.html" class="nav__link" data-page="eventos.html">Eventos</a>
+      <a href="club.html" class="nav__link" data-page="club.html">Club Numen</a>
+      <a href="formaciones.html" class="nav__link" data-page="formaciones.html">Formaciones</a>
+      <a href="regala.html" class="nav__link" data-page="regala.html">Regala</a>
+      <a href="contacto.html" class="nav__link" data-page="contacto.html">Contacto</a>
     </nav>
     <div class="nav__right">
       <a href="https://www.instagram.com/numen.clinic" target="_blank" rel="noopener" class="nav__ig" aria-label="Instagram">
         <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
       </a>
-      <a href="#cita" class="btn btn--outline-white nav__cta">Pedir cita</a>
+      <a href="#cita" class="btn btn--wine nav__cta">Pedir cita</a>
     </div>
-    <button class="nav__burger" id="nav-burger" aria-label="Menú" style="color:#fff">
+    <button class="nav__burger" id="nav-burger" aria-label="Menú">
       <span></span><span></span><span></span>
     </button>
   </div>
@@ -177,11 +171,13 @@
 <div class="nav__mobile" id="nav-mobile">
   <span class="nav__mobile-close" id="nav-mobile-close">✕</span>
   <a href="tratamientos.html" class="nav__link">Tratamientos</a>
-  <a href="equipo.html"       class="nav__link">Equipo</a>
-  <a href="formaciones.html"  class="nav__link">Formaciones</a>
-  <a href="regala.html"       class="nav__link">Regala Numen</a>
-  <a href="contacto.html"     class="nav__link">Contacto</a>
-  <a href="contacto.html" class="btn btn--wine">Pedir cita</a>
+  <a href="equipo.html" class="nav__link">Equipo</a>
+  <a href="eventos.html" class="nav__link">Eventos</a>
+  <a href="club.html" class="nav__link">Club Numen</a>
+  <a href="formaciones.html" class="nav__link">Formaciones</a>
+  <a href="regala.html" class="nav__link">Regala</a>
+  <a href="contacto.html" class="nav__link">Contacto</a>
+  <a href="#cita" class="btn btn--wine">Pedir cita</a>
 </div>
 
 <!-- SPLIT LAYOUT -->
@@ -190,8 +186,6 @@
 
     <!-- IZQUIERDA: INFO -->
     <div class="contact-info">
-      <img src="img/logos/logo-blanco.png" alt="Numen" class="contact-info__logo"
-           onerror="this.style.display='none'">
       <span class="label" style="color:rgba(255,255,255,0.3)">Estamos aquí para ti</span>
       <h1 class="h-section">Pide tu cita</h1>
 
@@ -211,15 +205,16 @@
         <div class="contact-item">
           <span class="contact-item__label">Horario</span>
           <div class="contact-item__value">
-            Lunes a viernes: 10:00 — 20:00<br>
-            Sábados: consultar disponibilidad
+            Lunes a viernes<br>
+            10:00 — 14:00 y 16:00 — 20:00
           </div>
         </div>
         <div class="contact-item">
           <span class="contact-item__label">Contacto directo</span>
           <div class="contact-item__value">
-            <a href="https://wa.me/34XXXXXXXXX" target="_blank" rel="noopener">WhatsApp →</a><br>
-            <a href="mailto:hola@numen.clinic">hola@numen.clinic</a>
+            <a href="https://wa.me/34746062783" target="_blank" rel="noopener">WhatsApp →</a><br>
+            <a href="mailto:contacto@numenmedicalclinic.es">contacto@numenmedicalclinic.es</a><br>
+            <a href="tel:+34746062783">746 062 783</a>
           </div>
         </div>
       </div>
@@ -245,15 +240,16 @@
             ═══════════════════════════════════════════════
             INSTRUCCIONES PARA ACTIVAR EL EMBED DE FLOW:
             1. Ve a tu plataforma Flow y copia el código de embed o la URL
-            2. Reemplaza TODO este bloque placeholder por el iframe:
-               <iframe src="TU_URL_DE_FLOW" title="Reservar cita Numen" allow="payment"></iframe>
+            2. Reemplaza TODO este bloque placeholder por el iframe. IMPORTANTE (cookies): usa data-consent-src en vez de src
+               y quita el bloque placeholder solo cuando el iframe esté probado; así no carga hasta que se acepte el contenido externo:
+               <iframe hidden data-consent-src="TU_URL_DE_FLOW" title="Reservar cita Numen" allow="payment"></iframe>
             ═══════════════════════════════════════════════
           -->
           <div class="booking-embed__placeholder">
             <span style="font-family:'Bebas Neue',sans-serif;font-size:3rem;color:var(--stone)">NM</span>
             <h2 class="h-section">Reserva online</h2>
             <p>El sistema de citas estará disponible próximamente. Mientras tanto, escríbenos directamente.</p>
-            <a href="https://wa.me/34XXXXXXXXX" target="_blank" rel="noopener" class="btn btn--wine">Contactar por WhatsApp</a>
+            <a href="https://wa.me/34746062783" target="_blank" rel="noopener" class="btn btn--wine">Contactar por WhatsApp</a>
           </div>
         </div>
       </div>
@@ -294,7 +290,9 @@
             <label class="form-label">¿Qué esperas de Numen? <span style="font-weight:400;text-transform:none;letter-spacing:0">(opcional)</span></label>
             <textarea class="form-input" name="mensaje" placeholder="Cuéntanos lo que quieras..."></textarea>
           </div>
-          <button type="submit" class="btn btn--wine" style="width:100%;text-align:center">Enviar solicitud</button>
+          <label class="consent-check"><input type="checkbox" name="acepta_privacidad" value="si" required><span>He leído y acepto la <a href="privacidad.html" target="_blank" rel="noopener">Política de Privacidad</a>.</span></label>
+<button type="submit" class="btn btn--wine" style="width:100%;text-align:center">Enviar solicitud</button>
+<p class="form-legal"><strong>Responsable:</strong> Numen Medical Clinic (<a href="aviso-legal.html" target="_blank" rel="noopener">datos completos</a>). <strong>Finalidad:</strong> atender tu solicitud de cita o información. <strong>Legitimación:</strong> tu consentimiento. <strong>Destinatarios:</strong> el proveedor que gestiona el envío de formularios. <strong>Derechos:</strong> acceso, rectificación, supresión y otros, como se explica en la <a href="privacidad.html" target="_blank" rel="noopener">Política de Privacidad</a>. Por favor, no incluyas datos clínicos detallados: los hablaremos contigo en consulta.</p>
         </form>
       </div>
 
@@ -311,8 +309,15 @@
       3. Reemplaza el div de placeholder por el iframe de Google Maps
       ═══════════════════════════════════════════════
     -->
-    <iframe
-      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3041.3!2d-3.671!3d40.191!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNDDCsDExJzI3LjYiTiAzwrA0MCcxNS42Ilc!5e0!3m2!1ses!2ses!4v1700000000000!5m2!1ses!2ses"
+    <div class="consent-placeholder">
+      <p>Para mostrarte el mapa necesitamos tu permiso para cargar contenido de Google Maps, que puede instalar cookies.</p>
+      <div class="consent-placeholder__links">
+        <button type="button" class="btn btn--wine" data-consent-accept-external>Cargar mapa</button>
+        <a class="btn btn--outline" href="https://www.google.com/maps/search/?api=1&query=Calle+Narv%C3%A1ez+6+Valdemoro" target="_blank" rel="noopener">Abrir en Google Maps</a>
+      </div>
+    </div>
+    <iframe hidden class="consent-iframe"
+      data-consent-src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3041.3!2d-3.671!3d40.191!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNDDCsDExJzI3LjYiTiAzwrA0MCcxNS42Ilc!5e0!3m2!1ses!2ses!4v1700000000000!5m2!1ses!2ses"
       title="Numen Medical Clinic — Calle Narváez 6, Valdemoro"
       allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
       style="display:block;width:100%;height:420px;border:none">
@@ -332,12 +337,66 @@
       <div class="map-info__item">
         <div class="map-info__title">Horario</div>
         <div class="map-info__value">
-          Lunes – Viernes: 10:00 – 20:00<br>
-          Sábados: consultar disponibilidad
+          Lunes a viernes<br>
+          10:00 – 14:00 y 16:00 – 20:00
         </div>
       </div>
     </div>
   </div>
+
+<!-- ════════ RESEÑA ════════ -->
+<section class="review" id="resena">
+  <div class="container">
+    <div class="review__head reveal">
+      <div class="review__stars" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.9 7.1.6-5.4 4.7 1.7 7.3L12 17.8 5.7 21.5l1.7-7.3L2 9.5l7.1-.6z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.9 7.1.6-5.4 4.7 1.7 7.3L12 17.8 5.7 21.5l1.7-7.3L2 9.5l7.1-.6z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.9 7.1.6-5.4 4.7 1.7 7.3L12 17.8 5.7 21.5l1.7-7.3L2 9.5l7.1-.6z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.9 7.1.6-5.4 4.7 1.7 7.3L12 17.8 5.7 21.5l1.7-7.3L2 9.5l7.1-.6z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.9 7.1.6-5.4 4.7 1.7 7.3L12 17.8 5.7 21.5l1.7-7.3L2 9.5l7.1-.6z"/></svg>
+      </div>
+      <span class="label">Tu opinión importa</span>
+      <h2 class="h-section">Déjanos tu reseña</h2>
+      <p>Cada comentario nos ayuda a seguir cuidando los detalles y a que otras personas nos encuentren. Gracias por dedicarnos unos minutos.</p>
+    </div>
+
+    <div class="review__grid">
+      <div class="review__card reveal">
+        <div class="review__num">01</div>
+        <h3 class="review__title">Cuéntalo en Google</h3>
+        <p class="review__text">Tu reseña pública es la mejor forma de ayudar a que más personas conozcan Numen. Te lleva un minuto.</p>
+        <ol class="review__steps">
+          <li>Se abre nuestra ficha en Google Maps.</li>
+          <li>Pulsa «Escribir una reseña».</li>
+          <li>Cuéntanos cómo ha sido tu experiencia.</li>
+        </ol>
+        <!-- Para ir directo al cuadro de reseña: sustituye el enlace por
+             https://search.google.com/local/writereview?placeid=TU_PLACE_ID
+             (Place ID en Google Business Profile → "Pedir reseñas") -->
+        <a href="https://www.google.com/maps/search/?api=1&query=Numen+Medical+Clinic+Valdemoro" target="_blank" rel="noopener" class="btn btn--wine">Escribir reseña en Google</a>
+      </div>
+
+      <div class="review__card reveal d1">
+        <div class="review__num">02</div>
+        <h3 class="review__title">Escríbenos directamente</h3>
+        <p class="review__text">¿Prefieres contárnoslo a nosotras? Lo leemos todo personalmente.</p>
+        <form class="review__form" action="https://formspree.io/f/maenbjvd" method="POST">
+          <input type="hidden" name="tipo" value="Opinión / reseña">
+          <div class="review__rate" role="radiogroup" aria-label="Valoración de 1 a 5 estrellas">
+            <input type="radio" id="rv5" name="valoracion" value="5"><label for="rv5" title="5 estrellas">★</label>
+            <input type="radio" id="rv4" name="valoracion" value="4"><label for="rv4" title="4 estrellas">★</label>
+            <input type="radio" id="rv3" name="valoracion" value="3"><label for="rv3" title="3 estrellas">★</label>
+            <input type="radio" id="rv2" name="valoracion" value="2"><label for="rv2" title="2 estrellas">★</label>
+            <input type="radio" id="rv1" name="valoracion" value="1"><label for="rv1" title="1 estrella">★</label>
+          </div>
+          <input class="review__input" type="text" name="nombre" placeholder="Tu nombre (opcional)">
+          <textarea class="review__input" name="comentario" rows="3" placeholder="¿Cómo ha sido tu experiencia en Numen?" required></textarea>
+          <label class="consent-check"><input type="checkbox" name="acepta_privacidad" value="si" required><span>He leído y acepto la <a href="privacidad.html" target="_blank" rel="noopener">Política de Privacidad</a>.</span></label>
+<label class="consent-check"><input type="checkbox" name="autoriza_publicacion" value="si"><span>Autorizo a publicar mi comentario en la web de Numen, sin apellidos (opcional).</span></label>
+<button type="submit" class="btn btn--outline btn--ghost-dark">Enviar opinión</button>
+<p class="form-legal"><strong>Responsable:</strong> Numen Medical Clinic (<a href="aviso-legal.html" target="_blank" rel="noopener">datos completos</a>). <strong>Finalidad:</strong> recoger y, si lo autorizas, publicar tu opinión. <strong>Legitimación:</strong> tu consentimiento. <strong>Destinatarios:</strong> el proveedor que gestiona el envío de formularios. <strong>Derechos:</strong> acceso, rectificación, supresión y otros, como se explica en la <a href="privacidad.html" target="_blank" rel="noopener">Política de Privacidad</a>.</p>
+        </form>
+      </div>
+    </div>
+    <!-- Cuando tengas reseñas reales de pacientes que te den permiso, añádelas aquí como citas con su nombre o iniciales. -->
+  </div>
+</section>
 
 </main>
 
@@ -346,17 +405,18 @@
   <div class="container">
     <div class="footer__inner">
       <div>
-        <img src="img/logos/logo-blanco.png" alt="Numen" class="footer__brand-logo" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
-        <span class="footer__brand-logo-fb" style="display:none">NUMEN</span>
+        <img src="img/logos/wordmark-blanco.png" alt="Numen Medical Clinic" class="footer__brand-logo">
         <p class="footer__tagline">Medicina estética y wellness premium.<br>Valdemoro, Madrid.</p>
       </div>
       <div>
         <span class="footer__col-title">Clínica</span>
         <nav class="footer__links">
           <a href="tratamientos.html" class="footer__link">Tratamientos</a>
-          <a href="equipo.html"       class="footer__link">Equipo</a>
-          <a href="formaciones.html"  class="footer__link">Formaciones</a>
-          <a href="regala.html"       class="footer__link">Regala Numen</a>
+          <a href="equipo.html" class="footer__link">Equipo</a>
+          <a href="eventos.html" class="footer__link">Eventos</a>
+          <a href="club.html" class="footer__link">Club Numen</a>
+          <a href="formaciones.html" class="footer__link">Formaciones</a>
+          <a href="regala.html" class="footer__link">Regala Numen</a>
         </nav>
       </div>
       <div>
@@ -370,8 +430,10 @@
       <div>
         <span class="footer__col-title">Legal</span>
         <div class="footer__links">
-          <a href="#" class="footer__link">Aviso legal</a>
-          <a href="#" class="footer__link">Privacidad</a>
+          <a href="aviso-legal.html" class="footer__link">Aviso legal</a>
+          <a href="privacidad.html" class="footer__link">Privacidad</a>
+          <a href="cookies.html" class="footer__link">Cookies</a>
+          <button type="button" class="footer__btn" data-cookie-settings>Configurar cookies</button>
         </div>
       </div>
     </div>
@@ -383,6 +445,7 @@
 </footer>
 
 <script src="js/main.js"></script>
+<script src="js/consent.js"></script>
 <script>
   // Tabs reserva
   const tabs = document.querySelectorAll('.booking-tab');
@@ -395,20 +458,6 @@
       document.getElementById('panel-' + tab.dataset.panel).classList.add('active');
     });
   });
-
-  // Nav oscuro → claro al hacer scroll
-  const navEl = document.getElementById('nav');
-  window.addEventListener('scroll', () => {
-    if (window.scrollY > 80) {
-      navEl.classList.remove('nav--dark'); navEl.classList.add('nav--light');
-      navEl.querySelector('.nav__logo img').src = 'img/logos/logo-negro.png';
-      navEl.querySelector('.nav__burger').style.color = '';
-    } else {
-      navEl.classList.add('nav--dark'); navEl.classList.remove('nav--light');
-      navEl.querySelector('.nav__logo img').src = 'img/logos/logo-blanco.png';
-      navEl.querySelector('.nav__burger').style.color = '#fff';
-    }
-  }, { passive: true });
 </script>
 </body>
 </html>

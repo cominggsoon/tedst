@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Eventos y jornadas en Numen Medical Clinic, Valdemoro. Puertas abiertas, demostraciones y experiencias exclusivas.">
+  <title>Eventos — Numen Medical Clinic</title>
+  <link rel="icon" type="image/png" href="img/logos/monograma.png">
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/main.css">
+  <style>
+  /* ── EVENTOS ───────────────────────── */
+
+  /* Evento destacado (próximo) */
+  .event-featured {
+    padding: 6rem 0; background: var(--white);
+  }
+  .event-featured__inner {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 5rem; align-items: center;
+  }
+  .event-featured__date-block {
+    display: flex; flex-direction: column; gap: 0;
+  }
+  .event-featured__day {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: clamp(6rem, 14vw, 11rem);
+    line-height: 0.9; color: var(--wine); display: block;
+  }
+  .event-featured__month {
+    font-size: 0.65rem; letter-spacing: 0.35em; text-transform: uppercase;
+    color: var(--muted); margin-top: 0.5rem; display: block;
+  }
+  .event-featured__weekday {
+    font-size: 0.65rem; letter-spacing: 0.25em; text-transform: uppercase;
+    color: var(--muted); margin-top: 0.3rem;
+  }
+  .event-featured__divider {
+    width: 40px; height: 1px; background: var(--wine); margin: 2rem 0;
+  }
+  .event-featured__info {}
+  .event-featured__info .h-section { margin: 0.8rem 0 1.2rem; }
+  .event-featured__info p {
+    font-size: 0.82rem; color: var(--muted); line-height: 1.9; margin-bottom: 1.5rem;
+  }
+  .event-featured__details {
+    display: flex; flex-direction: column; gap: 0.6rem; margin-bottom: 2rem;
+  }
+  .event-detail {
+    display: flex; gap: 0.8rem; align-items: baseline;
+    font-size: 0.75rem; color: var(--muted);
+  }
+  .event-detail__label {
+    font-size: 0.55rem; letter-spacing: 0.2em; text-transform: uppercase;
+    color: var(--wine); min-width: 70px; flex-shrink: 0;
+  }
+  .event-featured__badge {
+    display: inline-flex; align-items: center; gap: 0.4rem;
+    font-size: 0.55rem; letter-spacing: 0.2em; text-transform: uppercase;
+    background: var(--wine); color: #fff; padding: 0.4rem 1rem;
+    margin-bottom: 1.5rem;
+  }
+  .event-featured__badge::before {
+    content: ''; width: 6px; height: 6px; border-radius: 50%;
+    background: #fff; animation: blink 1.4s infinite;
+  }
+  @keyframes blink { 0%,100%{opacity:1} 50%{opacity:0.3} }
+
+  /* Qué habrá */
+  .event-includes {
+    padding: 5rem 0; background: var(--black); color: #fff;
+  }
+  .event-includes__grid {
+    display: grid; grid-template-columns: repeat(4, 1fr); gap: 2rem; margin-top: 3rem;
+  }
+  .event-inc {
+    padding-top: 1.5rem; border-top: 1px solid rgba(255,255,255,0.1);
+  }
+  .event-inc__icon { font-size: 1.4rem; display: block; margin-bottom: 1rem; }
+  .event-inc__title {
+    font-size: 0.7rem; letter-spacing: 0.15em; text-transform: uppercase;
+    font-weight: 500; margin-bottom: 0.6rem;
+  }
+  .event-inc__text { font-size: 0.75rem; opacity: 0.4; line-height: 1.8; }
+
+  /* Strip imagen */
+  .event-strip {
+    display: grid; grid-template-columns: 1fr 1fr; min-height: 420px;
+  }
+  .event-strip__text {
+    background: var(--wine); padding: 5rem 4rem;
+    display: flex; flex-direction: column; justify-content: center; color: #fff;
+  }
+  .event-strip__text .h-section { color: #fff; margin: 1rem 0 1.2rem; }
+  .event-strip__text p { font-size: 0.82rem; opacity: 0.65; line-height: 1.9; margin-bottom: 2rem; }
+  .event-strip__img { overflow: hidden; }
+  .event-strip__img img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+  /* Formulario inscripción */
+  .event-signup {
+    padding: 6rem 0; background: var(--cream);
+  }
+  .event-signup__inner {
+    max-width: 560px; margin: 0 auto; text-align: center;
+  }
+  .event-signup__inner .h-section { margin: 0.8rem 0 0.6rem; }
+  .event-signup__inner p { font-size: 0.82rem; color: var(--muted); margin-bottom: 2.5rem; }
+  .event-form {
+    display: flex; flex-direction: column; gap: 1rem; text-align: left;
+  }
+  .event-form__input {
+    width: 100%; padding: 1rem 1.2rem;
+    border: 1px solid var(--stone); background: var(--white);
+    font-size: 0.8rem; font-family: inherit; font-weight: 300;
+    color: var(--text); outline: none; transition: border-color 0.2s;
+  }
+  .event-form__input:focus { border-color: var(--wine); }
+  .event-form__row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+  .event-form__submit { text-align: center; margin-top: 0.5rem; }
+  .event-form__note {
+    font-size: 0.65rem; color: var(--muted); text-align: center; opacity: 0.6;
+  }
+
+  /* Próximos eventos — lista */
+  .events-list { padding: 5rem 0; }
+  .events-list__header { margin-bottom: 3rem; }
+  .events-row {
+    display: grid; grid-template-columns: 100px 1fr auto;
+    gap: 2.5rem; align-items: center;
+    padding: 2rem 0; border-top: 1px solid var(--stone);
+  }
+  .events-row:last-child { border-bottom: 1px solid var(--stone); }
+  .events-row__date { text-align: center; }
+  .events-row__day {
+    font-family: 'Bebas Neue', sans-serif; font-size: 2.4rem;
+    color: var(--wine); line-height: 1; display: block;
+  }
+  .events-row__month {
+    font-size: 0.55rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--muted);
+  }
+  .events-row__title { font-size: 0.85rem; letter-spacing: 0.06em; margin-bottom: 0.4rem; }
+  .events-row__sub { font-size: 0.75rem; color: var(--muted); }
+
+  @media (max-width: 1024px) {
+    .event-includes__grid { grid-template-columns: 1fr 1fr; }
+  }
+  @media (max-width: 768px) {
+    .event-featured__inner { grid-template-columns: 1fr; }
+    .event-strip { grid-template-columns: 1fr; }
+    .event-strip__img { min-height: 280px; order: -1; }
+    .event-strip__text { padding: 3rem 2rem; }
+    .event-includes__grid { grid-template-columns: 1fr 1fr; }
+    .event-form__row { grid-template-columns: 1fr; }
+    .events-row { grid-template-columns: 70px 1fr; }
+    .events-row > .btn { display: none; }
+  }
+  @media (max-width: 480px) {
+    .event-includes__grid { grid-template-columns: 1fr; }
+  }
+  </style>
+</head>
+<body>
+
+<!-- NAV -->
+<header class="nav nav--light" id="nav">
+  <div class="nav__inner">
+    <a href="index.html" class="nav__logo" aria-label="Numen Medical Clinic — inicio">
+      <img class="logo-w" src="img/logos/wordmark-blanco.png" alt="Numen Medical Clinic">
+      <img class="logo-k" src="img/logos/wordmark-negro.png" alt="" aria-hidden="true">
+    </a>
+    <nav class="nav__links">
+      <a href="tratamientos.html" class="nav__link" data-page="tratamientos.html">Tratamientos</a>
+      <a href="equipo.html" class="nav__link" data-page="equipo.html">Equipo</a>
+      <a href="eventos.html" class="nav__link" data-page="eventos.html">Eventos</a>
+      <a href="club.html" class="nav__link" data-page="club.html">Club Numen</a>
+      <a href="formaciones.html" class="nav__link" data-page="formaciones.html">Formaciones</a>
+      <a href="regala.html" class="nav__link" data-page="regala.html">Regala</a>
+      <a href="contacto.html" class="nav__link" data-page="contacto.html">Contacto</a>
+    </nav>
+    <div class="nav__right">
+      <a href="https://www.instagram.com/numen.clinic" target="_blank" rel="noopener" class="nav__ig" aria-label="Instagram">
+        <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+      </a>
+      <a href="contacto.html" class="btn btn--wine nav__cta">Pedir cita</a>
+    </div>
+    <button class="nav__burger" id="nav-burger" aria-label="Menú">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<div class="nav__mobile" id="nav-mobile">
+  <span class="nav__mobile-close" id="nav-mobile-close">✕</span>
+  <a href="tratamientos.html" class="nav__link">Tratamientos</a>
+  <a href="equipo.html" class="nav__link">Equipo</a>
+  <a href="eventos.html" class="nav__link">Eventos</a>
+  <a href="club.html" class="nav__link">Club Numen</a>
+  <a href="formaciones.html" class="nav__link">Formaciones</a>
+  <a href="regala.html" class="nav__link">Regala</a>
+  <a href="contacto.html" class="nav__link">Contacto</a>
+  <a href="contacto.html" class="btn btn--wine">Pedir cita</a>
+</div>
+
+<!-- PAGE HERO -->
+<section class="page-hero">
+  <div class="page-hero__bg" style="background-image:url('img/clinic/recepcion.jpg')"></div>
+  <div class="container">
+    <div class="page-hero__content">
+      <span class="label page-hero__label">Numen Medical Clinic</span>
+      <h1 class="h-display page-hero__title">Eventos</h1>
+      <p class="page-hero__sub">Experiencias, jornadas y momentos Numen</p>
+    </div>
+  </div>
+</section>
+
+<!-- EVENTO DESTACADO -->
+<section class="event-featured">
+  <div class="container">
+    <div class="event-featured__inner">
+
+      <div class="reveal">
+        <span class="event-featured__badge">Próximo evento</span>
+        <div class="event-featured__date-block">
+          <span class="event-featured__day">04</span>
+          <span class="event-featured__month">Diciembre · 2026</span>
+          <span class="event-featured__weekday">Viernes</span>
+        </div>
+      </div>
+
+      <div class="event-featured__info reveal d1">
+        <span class="label">Jornada de puertas abiertas</span>
+        <h2 class="h-section">Ven a conocer Numen</h2>
+        <p>Te abrimos las puertas de la clínica para que la conozcas de primera mano, resuelvas tus dudas con nuestro equipo médico y descubras todo lo que la medicina estética puede hacer por ti.</p>
+        <p>Una tarde especial en un entorno que apetece vivir.</p>
+
+        <div class="event-featured__details">
+          <div class="event-detail">
+            <span class="event-detail__label">Fecha</span>
+            Viernes 4 de diciembre de 2026
+          </div>
+          <div class="event-detail">
+            <span class="event-detail__label">Dónde</span>
+            Numen Medical Clinic · Calle Narváez 6, Valdemoro
+          </div>
+          <div class="event-detail">
+            <span class="event-detail__label">Incluye</span>
+            Demostraciones, valoraciones gratuitas y copa de bienvenida
+          </div>
+          <div class="event-detail">
+            <span class="event-detail__label">Aforo</span>
+            Plazas limitadas — inscripción previa
+          </div>
+        </div>
+
+        <a href="#inscripcion" class="btn btn--wine">Reservar mi plaza</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- QUÉ HABRÁ -->
+<section class="event-includes">
+  <div class="container">
+    <div class="reveal">
+      <span class="label" style="color:rgba(255,255,255,0.3)">¿Qué habrá?</span>
+      <h2 class="h-section" style="color:#fff;margin-top:0.8rem">Una tarde para descubrir Numen</h2>
+    </div>
+    <div class="event-includes__grid">
+      <div class="event-inc reveal">
+        <span class="event-inc__icon">✦</span>
+        <div class="event-inc__title">Visita a la clínica</div>
+        <p class="event-inc__text">Conoce nuestros espacios, el ambiente y los detalles que hacen de Numen un lugar diferente.</p>
+      </div>
+      <div class="event-inc reveal d1">
+        <span class="event-inc__icon">⚕️</span>
+        <div class="event-inc__title">Valoraciones gratuitas</div>
+        <p class="event-inc__text">Consulta personalizada con nuestro equipo médico. Sin compromiso, con toda la información.</p>
+      </div>
+      <div class="event-inc reveal d2">
+        <span class="event-inc__icon">◇</span>
+        <div class="event-inc__title">Demostraciones</div>
+        <p class="event-inc__text">Ve de cerca cómo son nuestros tratamientos y resuelve todas tus dudas en directo.</p>
+      </div>
+      <div class="event-inc reveal d3">
+        <span class="event-inc__icon">○</span>
+        <div class="event-inc__title">Copa de bienvenida</div>
+        <p class="event-inc__text">Un ambiente cálido para conocernos, sin prisas. El principio de algo bonito.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STRIP -->
+<div class="event-strip">
+  <div class="event-strip__text">
+    <span class="label" style="color:rgba(255,255,255,0.35)">4 de diciembre</span>
+    <h2 class="h-section">Plazas limitadas</h2>
+    <p>Queremos que sea una experiencia íntima y personalizada. Reserva tu plaza ahora para asegurar tu sitio.</p>
+    <a href="#inscripcion" class="btn btn--outline-white">Reservar ahora</a>
+  </div>
+  <div class="event-strip__img">
+    <img src="img/clinic/escaparate.jpg" alt="A little time for you — Numen">
+  </div>
+</div>
+
+<!-- FORMULARIO INSCRIPCIÓN -->
+<section class="event-signup" id="inscripcion">
+  <div class="container">
+    <div class="event-signup__inner">
+      <span class="label">Reserva tu plaza</span>
+      <h2 class="h-section">Jornada puertas abiertas · 4 dic</h2>
+      <p>Rellena tus datos y te confirmamos por WhatsApp o correo. ¡Te esperamos!</p>
+
+      <form class="event-form" action="https://formspree.io/f/maenbjvd" method="POST">
+        <input type="hidden" name="tipo" value="Inscripción puertas abiertas 4 dic 2026">
+        <div class="event-form__row">
+          <input class="event-form__input" type="text" name="nombre" placeholder="Tu nombre" required>
+          <input class="event-form__input" type="tel" name="telefono" placeholder="Tu teléfono" required>
+        </div>
+        <input class="event-form__input" type="email" name="email" placeholder="Tu correo (opcional)">
+        <textarea class="event-form__input" name="mensaje" rows="2"
+          placeholder="¿Hay algo concreto que te interese consultar? (opcional)"></textarea>
+        <div class="event-form__submit">
+          <label class="consent-check"><input type="checkbox" name="acepta_privacidad" value="si" required><span>He leído y acepto la <a href="privacidad.html" target="_blank" rel="noopener">Política de Privacidad</a>.</span></label>
+<label class="consent-check"><input type="checkbox" name="acepta_comunicaciones" value="si"><span>Quiero recibir novedades y eventos de Numen por correo electrónico (opcional).</span></label>
+<button type="submit" class="btn btn--wine">Confirmar asistencia</button>
+<p class="form-legal"><strong>Responsable:</strong> Numen Medical Clinic (<a href="aviso-legal.html" target="_blank" rel="noopener">datos completos</a>). <strong>Finalidad:</strong> gestionar tu inscripción a la jornada. <strong>Legitimación:</strong> tu consentimiento. <strong>Destinatarios:</strong> el proveedor que gestiona el envío de formularios. <strong>Derechos:</strong> acceso, rectificación, supresión y otros, como se explica en la <a href="privacidad.html" target="_blank" rel="noopener">Política de Privacidad</a>.</p>
+        </div>
+        <p class="event-form__note">Te confirmaremos la plaza por WhatsApp o correo en menos de 24h.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer__inner">
+      <div>
+        <img src="img/logos/wordmark-blanco.png" alt="Numen Medical Clinic" class="footer__brand-logo">
+        <p class="footer__tagline">Medicina estética y wellness premium.<br>Valdemoro, Madrid.</p>
+      </div>
+      <div>
+        <span class="footer__col-title">Clínica</span>
+        <nav class="footer__links">
+          <a href="tratamientos.html" class="footer__link">Tratamientos</a>
+          <a href="equipo.html" class="footer__link">Equipo</a>
+          <a href="eventos.html" class="footer__link">Eventos</a>
+          <a href="club.html" class="footer__link">Club Numen</a>
+          <a href="formaciones.html" class="footer__link">Formaciones</a>
+          <a href="regala.html" class="footer__link">Regala Numen</a>
+        </nav>
+      </div>
+      <div>
+        <span class="footer__col-title">Contacto</span>
+        <div class="footer__links">
+          <a href="contacto.html" class="footer__link">Pedir cita</a>
+          <span class="footer__link">Calle Narváez 6, Valdemoro</span>
+          <a href="https://www.instagram.com/numen.clinic" target="_blank" rel="noopener" class="footer__link">@numen.clinic</a>
+        </div>
+      </div>
+      <div>
+        <span class="footer__col-title">Legal</span>
+        <div class="footer__links">
+          <a href="aviso-legal.html" class="footer__link">Aviso legal</a>
+          <a href="privacidad.html" class="footer__link">Privacidad</a>
+          <a href="cookies.html" class="footer__link">Cookies</a>
+          <button type="button" class="footer__btn" data-cookie-settings>Configurar cookies</button>
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span class="footer__copy">© 2026 Numen Medical Clinic · Todos los derechos reservados</span>
+      <span class="footer__wine-mark" aria-hidden="true"></span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script src="js/consent.js"></script>
+</body>
+</html>

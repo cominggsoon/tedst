@@ -6,12 +6,8 @@
   <meta name="description" content="Regala una experiencia Numen. Bonos regalo para tratamientos de medicina estética y wellness. El regalo que cuida.">
   <title>Regala Numen — Numen Medical Clinic</title>
   <link rel="icon" type="image/png" href="img/logos/monograma.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/fonts.css">
   <link rel="stylesheet" href="css/main.css">
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-9DQ3HTP6N4"></script>
-  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-9DQ3HTP6N4');</script>
   <style>
   /* ── REGALA NUMEN ───────────────────── */
 
@@ -167,25 +163,26 @@
 <!-- NAV -->
 <header class="nav nav--dark" id="nav">
   <div class="nav__inner">
-    <a href="index.html" class="nav__logo">
-      <img src="img/logos/logo-blanco.png" alt="Numen"
-           onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
-      <span class="nav__logo-fb" style="display:none">NUMEN</span>
+    <a href="index.html" class="nav__logo" aria-label="Numen Medical Clinic — inicio">
+      <img class="logo-w" src="img/logos/wordmark-blanco.png" alt="Numen Medical Clinic">
+      <img class="logo-k" src="img/logos/wordmark-negro.png" alt="" aria-hidden="true">
     </a>
     <nav class="nav__links">
       <a href="tratamientos.html" class="nav__link" data-page="tratamientos.html">Tratamientos</a>
-      <a href="equipo.html"       class="nav__link" data-page="equipo.html">Equipo</a>
-      <a href="formaciones.html"  class="nav__link" data-page="formaciones.html">Formaciones</a>
-      <a href="regala.html"       class="nav__link" data-page="regala.html">Regala Numen</a>
-      <a href="contacto.html"     class="nav__link" data-page="contacto.html">Contacto</a>
+      <a href="equipo.html" class="nav__link" data-page="equipo.html">Equipo</a>
+      <a href="eventos.html" class="nav__link" data-page="eventos.html">Eventos</a>
+      <a href="club.html" class="nav__link" data-page="club.html">Club Numen</a>
+      <a href="formaciones.html" class="nav__link" data-page="formaciones.html">Formaciones</a>
+      <a href="regala.html" class="nav__link" data-page="regala.html">Regala</a>
+      <a href="contacto.html" class="nav__link" data-page="contacto.html">Contacto</a>
     </nav>
     <div class="nav__right">
       <a href="https://www.instagram.com/numen.clinic" target="_blank" rel="noopener" class="nav__ig" aria-label="Instagram">
         <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
       </a>
-      <a href="contacto.html" class="btn btn--outline-white nav__cta">Pedir cita</a>
+      <a href="contacto.html" class="btn btn--wine nav__cta">Pedir cita</a>
     </div>
-    <button class="nav__burger" id="nav-burger" aria-label="Menú" style="color:#fff">
+    <button class="nav__burger" id="nav-burger" aria-label="Menú">
       <span></span><span></span><span></span>
     </button>
   </div>
@@ -194,10 +191,12 @@
 <div class="nav__mobile" id="nav-mobile">
   <span class="nav__mobile-close" id="nav-mobile-close">✕</span>
   <a href="tratamientos.html" class="nav__link">Tratamientos</a>
-  <a href="equipo.html"       class="nav__link">Equipo</a>
-  <a href="formaciones.html"  class="nav__link">Formaciones</a>
-  <a href="regala.html"       class="nav__link">Regala Numen</a>
-  <a href="contacto.html"     class="nav__link">Contacto</a>
+  <a href="equipo.html" class="nav__link">Equipo</a>
+  <a href="eventos.html" class="nav__link">Eventos</a>
+  <a href="club.html" class="nav__link">Club Numen</a>
+  <a href="formaciones.html" class="nav__link">Formaciones</a>
+  <a href="regala.html" class="nav__link">Regala</a>
+  <a href="contacto.html" class="nav__link">Contacto</a>
   <a href="contacto.html" class="btn btn--wine">Pedir cita</a>
 </div>
 
@@ -335,7 +334,9 @@
           <option value="Importe personalizado">Importe personalizado</option>
         </select>
         <textarea class="gift-custom__field" name="mensaje" placeholder="¿Algún deseo especial? (opcional)" rows="3"></textarea>
-        <button type="submit" class="btn btn--wine">Solicitar bono regalo</button>
+        <label class="consent-check"><input type="checkbox" name="acepta_privacidad" value="si" required><span>He leído y acepto la <a href="privacidad.html" target="_blank" rel="noopener">Política de Privacidad</a>.</span></label>
+<button type="submit" class="btn btn--wine">Solicitar bono regalo</button>
+<p class="form-legal"><strong>Responsable:</strong> Numen Medical Clinic (<a href="aviso-legal.html" target="_blank" rel="noopener">datos completos</a>). <strong>Finalidad:</strong> gestionar tu solicitud de bono regalo. <strong>Legitimación:</strong> tu consentimiento. <strong>Destinatarios:</strong> el proveedor que gestiona el envío de formularios. <strong>Derechos:</strong> acceso, rectificación, supresión y otros, como se explica en la <a href="privacidad.html" target="_blank" rel="noopener">Política de Privacidad</a>.</p>
       </form>
     </div>
   </div>
@@ -346,17 +347,18 @@
   <div class="container">
     <div class="footer__inner">
       <div>
-        <img src="img/logos/logo-blanco.png" alt="Numen" class="footer__brand-logo" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
-        <span class="footer__brand-logo-fb" style="display:none">NUMEN</span>
+        <img src="img/logos/wordmark-blanco.png" alt="Numen Medical Clinic" class="footer__brand-logo">
         <p class="footer__tagline">Medicina estética y wellness premium.<br>Valdemoro, Madrid.</p>
       </div>
       <div>
         <span class="footer__col-title">Clínica</span>
         <nav class="footer__links">
           <a href="tratamientos.html" class="footer__link">Tratamientos</a>
-          <a href="equipo.html"       class="footer__link">Equipo</a>
-          <a href="formaciones.html"  class="footer__link">Formaciones</a>
-          <a href="regala.html"       class="footer__link">Regala Numen</a>
+          <a href="equipo.html" class="footer__link">Equipo</a>
+          <a href="eventos.html" class="footer__link">Eventos</a>
+          <a href="club.html" class="footer__link">Club Numen</a>
+          <a href="formaciones.html" class="footer__link">Formaciones</a>
+          <a href="regala.html" class="footer__link">Regala Numen</a>
         </nav>
       </div>
       <div>
@@ -370,8 +372,10 @@
       <div>
         <span class="footer__col-title">Legal</span>
         <div class="footer__links">
-          <a href="#" class="footer__link">Aviso legal</a>
-          <a href="#" class="footer__link">Privacidad</a>
+          <a href="aviso-legal.html" class="footer__link">Aviso legal</a>
+          <a href="privacidad.html" class="footer__link">Privacidad</a>
+          <a href="cookies.html" class="footer__link">Cookies</a>
+          <button type="button" class="footer__btn" data-cookie-settings>Configurar cookies</button>
         </div>
       </div>
     </div>
@@ -383,21 +387,6 @@
 </footer>
 
 <script src="js/main.js"></script>
-<script>
-  // Nav cambia a light al pasar el hero
-  const navEl = document.getElementById('nav');
-  window.addEventListener('scroll', () => {
-    const heroH = document.querySelector('.gift-hero').offsetHeight;
-    if (window.scrollY > heroH * 0.8) {
-      navEl.classList.remove('nav--dark'); navEl.classList.add('nav--light');
-      navEl.querySelector('.nav__logo img').src = 'img/logos/logo-negro.png';
-      navEl.querySelector('.nav__burger').style.color = '';
-    } else {
-      navEl.classList.add('nav--dark'); navEl.classList.remove('nav--light');
-      navEl.querySelector('.nav__logo img').src = 'img/logos/logo-blanco.png';
-      navEl.querySelector('.nav__burger').style.color = '#fff';
-    }
-  }, { passive: true });
-</script>
+<script src="js/consent.js"></script>
 </body>
 </html>
