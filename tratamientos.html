@@ -2,6 +2,8 @@
 <html lang="es">
 <head>
   <meta charset="UTF-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com; font-src 'self'; connect-src 'self' https://formspree.io https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; frame-src https://www.google.com; form-action 'self' https://formspree.io; base-uri 'self'; object-src 'none'; upgrade-insecure-requests">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Catálogo completo de tratamientos de medicina estética en Numen Medical Clinic, Valdemoro. Rellenos, HIFU, IPL, bienestar y más.">
   <title>Tratamientos — Numen Medical Clinic</title>
@@ -160,7 +162,7 @@
 
 <!-- PAGE HERO -->
 <section class="page-hero">
-  <div class="page-hero__bg" style="background-image:url('img/clinic/sala-nm.jpg')"></div>
+  <div class="page-hero__bg" style="background-image:url('img/espacio/cabina-hornacinas-1200.webp')"></div>
   <div class="container">
     <div class="page-hero__content">
       <span class="label page-hero__label">Numen Medical Clinic</span>
@@ -455,30 +457,6 @@
 
 <script src="js/main.js"></script>
 <script src="js/consent.js"></script>
-<script>
-  // Filtro categorías — scroll suave
-  document.querySelectorAll('.treats-nav__btn').forEach(btn => {
-    btn.addEventListener('click', () => {
-      document.querySelectorAll('.treats-nav__btn').forEach(b => b.classList.remove('active'));
-      btn.classList.add('active');
-      const target = document.getElementById(btn.dataset.target);
-      if (target) {
-        const offset = document.querySelector('.treats-nav').offsetHeight + document.getElementById('nav').offsetHeight;
-        window.scrollTo({ top: target.offsetTop - offset - 16, behavior: 'smooth' });
-      }
-    });
-  });
-
-  // Highlight active category on scroll
-  const catSections = document.querySelectorAll('.cat-section');
-  const navBtns = document.querySelectorAll('.treats-nav__btn');
-  window.addEventListener('scroll', () => {
-    let current = '';
-    catSections.forEach(s => {
-      if (window.scrollY >= s.offsetTop - 180) current = s.id;
-    });
-    navBtns.forEach(b => b.classList.toggle('active', b.dataset.target === current));
-  }, { passive: true });
-</script>
+<script src="js/tratamientos.js"></script>
 </body>
 </html>

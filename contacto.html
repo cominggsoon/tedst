@@ -2,6 +2,8 @@
 <html lang="es">
 <head>
   <meta charset="UTF-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com; font-src 'self'; connect-src 'self' https://formspree.io https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; frame-src https://www.google.com; form-action 'self' https://formspree.io; base-uri 'self'; object-src 'none'; upgrade-insecure-requests">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Pide cita en Numen Medical Clinic, Valdemoro. Primera valoración gratuita. Medicina estética y wellness en Madrid.">
   <title>Contacto & Cita — Numen Medical Clinic</title>
@@ -257,6 +259,7 @@
       <!-- Panel formulario -->
       <div class="booking-panel" id="panel-form">
         <form class="booking-form" action="https://formspree.io/f/maenbjvd" method="POST">
+          <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" class="hp-field">
           <input type="hidden" name="tipo" value="Solicitud de cita">
           <h3>Cuéntanos qué necesitas</h3>
           <div class="form-row">
@@ -297,6 +300,19 @@
 
     </div><!-- /contact-booking -->
   </div><!-- /contact-split -->
+
+  <!-- ASÍ NOS ENCONTRARÁS -->
+  <section class="photo-strip" aria-label="Así es Numen por dentro">
+    <div class="photo-strip__head container">
+      <span class="label">Así nos encontrarás</span>
+      <p class="photo-strip__text">Calle Narváez 6, Valdemoro. Busca el cristal con «A little time for you».</p>
+    </div>
+    <div class="photo-strip__track">
+      <figure class="photo-strip__item"><img src="img/espacio/fachada-1200.webp" srcset="img/espacio/fachada-640.webp 640w, img/espacio/fachada-1200.webp 1200w" sizes="(max-width: 640px) 80vw, 33vw" width="1200" height="1600" loading="lazy" decoding="async" alt="Fachada de Numen Medical Clinic de noche"></figure>
+      <figure class="photo-strip__item"><img src="img/espacio/cabina-entrada-1200.webp" srcset="img/espacio/cabina-entrada-640.webp 640w, img/espacio/cabina-entrada-1200.webp 1200w" sizes="(max-width: 640px) 80vw, 33vw" width="1200" height="1600" loading="lazy" decoding="async" alt="Cabina de tratamiento de Numen"></figure>
+      <figure class="photo-strip__item"><img src="img/espacio/cosmetica-1200.webp" srcset="img/espacio/cosmetica-640.webp 640w, img/espacio/cosmetica-1200.webp 1200w" sizes="(max-width: 640px) 80vw, 33vw" width="1200" height="1600" loading="lazy" decoding="async" alt="Cosmética y lavabo de piedra en Numen"></figure>
+    </div>
+  </section>
 
   <!-- MAPA -->
   <div class="map-section">
@@ -376,6 +392,7 @@
         <h3 class="review__title">Escríbenos directamente</h3>
         <p class="review__text">¿Prefieres contárnoslo a nosotras? Lo leemos todo personalmente.</p>
         <form class="review__form" action="https://formspree.io/f/maenbjvd" method="POST">
+          <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" class="hp-field">
           <input type="hidden" name="tipo" value="Opinión / reseña">
           <div class="review__rate" role="radiogroup" aria-label="Valoración de 1 a 5 estrellas">
             <input type="radio" id="rv5" name="valoracion" value="5"><label for="rv5" title="5 estrellas">★</label>
@@ -445,18 +462,6 @@
 
 <script src="js/main.js"></script>
 <script src="js/consent.js"></script>
-<script>
-  // Tabs reserva
-  const tabs = document.querySelectorAll('.booking-tab');
-  const panels = document.querySelectorAll('.booking-panel');
-  tabs.forEach(tab => {
-    tab.addEventListener('click', () => {
-      tabs.forEach(t => t.classList.remove('active'));
-      panels.forEach(p => p.classList.remove('active'));
-      tab.classList.add('active');
-      document.getElementById('panel-' + tab.dataset.panel).classList.add('active');
-    });
-  });
-</script>
+<script src="js/contacto.js"></script>
 </body>
 </html>

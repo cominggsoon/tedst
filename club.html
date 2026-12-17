@@ -2,6 +2,8 @@
 <html lang="es">
 <head>
   <meta charset="UTF-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com; font-src 'self'; connect-src 'self' https://formspree.io https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; frame-src https://www.google.com; form-action 'self' https://formspree.io; base-uri 'self'; object-src 'none'; upgrade-insecure-requests">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Club Numen — Próximamente. El programa de fidelidad exclusivo de Numen Medical Clinic, Valdemoro.">
   <title>Club Numen — Numen Medical Clinic</title>
@@ -13,16 +15,16 @@
 
   /* Hero fullscreen */
   .club-hero {
-    min-height: 100vh;
+    min-height: 100vh; min-height: 100svh;
     background: var(--black); color: #fff;
     display: flex; flex-direction: column;
     align-items: center; justify-content: center;
-    text-align: center; padding: 2rem;
+    text-align: center; padding: calc(var(--nav-h) + 2.5rem) 1.5rem 3rem;
     position: relative; overflow: hidden;
   }
   .club-hero__bg {
     position: absolute; inset: 0;
-    background-image: url('img/clinic/flores.jpg');
+    background-image: url('img/espacio/ventana-monograma-1200.webp');
     background-size: cover; background-position: center;
     opacity: 0.12;
   }
@@ -188,6 +190,7 @@
     <div class="club-hero__coming">Próximamente</div>
 
     <form class="club-hero__form" action="https://formspree.io/f/maenbjvd" method="POST">
+          <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" class="hp-field">
       <input type="hidden" name="tipo" value="Lista espera Club Numen">
       <input class="club-hero__input" type="email" name="email" placeholder="Tu correo" required>
       <label class="consent-check"><input type="checkbox" name="acepta_privacidad" value="si" required><span>He leído y acepto la <a href="privacidad.html" target="_blank" rel="noopener">Política de Privacidad</a>.</span></label>
@@ -237,6 +240,7 @@
     <p>Déjanos tu correo y te avisamos en cuanto el Club Numen abra sus puertas.</p>
     <form style="display:flex;gap:0.8rem;justify-content:center;flex-wrap:wrap;max-width:380px;margin:0 auto"
           action="https://formspree.io/f/maenbjvd" method="POST">
+          <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" class="hp-field">
       <input type="hidden" name="tipo" value="Lista espera Club Numen (footer)">
       <input style="flex:1;min-width:180px;background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.15);color:#fff;padding:0.9rem 1.2rem;font-size:0.75rem;font-family:inherit;outline:none"
              type="email" name="email" placeholder="Tu correo" required>
