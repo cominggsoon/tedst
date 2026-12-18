@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com; font-src 'self'; connect-src 'self' https://formspree.io https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; frame-src https://www.google.com; form-action 'self' https://formspree.io; base-uri 'self'; object-src 'none'; upgrade-insecure-requests">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Asesoría Skin Care Personalizada en Numen Medical Clinic, Valdemoro. Revisión de tu rutina actual y recomendaciones de productos y activos según tu tipo de piel y objetivos.">
+  <title>Asesoría Skin Care Personalizada — Numen Medical Clinic</title>
+  <link rel="icon" type="image/png" href="img/logos/monograma.png">
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/main.css">
+  <style>
+  /* ── FICHA DE TRATAMIENTO ───────────── */
+  .tx-crumbs { font-size: 0.6rem; letter-spacing: 0.2em; text-transform: uppercase; color: rgba(255,255,255,0.45); margin-bottom: 1rem; }
+  .tx-crumbs a:hover { color: #fff; }
+  .tx { padding: 5rem 0; }
+  .tx__grid { display: grid; grid-template-columns: 0.9fr 1.1fr; gap: 4.5rem; align-items: start; }
+  .tx__img { overflow: hidden; position: sticky; top: calc(var(--nav-h) + 2rem); }
+  .tx__img img { width: 100%; aspect-ratio: 3/4; object-fit: cover; }
+  .tx__lead { font-size: 1rem; line-height: 1.9; color: var(--text); margin: 1rem 0 2.5rem; }
+  .tx__facts { display: grid; grid-template-columns: 1fr 1fr; gap: 1px; background: var(--stone); border: 1px solid var(--stone); margin-bottom: 2.5rem; }
+  .tx__fact { background: var(--white); padding: 1.4rem 1.5rem; }
+  .tx__fact dt { font-size: 0.58rem; letter-spacing: 0.22em; text-transform: uppercase; color: var(--muted); font-weight: 500; margin-bottom: 0.5rem; }
+  .tx__fact dd { font-size: 0.86rem; line-height: 1.6; margin: 0; }
+  .tx__block { margin-bottom: 2.2rem; }
+  .tx__block h2 { font-size: 0.66rem; letter-spacing: 0.22em; text-transform: uppercase; color: var(--wine); font-weight: 500; margin-bottom: 0.7rem; }
+  .tx__block p { font-size: 0.88rem; line-height: 1.9; color: #4a423c; }
+  .tx__note { font-size: 0.72rem; line-height: 1.7; color: var(--muted); border-left: 2px solid var(--wine); padding-left: 1rem; margin-bottom: 2.5rem; }
+  .tx__cta { display: flex; gap: 0.8rem; flex-wrap: wrap; }
+  .tx-more { background: var(--cream); padding: 4.5rem 0; }
+  .tx-more__head { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; flex-wrap: wrap; margin-bottom: 2rem; }
+  .tx-more__list { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: var(--stone); }
+  .tx-more__item { background: var(--white); padding: 1.6rem 1.5rem; transition: background 0.25s; }
+  .tx-more__item:hover { background: var(--cream); }
+  .tx-more__name { font-size: 0.85rem; letter-spacing: 0.04em; margin-bottom: 0.4rem; }
+  .tx-more__desc { font-size: 0.74rem; line-height: 1.7; color: var(--muted); }
+  .tx-more__all { font-size: 0.62rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--wine); text-decoration: underline; text-underline-offset: 3px; }
+  @media (max-width: 900px) {
+    .tx { padding: 3rem 0; }
+    .tx__grid { grid-template-columns: 1fr; gap: 2rem; }
+    .tx__img { position: static; }
+    .tx__img img { aspect-ratio: 4/3; }
+    .tx-more__list { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 480px) {
+    .tx__facts { grid-template-columns: 1fr; }
+    .tx__cta .btn { width: 100%; text-align: center; }
+  }
+  </style>
+</head>
+<body>
+
+<!-- NAV (light) -->
+<header class="nav nav--light" id="nav">
+  <div class="nav__inner">
+    <a href="index.html" class="nav__logo" aria-label="Numen Medical Clinic — inicio">
+      <img class="logo-w" src="img/logos/wordmark-blanco.png" alt="Numen Medical Clinic">
+      <img class="logo-k" src="img/logos/wordmark-negro.png" alt="" aria-hidden="true">
+    </a>
+    <nav class="nav__links">
+      <a href="tratamientos.html" class="nav__link" data-page="tratamientos.html">Tratamientos</a>
+      <a href="equipo.html" class="nav__link" data-page="equipo.html">Equipo</a>
+      <a href="eventos.html" class="nav__link" data-page="eventos.html">Eventos</a>
+      <a href="club.html" class="nav__link" data-page="club.html">Club Numen</a>
+      <a href="formaciones.html" class="nav__link" data-page="formaciones.html">Formaciones</a>
+      <a href="regala.html" class="nav__link" data-page="regala.html">Regala</a>
+      <a href="contacto.html" class="nav__link" data-page="contacto.html">Contacto</a>
+    </nav>
+    <div class="nav__right">
+      <a href="https://www.instagram.com/numen.clinic" target="_blank" rel="noopener" class="nav__ig" aria-label="Instagram">
+        <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+      </a>
+      <a href="contacto.html" class="btn btn--wine nav__cta">Pedir cita</a>
+    </div>
+    <button class="nav__burger" id="nav-burger" aria-label="Menú">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<div class="nav__mobile" id="nav-mobile">
+  <span class="nav__mobile-close" id="nav-mobile-close">✕</span>
+  <a href="tratamientos.html" class="nav__link">Tratamientos</a>
+  <a href="equipo.html" class="nav__link">Equipo</a>
+  <a href="eventos.html" class="nav__link">Eventos</a>
+  <a href="club.html" class="nav__link">Club Numen</a>
+  <a href="formaciones.html" class="nav__link">Formaciones</a>
+  <a href="regala.html" class="nav__link">Regala</a>
+  <a href="contacto.html" class="nav__link">Contacto</a>
+  <a href="contacto.html" class="btn btn--wine">Pedir cita</a>
+</div>
+
+<!-- PAGE HERO -->
+<section class="page-hero">
+  <div class="page-hero__bg" style="background-image:url('img/espacio/cosmetica-1200.webp')"></div>
+  <div class="container">
+    <div class="page-hero__content">
+      <p class="tx-crumbs"><a href="tratamientos.html">Tratamientos</a> · <a href="tratamientos.html#valoracion">Primera valoración</a></p>
+      <h1 class="h-display page-hero__title">Asesoría Skin Care Personalizada</h1>
+      <p class="page-hero__sub">Revisión de tu rutina actual y recomendaciones de productos y activos según tu tipo de piel y objetivos.</p>
+    </div>
+  </div>
+</section>
+
+<main>
+  <section class="tx">
+    <div class="container">
+      <div class="tx__grid">
+        <div class="tx__img reveal">
+          <img src="img/espacio/cosmetica-1200.webp" srcset="img/espacio/cosmetica-640.webp 640w, img/espacio/cosmetica-1200.webp 1200w" sizes="(max-width: 900px) 100vw, 45vw" width="1200" height="1600" fetchpriority="high" decoding="async" alt="Cabina de Numen Medical Clinic">
+        </div>
+        <div class="tx__content">
+          <span class="label">En qué consiste</span>
+          <p class="tx__lead">Revisamos contigo tu rutina actual, analizamos tu tipo de piel y te proponemos los productos y activos que de verdad necesitas. Sales con una rutina clara de mañana y noche, sin productos de más.</p>
+          <dl class="tx__facts">
+            <div class="tx__fact"><dt>Duración</dt><dd>45 minutos</dd></div>
+            <div class="tx__fact"><dt>Sesiones</dt><dd>1 sesión, con revisión opcional al mes</dd></div>
+            <div class="tx__fact"><dt>Resultados</dt><dd>Notarás la piel más equilibrada en 4 a 6 semanas si sigues la rutina.</dd></div>
+            <div class="tx__fact"><dt>Recuperación</dt><dd>Ninguna.</dd></div>
+          </dl>
+          <div class="tx__block">
+            <h2>¿Para quién es?</h2>
+            <p>Quien no sabe qué ponerse en la piel, tiene una rutina que no le funciona o quiere preparar la piel antes de un tratamiento.</p>
+          </div>
+          <p class="tx__note">Los tiempos y el número de sesiones son orientativos. En la primera valoración, que es gratuita, la médico revisa tu caso y te confirma el plan y el presupuesto.</p>
+          <div class="tx__cta">
+            <a href="contacto.html" class="btn btn--wine">Pedir cita</a>
+            <a href="https://wa.me/34746062783?text=Hola,%20me%20gustaría%20información%20sobre%20Asesoría%20Skin%20Care%20Personalizada" target="_blank" rel="noopener" class="btn btn--outline">Preguntar por WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="tx-more">
+    <div class="container">
+      <div class="tx-more__head">
+        <h2 class="h-section">También te puede interesar</h2>
+        <a class="tx-more__all" href="tratamientos.html">Ver todos los tratamientos</a>
+      </div>
+      <div class="tx-more__list">
+        <a class="tx-more__item" href="tratamiento-cosmetologia-online.html"><div class="tx-more__name">Consulta Cosmetología Online</div><div class="tx-more__desc">Asesoramiento dermocosmético en formato online, cómodo y accesible desde donde estés.</div></a>
+        <a class="tx-more__item" href="tratamiento-hidratacion-labios.html"><div class="tx-more__name">Hidratación Labios</div><div class="tx-more__desc">Hidratación profunda con ácido hialurónico de baja densidad para labios suaves y naturales.</div></a>
+        <a class="tx-more__item" href="tratamiento-aumento-labios.html"><div class="tx-more__name">Aumento Labios</div><div class="tx-more__desc">Volumen y definición natural adaptado a tu anatomía facial. Resultado inmediato.</div></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer__inner">
+      <div>
+        <img src="img/logos/wordmark-blanco.png" alt="Numen Medical Clinic" class="footer__brand-logo">
+        <p class="footer__tagline">Medicina estética y wellness premium.<br>Valdemoro, Madrid.</p>
+      </div>
+      <div>
+        <span class="footer__col-title">Clínica</span>
+        <nav class="footer__links">
+          <a href="tratamientos.html" class="footer__link">Tratamientos</a>
+          <a href="equipo.html" class="footer__link">Equipo</a>
+          <a href="eventos.html" class="footer__link">Eventos</a>
+          <a href="club.html" class="footer__link">Club Numen</a>
+          <a href="formaciones.html" class="footer__link">Formaciones</a>
+          <a href="regala.html" class="footer__link">Regala Numen</a>
+        </nav>
+      </div>
+      <div>
+        <span class="footer__col-title">Contacto</span>
+        <div class="footer__links">
+          <a href="contacto.html" class="footer__link">Pedir cita</a>
+          <a href="https://wa.me/34746062783" target="_blank" rel="noopener" class="footer__link">WhatsApp</a>
+          <span class="footer__link">Calle Narváez 6, Valdemoro</span>
+          <a href="https://www.instagram.com/numen.clinic" target="_blank" rel="noopener" class="footer__link">@numen.clinic</a>
+        </div>
+      </div>
+      <div>
+        <span class="footer__col-title">Legal</span>
+        <div class="footer__links">
+          <a href="aviso-legal.html" class="footer__link">Aviso legal</a>
+          <a href="privacidad.html" class="footer__link">Privacidad</a>
+          <a href="cookies.html" class="footer__link">Cookies</a>
+          <button type="button" class="footer__btn" data-cookie-settings>Configurar cookies</button>
+        </div>
+      </div>
+    </div>
+    <div class="footer__news">
+      <div class="footer__news-text">
+        <span class="footer__col-title">Newsletter</span>
+        <p>Novedades, eventos y un tiempo para ti, directamente en tu correo. Sin saturarte.</p>
+      </div>
+      <form class="footer__news-form" action="https://formspree.io/f/maenbjvd" method="POST">
+        <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" class="hp-field">
+        <input type="hidden" name="tipo" value="Alta newsletter">
+        <div class="footer__news-row">
+          <input class="footer__news-input" type="email" name="email" placeholder="Tu correo" required aria-label="Tu correo">
+          <button type="submit" class="btn btn--wine">Suscribirme</button>
+        </div>
+        <label class="consent-check"><input type="checkbox" name="acepta_comunicaciones" value="si" required><span>Acepto recibir la newsletter de Numen y la <a href="privacidad.html" target="_blank" rel="noopener">Política de Privacidad</a>. Puedes darte de baja cuando quieras.</span></label>
+      </form>
+    </div>
+    <div class="footer__bottom">
+      <span class="footer__copy">© 2026 Numen Medical Clinic · Todos los derechos reservados</span>
+      <span class="footer__wine-mark" aria-hidden="true"></span>
+    </div>
+  </div>
+</footer>
+
+<a href="https://wa.me/34746062783" class="wa-float" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35M12.05 21.5h-.01a9.4 9.4 0 0 1-4.8-1.32l-.34-.2-3.57.94.95-3.48-.22-.36a9.4 9.4 0 0 1-1.44-5.01c0-5.2 4.24-9.43 9.44-9.43a9.38 9.38 0 0 1 9.43 9.44c0 5.2-4.24 9.43-9.44 9.43M20.08 3.9A11.3 11.3 0 0 0 12.05.58C5.8.58.7 5.68.7 11.94c0 2 .52 3.95 1.52 5.67L.6 23.5l6.03-1.58a11.33 11.33 0 0 0 5.42 1.38h.01c6.25 0 11.35-5.1 11.35-11.36 0-3.03-1.18-5.89-3.33-8.03"/></svg></a>
+<script src="js/main.js"></script>
+<script src="js/consent.js"></script>
+</body>
+</html>

@@ -29,7 +29,8 @@ const revealObserver = new IntersectionObserver(entries => {
 document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
 
 // ── Active nav link ──
-const currentPage = location.pathname.split('/').pop() || 'index.html';
+let currentPage = location.pathname.split('/').pop() || 'index.html';
+if (currentPage.indexOf('tratamiento-') === 0) currentPage = 'tratamientos.html';
 document.querySelectorAll('.nav__link[data-page]').forEach(link => {
   if (link.dataset.page === currentPage) link.classList.add('active');
 });

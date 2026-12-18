@@ -85,6 +85,8 @@
 
 
   .treat { display:flex; flex-direction:column; }
+  .treat__more { margin-top:auto; padding-top:1.1rem; font-size:.58rem; letter-spacing:.2em; text-transform:uppercase; color:var(--wine); font-weight:500; }
+  a.treat { color: inherit; display: flex; flex-direction: column; }
   .treat__price { margin-top:auto; padding-top:1.1rem; font-family:'Bebas Neue',sans-serif; font-size:1.5rem; letter-spacing:.06em; color:var(--wine); line-height:1; }
   .treat__price small { font-family:'Montserrat',sans-serif; font-size:.5rem; letter-spacing:.2em; text-transform:uppercase; color:var(--muted); margin-right:.35rem; font-weight:500; }
   .prices-note { font-size:.7rem; color:var(--muted); line-height:1.7; padding:1.5rem 0 0; max-width:60ch; }
@@ -191,8 +193,6 @@
 <main style="padding-bottom:0">
   <div class="container">
 
-    <p class="prices-note reveal">Precios orientativos por sesión o zona. El presupuesto definitivo se confirma en la valoración, según tu caso y el producto o dosis necesarios.</p>
-
     <!-- PRIMERA VALORACIÓN -->
     <div class="cat-section" id="valoracion">
       <div class="cat-header reveal">
@@ -203,19 +203,17 @@
         </div>
       </div>
       <div class="treats-grid">
-        <div class="treat treat--featured reveal">
+        <a class="treat treat--featured reveal" href="contacto.html">
           <div class="treat__name">Primera Valoración Médica</div>
           <div class="treat__desc">Consulta personalizada con nuestra médico. Analizamos tu piel, escuchamos tus objetivos y diseñamos un plan a tu medida.</div>
           <span class="treat__tag">Completamente gratuita →</span>
-        </div>
-        <div class="treat reveal d1">
+        </a>
+        <a class="treat reveal d1" href="tratamiento-asesoria-skincare.html">
           <div class="treat__name">Asesoría Skin Care Personalizada</div>
-          <div class="treat__desc">Revisión de tu rutina actual y recomendaciones de productos y activos según tu tipo de piel y objetivos.</div><div class="treat__price"><small>desde</small> 65&nbsp;€</div>
-        </div>
-        <div class="treat reveal d2">
+          <div class="treat__desc">Revisión de tu rutina actual y recomendaciones de productos y activos según tu tipo de piel y objetivos.</div><span class="treat__more">Ver tratamiento →</span></a>
+        <a class="treat reveal d2" href="tratamiento-cosmetologia-online.html">
           <div class="treat__name">Consulta Cosmetología Online</div>
-          <div class="treat__desc">Asesoramiento dermocosmético en formato online, cómodo y accesible desde donde estés.</div><div class="treat__price"><small>desde</small> 100&nbsp;€</div>
-        </div>
+          <div class="treat__desc">Asesoramiento dermocosmético en formato online, cómodo y accesible desde donde estés.</div><span class="treat__more">Ver tratamiento →</span></a>
       </div>
     </div>
 
@@ -229,9 +227,9 @@
         </div>
       </div>
       <div class="treats-grid">
-        <div class="treat reveal"><div class="treat__name">Hidratación Labios</div><div class="treat__desc">Hidratación profunda con ácido hialurónico de baja densidad para labios suaves y naturales.</div><div class="treat__price"><small>desde</small> 360&nbsp;€</div></div>
-        <div class="treat reveal d1"><div class="treat__name">Aumento Labios</div><div class="treat__desc">Volumen y definición natural adaptado a tu anatomía facial. Resultado inmediato.</div><div class="treat__price"><small>desde</small> 360&nbsp;€</div></div>
-        <div class="treat reveal"><div class="treat__name">Labios + Código de Barras</div><div class="treat__desc">Tratamiento combinado para arrugas periorales y definición del contorno labial.</div><div class="treat__price"><small>desde</small> 550&nbsp;€</div></div>
+        <a class="treat reveal" href="tratamiento-hidratacion-labios.html"><div class="treat__name">Hidratación Labios</div><div class="treat__desc">Hidratación profunda con ácido hialurónico de baja densidad para labios suaves y naturales.</div><span class="treat__more">Ver tratamiento →</span></a>
+        <a class="treat reveal d1" href="tratamiento-aumento-labios.html"><div class="treat__name">Aumento Labios</div><div class="treat__desc">Volumen y definición natural adaptado a tu anatomía facial. Resultado inmediato.</div><span class="treat__more">Ver tratamiento →</span></a>
+        <a class="treat reveal" href="tratamiento-labios-codigo-barras.html"><div class="treat__name">Labios + Código de Barras</div><div class="treat__desc">Tratamiento combinado para arrugas periorales y definición del contorno labial.</div><span class="treat__more">Ver tratamiento →</span></a>
       </div>
     </div>
 
@@ -245,14 +243,14 @@
         </div>
       </div>
       <div class="treats-grid">
-        <div class="treat reveal"><div class="treat__name">Pómulos</div><div class="treat__desc">Restauración o realce del volumen malar para un rostro más definido y juvenil.</div><div class="treat__price"><small>desde</small> 350&nbsp;€</div></div>
-        <div class="treat reveal d1"><div class="treat__name">Marioneta</div><div class="treat__desc">Corrección de los surcos de marioneta que aportan un aspecto cansado o triste.</div><div class="treat__price"><small>desde</small> 300&nbsp;€</div></div>
-        <div class="treat reveal d2"><div class="treat__name">Surcos Nasogenianos</div><div class="treat__desc">Relleno de los pliegues nasolabiales para un aspecto más descansado y fresco.</div><div class="treat__price"><small>desde</small> 350&nbsp;€</div></div>
-        <div class="treat reveal"><div class="treat__name">Ojeras con AH</div><div class="treat__desc">Atenuación de ojeras hundidas o coloreadas mediante ácido hialurónico en el valle lacrimal.</div><div class="treat__price"><small>desde</small> 360&nbsp;€</div></div>
-        <div class="treat reveal d1"><div class="treat__name">Fosa Temporal</div><div class="treat__desc">Relleno de la depresión temporal para un rostro más equilibrado y rejuvenecido.</div><div class="treat__price"><small>desde</small> 350&nbsp;€</div></div>
-        <div class="treat reveal d2"><div class="treat__name">Rinomodelación</div><div class="treat__desc">Corrección sin cirugía de irregularidades nasales para una nariz más armónica.</div><div class="treat__price"><small>desde</small> 450&nbsp;€</div></div>
-        <div class="treat reveal"><div class="treat__name">Mentón</div><div class="treat__desc">Proyección y definición del mentón para equilibrar el perfil facial. El volumen se ajusta a cada caso.</div><div class="treat__price"><small>desde</small> 350&nbsp;€</div></div>
-        <div class="treat reveal d2"><div class="treat__name">Mandíbula</div><div class="treat__desc">Definición mandibular para un óvalo facial más marcado. El volumen se ajusta a cada caso.</div><div class="treat__price"><small>desde</small> 650&nbsp;€</div></div>
+        <a class="treat reveal" href="tratamiento-pomulos.html"><div class="treat__name">Pómulos</div><div class="treat__desc">Restauración o realce del volumen malar para un rostro más definido y juvenil.</div><span class="treat__more">Ver tratamiento →</span></a>
+        <a class="treat reveal d1" href="tratamiento-marioneta.html"><div class="treat__name">Marioneta</div><div class="treat__desc">Corrección de los surcos de marioneta que aportan un aspecto cansado o triste.</div><span class="treat__more">Ver tratamiento →</span></a>
+        <a class="treat reveal d2" href="tratamiento-surcos-nasogenianos.html"><div class="treat__name">Surcos Nasogenianos</div><div class="treat__desc">Relleno de los pliegues nasolabiales para un aspecto más descansado y fresco.</div><span class="treat__more">Ver tratamiento →</span></a>
+        <a class="treat reveal" href="tratamiento-ojeras-acido-hialuronico.html"><div class="treat__name">Ojeras con AH</div><div class="treat__desc">Atenuación de ojeras hundidas o coloreadas mediante ácido hialurónico en el valle lacrimal.</div><span class="treat__more">Ver tratamiento →</span></a>
+        <a class="treat reveal d1" href="tratamiento-fosa-temporal.html"><div class="treat__name">Fosa Temporal</div><div class="treat__desc">Relleno de la depresión temporal para un rostro más equilibrado y rejuvenecido.</div><span class="treat__more">Ver tratamiento →</span></a>
+        <a class="treat reveal d2" href="tratamiento-rinomodelacion.html"><div class="treat__name">Rinomodelación</div><div class="treat__desc">Corrección sin cirugía de irregularidades nasales para una nariz más armónica.</div><span class="treat__more">Ver tratamiento →</span></a>
+        <a class="treat reveal" href="tratamiento-menton.html"><div class="treat__name">Mentón</div><div class="treat__desc">Proyección y definición del mentón para equilibrar el perfil facial. El volumen se ajusta a cada caso.</div><span class="treat__more">Ver tratamiento →</span></a>
+        <a class="treat reveal d2" href="tratamiento-mandibula.html"><div class="treat__name">Mandíbula</div><div class="treat__desc">Definición mandibular para un óvalo facial más marcado. El volumen se ajusta a cada caso.</div><span class="treat__more">Ver tratamiento →</span></a>
       </div>
     </div>
 
@@ -266,22 +264,22 @@
         </div>
       </div>
       <div class="treats-grid">
-        <div class="treat reveal"><div class="treat__name">Bioestimulador Facial</div><div class="treat__desc">Estimulación de la producción de colágeno propio para una piel más firme y luminosa.</div><div class="treat__price"><small>desde</small> 450&nbsp;€</div></div>
-        <div class="treat reveal d1"><div class="treat__name">Bioestimulador Cuello</div><div class="treat__desc">Regeneración y firmeza en zona cervical con bioestimuladores dérmicos avanzados.</div><div class="treat__price"><small>desde</small> 450&nbsp;€</div></div>
-        <div class="treat reveal d2"><div class="treat__name">Sculptra</div><div class="treat__desc">Bioestimulador de poli-L-láctico para restaurar volúmenes perdidos de forma gradual y natural.</div><div class="treat__price"><small>desde</small> 400&nbsp;€</div></div>
-        <div class="treat reveal"><div class="treat__name">Hidroxiapatita Cálcica</div><div class="treat__desc">Relleno bioestimulador de larga duración que rellena y estimula colágeno simultáneamente.</div><div class="treat__price"><small>desde</small> 400&nbsp;€</div></div>
-        <div class="treat reveal d1"><div class="treat__name">Profhilo</div><div class="treat__desc">Remodelador tisular con alto contenido en ácido hialurónico para una hidratación profunda y efecto tensor.</div><div class="treat__price"><small>desde</small> 350&nbsp;€</div></div>
-        <div class="treat reveal d2"><div class="treat__name">Skinbooster Croma</div><div class="treat__desc">Hidratación profunda con ácido hialurónico no reticulado para una piel radiante y tersa.</div><div class="treat__price"><small>desde</small> 200&nbsp;€</div></div>
-        <div class="treat reveal"><div class="treat__name">Skinbooster</div><div class="treat__desc">Microinyecciones de ácido hialurónico para una hidratación duradera desde las capas profundas.</div><div class="treat__price"><small>desde</small> 280&nbsp;€</div></div>
-        <div class="treat reveal d1"><div class="treat__name">Exosomas</div><div class="treat__desc">Tecnología de vanguardia con vesículas extracelulares para regeneración celular avanzada.</div><div class="treat__price"><small>desde</small> 220&nbsp;€</div></div>
-        <div class="treat reveal d2"><div class="treat__name">NCTF 135</div><div class="treat__desc">Cóctel de revitalización con más de 50 nutrientes esenciales para una piel nutrida y luminosa.</div><div class="treat__price"><small>desde</small> 180&nbsp;€</div></div>
-        <div class="treat reveal"><div class="treat__name">Vitaminas Faciales Cytocare</div><div class="treat__desc">Revitalización con complejos vitamínicos inyectables para recuperar el tono y la vitalidad.</div><div class="treat__price"><small>desde</small> 160&nbsp;€</div></div>
-        <div class="treat reveal d1"><div class="treat__name">PRP (Plasma Rico en Plaquetas)</div><div class="treat__desc">Regeneración con tu propio plasma para mejorar textura, luminosidad y cicatrices.</div><div class="treat__price"><small>desde</small> 280&nbsp;€</div></div>
-        <div class="treat reveal d2"><div class="treat__name">Polinucleótidos Facial</div><div class="treat__desc">Regeneración tisular profunda con PDRN para mejorar textura, hidratación y elasticidad.</div><div class="treat__price"><small>desde</small> 290&nbsp;€</div></div>
-        <div class="treat reveal"><div class="treat__name">Polinucleótidos Ojera</div><div class="treat__desc">Tratamiento específico para la delicada zona periorbitaria, reduciendo ojeras y mejorando la calidad de la piel.</div><div class="treat__price"><small>desde</small> 250&nbsp;€</div></div>
-        <div class="treat reveal d1"><div class="treat__name">Colágeno Karisma</div><div class="treat__desc">Estimulación del colágeno dérmico con tecnología Karisma para recuperar firmeza y elasticidad.</div><div class="treat__price"><small>desde</small> 280&nbsp;€</div></div>
-        <div class="treat reveal d2"><div class="treat__name">Hilos PDO</div><div class="treat__desc">Hilos de polidioxanona para bioestimulación y mejora de la textura cutánea.</div><div class="treat__price"><small>desde</small> 300&nbsp;€</div></div>
-        <div class="treat reveal"><div class="treat__name">Hilos Tensores</div><div class="treat__desc">Lifting no quirúrgico con hilos para tensar y reposicionar los tejidos flácidos.</div><div class="treat__price"><small>desde</small> 650&nbsp;€</div></div>
+        <a class="treat reveal" href="tratamiento-bioestimulador-facial.html"><div class="treat__name">Bioestimulador Facial</div><div class="treat__desc">Estimulación de la producción de colágeno propio para una piel más firme y luminosa.</div><span class="treat__more">Ver tratamiento →</span></a>
+        <a class="treat reveal d1" href="tratamiento-bioestimulador-cuello.html"><div class="treat__name">Bioestimulador Cuello</div><div class="treat__desc">Regeneración y firmeza en zona cervical con bioestimuladores dérmicos avanzados.</div><span class="treat__more">Ver tratamiento →</span></a>
+        <a class="treat reveal d2" href="tratamiento-sculptra.html"><div class="treat__name">Sculptra</div><div class="treat__desc">Bioestimulador de poli-L-láctico para restaurar volúmenes perdidos de forma gradual y natural.</div><span class="treat__more">Ver tratamiento →</span></a>
+        <a class="treat reveal" href="tratamiento-hidroxiapatita-calcica.html"><div class="treat__name">Hidroxiapatita Cálcica</div><div class="treat__desc">Relleno bioestimulador de larga duración que rellena y estimula colágeno simultáneamente.</div><span class="treat__more">Ver tratamiento →</span></a>
+        <a class="treat reveal d1" href="tratamiento-profhilo.html"><div class="treat__name">Profhilo</div><div class="treat__desc">Remodelador tisular con alto contenido en ácido hialurónico para una hidratación profunda y efecto tensor.</div><span class="treat__more">Ver tratamiento →</span></a>
+        <a class="treat reveal d2" href="tratamiento-skinbooster-croma.html"><div class="treat__name">Skinbooster Croma</div><div class="treat__desc">Hidratación profunda con ácido hialurónico no reticulado para una piel radiante y tersa.</div><span class="treat__more">Ver tratamiento →</span></a>
+        <a class="treat reveal" href="tratamiento-skinbooster.html"><div class="treat__name">Skinbooster</div><div class="treat__desc">Microinyecciones de ácido hialurónico para una hidratación duradera desde las capas profundas.</div><span class="treat__more">Ver tratamiento →</span></a>
+        <a class="treat reveal d1" href="tratamiento-exosomas.html"><div class="treat__name">Exosomas</div><div class="treat__desc">Tecnología de vanguardia con vesículas extracelulares para regeneración celular avanzada.</div><span class="treat__more">Ver tratamiento →</span></a>
+        <a class="treat reveal d2" href="tratamiento-nctf-135.html"><div class="treat__name">NCTF 135</div><div class="treat__desc">Cóctel de revitalización con más de 50 nutrientes esenciales para una piel nutrida y luminosa.</div><span class="treat__more">Ver tratamiento →</span></a>
+        <a class="treat reveal" href="tratamiento-vitaminas-cytocare.html"><div class="treat__name">Vitaminas Faciales Cytocare</div><div class="treat__desc">Revitalización con complejos vitamínicos inyectables para recuperar el tono y la vitalidad.</div><span class="treat__more">Ver tratamiento →</span></a>
+        <a class="treat reveal d1" href="tratamiento-prp.html"><div class="treat__name">PRP (Plasma Rico en Plaquetas)</div><div class="treat__desc">Regeneración con tu propio plasma para mejorar textura, luminosidad y cicatrices.</div><span class="treat__more">Ver tratamiento →</span></a>
+        <a class="treat reveal d2" href="tratamiento-polinucleotidos-facial.html"><div class="treat__name">Polinucleótidos Facial</div><div class="treat__desc">Regeneración tisular profunda con PDRN para mejorar textura, hidratación y elasticidad.</div><span class="treat__more">Ver tratamiento →</span></a>
+        <a class="treat reveal" href="tratamiento-polinucleotidos-ojera.html"><div class="treat__name">Polinucleótidos Ojera</div><div class="treat__desc">Tratamiento específico para la delicada zona periorbitaria, reduciendo ojeras y mejorando la calidad de la piel.</div><span class="treat__more">Ver tratamiento →</span></a>
+        <a class="treat reveal d1" href="tratamiento-colageno-karisma.html"><div class="treat__name">Colágeno Karisma</div><div class="treat__desc">Estimulación del colágeno dérmico con tecnología Karisma para recuperar firmeza y elasticidad.</div><span class="treat__more">Ver tratamiento →</span></a>
+        <a class="treat reveal d2" href="tratamiento-hilos-pdo.html"><div class="treat__name">Hilos PDO</div><div class="treat__desc">Hilos de polidioxanona para bioestimulación y mejora de la textura cutánea.</div><span class="treat__more">Ver tratamiento →</span></a>
+        <a class="treat reveal" href="tratamiento-hilos-tensores.html"><div class="treat__name">Hilos Tensores</div><div class="treat__desc">Lifting no quirúrgico con hilos para tensar y reposicionar los tejidos flácidos.</div><span class="treat__more">Ver tratamiento →</span></a>
       </div>
     </div>
 
@@ -295,18 +293,18 @@
         </div>
       </div>
       <div class="treats-grid">
-        <div class="treat reveal"><div class="treat__name">Peeling BioRePeel</div><div class="treat__desc">Peeling bifásico de nueva generación, sin tiempo de recuperación, para textura uniforme y luminosa.</div><div class="treat__price"><small>desde</small> 150&nbsp;€</div></div>
-        <div class="treat reveal d1"><div class="treat__name">Peeling Mediderma</div><div class="treat__desc">Exfoliación química médica para renovar la piel y mejorar manchas, textura y tono.</div><div class="treat__price"><small>desde</small> 120&nbsp;€</div></div>
-        <div class="treat reveal d2"><div class="treat__name">Peeling Periocular</div><div class="treat__desc">Tratamiento específico para la zona del contorno de ojos, suavizando arrugas finas y manchas.</div><div class="treat__price"><small>desde</small> 90&nbsp;€</div></div>
-        <div class="treat reveal"><div class="treat__name">Cosmelan</div><div class="treat__desc">Tratamiento despigmentante profesional de alta eficacia para manchas hormonales y solares.</div><div class="treat__price"><small>desde</small> 550&nbsp;€</div></div>
-        <div class="treat reveal d1"><div class="treat__name">Dermamelan</div><div class="treat__desc">Sistema avanzado de despigmentación para manchas resistentes, melasma y hiperpigmentación.</div><div class="treat__price"><small>desde</small> 950&nbsp;€</div></div>
-        <div class="treat reveal d2"><div class="treat__name">Acnelan</div><div class="treat__desc">Protocolo especializado para piel acneica: controla el acné activo y mejora cicatrices y marcas.</div><div class="treat__price"><small>desde</small> 300&nbsp;€</div></div>
-        <div class="treat reveal"><div class="treat__name">Microneedling</div><div class="treat__desc">Microagujación controlada para estimular el colágeno, mejorar textura y reducir cicatrices.</div><div class="treat__price"><small>desde</small> 120&nbsp;€</div></div>
-        <div class="treat reveal d1"><div class="treat__name">Mesoterapia Facial</div><div class="treat__desc">Microinyecciones de cócteles activos para nutrición, hidratación y luminosidad.</div><div class="treat__price"><small>desde</small> 150&nbsp;€</div></div>
-        <div class="treat reveal d2"><div class="treat__name">Mesoterapia Periocular</div><div class="treat__desc">Tratamiento específico para el contorno de ojos: ojeras, bolsas y arrugas finas.</div><div class="treat__price"><small>desde</small> 100&nbsp;€</div></div>
-        <div class="treat reveal"><div class="treat__name">Higiene Facial</div><div class="treat__desc">Limpieza profunda profesional con extracción, exfoliación e hidratación adaptada a tu piel.</div><div class="treat__price"><small>desde</small> 75&nbsp;€</div></div>
-        <div class="treat reveal d1"><div class="treat__name">Tratamiento Antiedad</div><div class="treat__desc">Protocolo facial completo centrado en la prevención y corrección de los signos del envejecimiento.</div><div class="treat__price"><small>desde</small> 95&nbsp;€</div></div>
-        <div class="treat reveal d2"><div class="treat__name">Tratamiento Piel Sensible</div><div class="treat__desc">Protocolo calmante y regenerador para pieles reactivas, con rojeces o dermatitis.</div><div class="treat__price"><small>desde</small> 85&nbsp;€</div></div>
+        <a class="treat reveal" href="tratamiento-peeling-biorepeel.html"><div class="treat__name">Peeling BioRePeel</div><div class="treat__desc">Peeling bifásico de nueva generación, sin tiempo de recuperación, para textura uniforme y luminosa.</div><span class="treat__more">Ver tratamiento →</span></a>
+        <a class="treat reveal d1" href="tratamiento-peeling-mediderma.html"><div class="treat__name">Peeling Mediderma</div><div class="treat__desc">Exfoliación química médica para renovar la piel y mejorar manchas, textura y tono.</div><span class="treat__more">Ver tratamiento →</span></a>
+        <a class="treat reveal d2" href="tratamiento-peeling-periocular.html"><div class="treat__name">Peeling Periocular</div><div class="treat__desc">Tratamiento específico para la zona del contorno de ojos, suavizando arrugas finas y manchas.</div><span class="treat__more">Ver tratamiento →</span></a>
+        <a class="treat reveal" href="tratamiento-cosmelan.html"><div class="treat__name">Cosmelan</div><div class="treat__desc">Tratamiento despigmentante profesional de alta eficacia para manchas hormonales y solares.</div><span class="treat__more">Ver tratamiento →</span></a>
+        <a class="treat reveal d1" href="tratamiento-dermamelan.html"><div class="treat__name">Dermamelan</div><div class="treat__desc">Sistema avanzado de despigmentación para manchas resistentes, melasma y hiperpigmentación.</div><span class="treat__more">Ver tratamiento →</span></a>
+        <a class="treat reveal d2" href="tratamiento-acnelan.html"><div class="treat__name">Acnelan</div><div class="treat__desc">Protocolo especializado para piel acneica: controla el acné activo y mejora cicatrices y marcas.</div><span class="treat__more">Ver tratamiento →</span></a>
+        <a class="treat reveal" href="tratamiento-microneedling.html"><div class="treat__name">Microneedling</div><div class="treat__desc">Microagujación controlada para estimular el colágeno, mejorar textura y reducir cicatrices.</div><span class="treat__more">Ver tratamiento →</span></a>
+        <a class="treat reveal d1" href="tratamiento-mesoterapia-facial.html"><div class="treat__name">Mesoterapia Facial</div><div class="treat__desc">Microinyecciones de cócteles activos para nutrición, hidratación y luminosidad.</div><span class="treat__more">Ver tratamiento →</span></a>
+        <a class="treat reveal d2" href="tratamiento-mesoterapia-periocular.html"><div class="treat__name">Mesoterapia Periocular</div><div class="treat__desc">Tratamiento específico para el contorno de ojos: ojeras, bolsas y arrugas finas.</div><span class="treat__more">Ver tratamiento →</span></a>
+        <a class="treat reveal" href="tratamiento-higiene-facial.html"><div class="treat__name">Higiene Facial</div><div class="treat__desc">Limpieza profunda profesional con extracción, exfoliación e hidratación adaptada a tu piel.</div><span class="treat__more">Ver tratamiento →</span></a>
+        <a class="treat reveal d1" href="tratamiento-tratamiento-antiedad.html"><div class="treat__name">Tratamiento Antiedad</div><div class="treat__desc">Protocolo facial completo centrado en la prevención y corrección de los signos del envejecimiento.</div><span class="treat__more">Ver tratamiento →</span></a>
+        <a class="treat reveal d2" href="tratamiento-tratamiento-piel-sensible.html"><div class="treat__name">Tratamiento Piel Sensible</div><div class="treat__desc">Protocolo calmante y regenerador para pieles reactivas, con rojeces o dermatitis.</div><span class="treat__more">Ver tratamiento →</span></a>
       </div>
     </div>
 
@@ -320,18 +318,18 @@
         </div>
       </div>
       <div class="treats-grid">
-        <div class="treat reveal"><div class="treat__name">HIFU Zona Facial Pequeña</div><div class="treat__desc">Ultrasonidos focalizados para tensar y elevar zonas localizadas del rostro.</div><div class="treat__price"><small>desde</small> 180&nbsp;€</div></div>
-        <div class="treat reveal d1"><div class="treat__name">HIFU Cuello y Escote</div><div class="treat__desc">Tensado y rejuvenecimiento del cuello y escote con ultrasonidos de alta intensidad.</div><div class="treat__price"><small>desde</small> 290&nbsp;€</div></div>
-        <div class="treat reveal d2"><div class="treat__name">HIFU Facial Completo</div><div class="treat__desc">Lifting no quirúrgico con HIFU en todo el rostro para un efecto tensor global.</div><div class="treat__price"><small>desde</small> 550&nbsp;€</div></div>
-        <div class="treat reveal"><div class="treat__name">HIFU Pack Facial + Cuello y Escote</div><div class="treat__desc">Tratamiento completo facial y cervical para un resultado lifting integral.</div><div class="treat__price"><small>desde</small> 750&nbsp;€</div></div>
-        <div class="treat reveal d1"><div class="treat__name">HIFU Zona Corporal Pequeña</div><div class="treat__desc">Reafirmación localizada en brazos, rodillas, abdomen u otras zonas pequeñas.</div><div class="treat__price"><small>desde</small> 220&nbsp;€</div></div>
-        <div class="treat reveal d2"><div class="treat__name">HIFU Zona Corporal Grande</div><div class="treat__desc">Tratamiento de reafirmación en zonas amplias como muslos, abdomen o glúteos.</div><div class="treat__price"><small>desde</small> 320&nbsp;€</div></div>
-        <div class="treat reveal"><div class="treat__name">IPL Zona Pequeña</div><div class="treat__desc">Luz pulsada intensa para manchas, rojeces y mejora de la textura en zonas localizadas.</div><div class="treat__price"><small>desde</small> 80&nbsp;€</div></div>
-        <div class="treat reveal d1"><div class="treat__name">IPL Manos</div><div class="treat__desc">Rejuvenecimiento de las manos eliminando manchas solares y mejorando el tono.</div><div class="treat__price"><small>desde</small> 100&nbsp;€</div></div>
-        <div class="treat reveal d2"><div class="treat__name">IPL Cara</div><div class="treat__desc">Fotorejuvenecimiento facial completo para manchas, rosácea y poros dilatados.</div><div class="treat__price"><small>desde</small> 150&nbsp;€</div></div>
-        <div class="treat reveal"><div class="treat__name">IPL Cuello y Escote</div><div class="treat__desc">Fotorejuvenecimiento de cuello y escote para un aspecto uniforme y luminoso.</div><div class="treat__price"><small>desde</small> 150&nbsp;€</div></div>
-        <div class="treat reveal d1"><div class="treat__name">IPL Cara + Cuello + Escote</div><div class="treat__desc">Tratamiento completo de fotorejuvenecimiento de cara, cuello y escote.</div><div class="treat__price"><small>desde</small> 250&nbsp;€</div></div>
-        <div class="treat reveal d2"><div class="treat__name">ProFacial</div><div class="treat__desc">Tratamiento multifunción: hidratación, exfoliación, infusión de activos y estimulación en una sola sesión.</div><div class="treat__price"><small>desde</small> 140&nbsp;€</div></div>
+        <a class="treat reveal" href="tratamiento-hifu.html"><div class="treat__name">HIFU Zona Facial Pequeña</div><div class="treat__desc">Ultrasonidos focalizados para tensar y elevar zonas localizadas del rostro.</div><span class="treat__more">Ver tratamiento →</span></a>
+        <a class="treat reveal d1" href="tratamiento-hifu.html"><div class="treat__name">HIFU Cuello y Escote</div><div class="treat__desc">Tensado y rejuvenecimiento del cuello y escote con ultrasonidos de alta intensidad.</div><span class="treat__more">Ver tratamiento →</span></a>
+        <a class="treat reveal d2" href="tratamiento-hifu.html"><div class="treat__name">HIFU Facial Completo</div><div class="treat__desc">Lifting no quirúrgico con HIFU en todo el rostro para un efecto tensor global.</div><span class="treat__more">Ver tratamiento →</span></a>
+        <a class="treat reveal" href="tratamiento-hifu.html"><div class="treat__name">HIFU Pack Facial + Cuello y Escote</div><div class="treat__desc">Tratamiento completo facial y cervical para un resultado lifting integral.</div><span class="treat__more">Ver tratamiento →</span></a>
+        <a class="treat reveal d1" href="tratamiento-hifu.html"><div class="treat__name">HIFU Zona Corporal Pequeña</div><div class="treat__desc">Reafirmación localizada en brazos, rodillas, abdomen u otras zonas pequeñas.</div><span class="treat__more">Ver tratamiento →</span></a>
+        <a class="treat reveal d2" href="tratamiento-hifu.html"><div class="treat__name">HIFU Zona Corporal Grande</div><div class="treat__desc">Tratamiento de reafirmación en zonas amplias como muslos, abdomen o glúteos.</div><span class="treat__more">Ver tratamiento →</span></a>
+        <a class="treat reveal" href="tratamiento-ipl.html"><div class="treat__name">IPL Zona Pequeña</div><div class="treat__desc">Luz pulsada intensa para manchas, rojeces y mejora de la textura en zonas localizadas.</div><span class="treat__more">Ver tratamiento →</span></a>
+        <a class="treat reveal d1" href="tratamiento-ipl.html"><div class="treat__name">IPL Manos</div><div class="treat__desc">Rejuvenecimiento de las manos eliminando manchas solares y mejorando el tono.</div><span class="treat__more">Ver tratamiento →</span></a>
+        <a class="treat reveal d2" href="tratamiento-ipl.html"><div class="treat__name">IPL Cara</div><div class="treat__desc">Fotorejuvenecimiento facial completo para manchas, rosácea y poros dilatados.</div><span class="treat__more">Ver tratamiento →</span></a>
+        <a class="treat reveal" href="tratamiento-ipl.html"><div class="treat__name">IPL Cuello y Escote</div><div class="treat__desc">Fotorejuvenecimiento de cuello y escote para un aspecto uniforme y luminoso.</div><span class="treat__more">Ver tratamiento →</span></a>
+        <a class="treat reveal d1" href="tratamiento-ipl.html"><div class="treat__name">IPL Cara + Cuello + Escote</div><div class="treat__desc">Tratamiento completo de fotorejuvenecimiento de cara, cuello y escote.</div><span class="treat__more">Ver tratamiento →</span></a>
+        <a class="treat reveal d2" href="tratamiento-profacial.html"><div class="treat__name">ProFacial</div><div class="treat__desc">Tratamiento multifunción: hidratación, exfoliación, infusión de activos y estimulación en una sola sesión.</div><span class="treat__more">Ver tratamiento →</span></a>
       </div>
     </div>
 
@@ -345,10 +343,10 @@
         </div>
       </div>
       <div class="treats-grid">
-        <div class="treat reveal"><div class="treat__name">Presoterapia</div><div class="treat__desc">Drenaje linfático neumático para eliminar retención de líquidos, reducir la celulitis y mejorar la circulación.</div><div class="treat__price"><small>desde</small> 35&nbsp;€</div></div>
-        <div class="treat reveal d1"><div class="treat__name">Maderoterapia</div><div class="treat__desc">Masaje corporal con instrumentos de madera para modelar, drenar y mejorar la textura de la piel.</div><div class="treat__price"><small>desde</small> 65&nbsp;€</div></div>
-        <div class="treat reveal d2"><div class="treat__name">Aumento de Glúteos</div><div class="treat__desc">Relleno con ácido hialurónico de alta densidad para un efecto lifting y volumen natural en glúteos.</div><div class="treat__price"><small>desde</small> 1500&nbsp;€</div></div>
-        <div class="treat reveal"><div class="treat__name">Mesoterapia Corporal</div><div class="treat__desc">Microinyecciones de activos lipolíticos y reafirmantes para zonas localizadas de grasa o celulitis.</div><div class="treat__price"><small>desde</small> 120&nbsp;€</div></div>
+        <a class="treat reveal" href="tratamiento-presoterapia.html"><div class="treat__name">Presoterapia</div><div class="treat__desc">Drenaje linfático neumático para eliminar retención de líquidos, reducir la celulitis y mejorar la circulación.</div><span class="treat__more">Ver tratamiento →</span></a>
+        <a class="treat reveal d1" href="tratamiento-maderoterapia.html"><div class="treat__name">Maderoterapia</div><div class="treat__desc">Masaje corporal con instrumentos de madera para modelar, drenar y mejorar la textura de la piel.</div><span class="treat__more">Ver tratamiento →</span></a>
+        <a class="treat reveal d2" href="tratamiento-aumento-gluteos.html"><div class="treat__name">Aumento de Glúteos</div><div class="treat__desc">Relleno con ácido hialurónico de alta densidad para un efecto lifting y volumen natural en glúteos.</div><span class="treat__more">Ver tratamiento →</span></a>
+        <a class="treat reveal" href="tratamiento-mesoterapia-corporal.html"><div class="treat__name">Mesoterapia Corporal</div><div class="treat__desc">Microinyecciones de activos lipolíticos y reafirmantes para zonas localizadas de grasa o celulitis.</div><span class="treat__more">Ver tratamiento →</span></a>
       </div>
     </div>
 
@@ -362,7 +360,7 @@
         </div>
       </div>
       <div class="treats-grid">
-        <div class="treat reveal d1"><div class="treat__name">Mesoterapia Capilar</div><div class="treat__desc">Microinyecciones de activos anticaída y estimulantes del crecimiento capilar directamente en el cuero cabelludo.</div><div class="treat__price"><small>desde</small> 150&nbsp;€</div></div>
+        <a class="treat reveal d1" href="tratamiento-mesoterapia-capilar.html"><div class="treat__name">Mesoterapia Capilar</div><div class="treat__desc">Microinyecciones de activos anticaída y estimulantes del crecimiento capilar directamente en el cuero cabelludo.</div><span class="treat__more">Ver tratamiento →</span></a>
       </div>
     </div>
 
@@ -372,28 +370,28 @@
         <span class="cat-header__num">08</span>
         <div class="cat-header__info">
           <h2 class="cat-header__title">Bonos</h2>
-          <p class="cat-header__desc">Packs de sesiones para tratamientos que dan mejores resultados con continuidad. Precios con IVA incluido.</p>
+          <p class="cat-header__desc">Packs de sesiones para tratamientos que dan mejores resultados con continuidad.</p>
         </div>
       </div>
       <div class="treats-grid">
-        <div class="treat reveal d0"><div class="treat__name">Bono HIFU Facial Completo</div><div class="treat__desc">3 sesiones</div><div class="treat__price">1.400&nbsp;€</div></div>
-        <div class="treat reveal d1"><div class="treat__name">Bono Skinbooster Croma</div><div class="treat__desc">3 sesiones</div><div class="treat__price">550&nbsp;€</div></div>
-        <div class="treat reveal d2"><div class="treat__name">Bono ProFacial</div><div class="treat__desc">2 sesiones</div><div class="treat__price">260&nbsp;€</div></div>
-        <div class="treat reveal d0"><div class="treat__name">Bono ProFacial</div><div class="treat__desc">3 sesiones</div><div class="treat__price">360&nbsp;€</div></div>
-        <div class="treat reveal d1"><div class="treat__name">Bono Mesoterapia Facial</div><div class="treat__desc">3 sesiones</div><div class="treat__price">380&nbsp;€</div></div>
-        <div class="treat reveal d2"><div class="treat__name">Bono Mesoterapia Periocular</div><div class="treat__desc">3 sesiones</div><div class="treat__price">260&nbsp;€</div></div>
-        <div class="treat reveal d0"><div class="treat__name">Bono Mesoterapia Corporal</div><div class="treat__desc">6 sesiones</div><div class="treat__price">580&nbsp;€</div></div>
-        <div class="treat reveal d1"><div class="treat__name">Bono Mesoterapia Capilar</div><div class="treat__desc">4 sesiones</div><div class="treat__price">510&nbsp;€</div></div>
-        <div class="treat reveal d2"><div class="treat__name">Bono PRP</div><div class="treat__desc">3 sesiones</div><div class="treat__price">710&nbsp;€</div></div>
-        <div class="treat reveal d0"><div class="treat__name">Bono Microneedling</div><div class="treat__desc">3 sesiones</div><div class="treat__price">310&nbsp;€</div></div>
-        <div class="treat reveal d1"><div class="treat__name">Bono Peeling BioRePeel</div><div class="treat__desc">4 sesiones</div><div class="treat__price">510&nbsp;€</div></div>
-        <div class="treat reveal d2"><div class="treat__name">Bono Exosomas</div><div class="treat__desc">3 sesiones</div><div class="treat__price">560&nbsp;€</div></div>
-        <div class="treat reveal d0"><div class="treat__name">Bono Vitaminas Faciales Cytocare</div><div class="treat__desc">2 sesiones</div><div class="treat__price">300&nbsp;€</div></div>
-        <div class="treat reveal d1"><div class="treat__name">Bono Vitaminas Faciales Cytocare</div><div class="treat__desc">3 sesiones</div><div class="treat__price">420&nbsp;€</div></div>
-        <div class="treat reveal d2"><div class="treat__name">Bono NCTF 135</div><div class="treat__desc">3 sesiones</div><div class="treat__price">500&nbsp;€</div></div>
-        <div class="treat reveal d0"><div class="treat__name">Bono Polinucleótidos Facial</div><div class="treat__desc">3 sesiones</div><div class="treat__price">740&nbsp;€</div></div>
-        <div class="treat reveal d1"><div class="treat__name">Bono Polinucleótidos Ojera</div><div class="treat__desc">3 sesiones</div><div class="treat__price">640&nbsp;€</div></div>
-        <div class="treat reveal d2"><div class="treat__name">Bono Presoterapia</div><div class="treat__desc">10 sesiones</div><div class="treat__price">280&nbsp;€</div></div>
+        <div class="treat reveal d0"><div class="treat__name">Bono HIFU Facial Completo</div><div class="treat__desc">3 sesiones</div></div>
+        <div class="treat reveal d1"><div class="treat__name">Bono Skinbooster Croma</div><div class="treat__desc">3 sesiones</div></div>
+        <div class="treat reveal d2"><div class="treat__name">Bono ProFacial</div><div class="treat__desc">2 sesiones</div></div>
+        <div class="treat reveal d0"><div class="treat__name">Bono ProFacial</div><div class="treat__desc">3 sesiones</div></div>
+        <div class="treat reveal d1"><div class="treat__name">Bono Mesoterapia Facial</div><div class="treat__desc">3 sesiones</div></div>
+        <div class="treat reveal d2"><div class="treat__name">Bono Mesoterapia Periocular</div><div class="treat__desc">3 sesiones</div></div>
+        <div class="treat reveal d0"><div class="treat__name">Bono Mesoterapia Corporal</div><div class="treat__desc">6 sesiones</div></div>
+        <div class="treat reveal d1"><div class="treat__name">Bono Mesoterapia Capilar</div><div class="treat__desc">4 sesiones</div></div>
+        <div class="treat reveal d2"><div class="treat__name">Bono PRP</div><div class="treat__desc">3 sesiones</div></div>
+        <div class="treat reveal d0"><div class="treat__name">Bono Microneedling</div><div class="treat__desc">3 sesiones</div></div>
+        <div class="treat reveal d1"><div class="treat__name">Bono Peeling BioRePeel</div><div class="treat__desc">4 sesiones</div></div>
+        <div class="treat reveal d2"><div class="treat__name">Bono Exosomas</div><div class="treat__desc">3 sesiones</div></div>
+        <div class="treat reveal d0"><div class="treat__name">Bono Vitaminas Faciales Cytocare</div><div class="treat__desc">2 sesiones</div></div>
+        <div class="treat reveal d1"><div class="treat__name">Bono Vitaminas Faciales Cytocare</div><div class="treat__desc">3 sesiones</div></div>
+        <div class="treat reveal d2"><div class="treat__name">Bono NCTF 135</div><div class="treat__desc">3 sesiones</div></div>
+        <div class="treat reveal d0"><div class="treat__name">Bono Polinucleótidos Facial</div><div class="treat__desc">3 sesiones</div></div>
+        <div class="treat reveal d1"><div class="treat__name">Bono Polinucleótidos Ojera</div><div class="treat__desc">3 sesiones</div></div>
+        <div class="treat reveal d2"><div class="treat__name">Bono Presoterapia</div><div class="treat__desc">10 sesiones</div></div>
       </div>
     </div>
 
@@ -434,6 +432,7 @@
         <span class="footer__col-title">Contacto</span>
         <div class="footer__links">
           <a href="contacto.html" class="footer__link">Pedir cita</a>
+          <a href="https://wa.me/34746062783" target="_blank" rel="noopener" class="footer__link">WhatsApp</a>
           <span class="footer__link">Calle Narváez 6, Valdemoro</span>
           <a href="https://www.instagram.com/numen.clinic" target="_blank" rel="noopener" class="footer__link">@numen.clinic</a>
         </div>
@@ -448,6 +447,21 @@
         </div>
       </div>
     </div>
+    <div class="footer__news">
+      <div class="footer__news-text">
+        <span class="footer__col-title">Newsletter</span>
+        <p>Novedades, eventos y un tiempo para ti, directamente en tu correo. Sin saturarte.</p>
+      </div>
+      <form class="footer__news-form" action="https://formspree.io/f/maenbjvd" method="POST">
+        <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" class="hp-field">
+        <input type="hidden" name="tipo" value="Alta newsletter">
+        <div class="footer__news-row">
+          <input class="footer__news-input" type="email" name="email" placeholder="Tu correo" required aria-label="Tu correo">
+          <button type="submit" class="btn btn--wine">Suscribirme</button>
+        </div>
+        <label class="consent-check"><input type="checkbox" name="acepta_comunicaciones" value="si" required><span>Acepto recibir la newsletter de Numen y la <a href="privacidad.html" target="_blank" rel="noopener">Política de Privacidad</a>. Puedes darte de baja cuando quieras.</span></label>
+      </form>
+    </div>
     <div class="footer__bottom">
       <span class="footer__copy">© 2026 Numen Medical Clinic · Todos los derechos reservados</span>
       <span class="footer__wine-mark" aria-hidden="true"></span>
@@ -455,6 +469,7 @@
   </div>
 </footer>
 
+<a href="https://wa.me/34746062783" class="wa-float" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35M12.05 21.5h-.01a9.4 9.4 0 0 1-4.8-1.32l-.34-.2-3.57.94.95-3.48-.22-.36a9.4 9.4 0 0 1-1.44-5.01c0-5.2 4.24-9.43 9.44-9.43a9.38 9.38 0 0 1 9.43 9.44c0 5.2-4.24 9.43-9.44 9.43M20.08 3.9A11.3 11.3 0 0 0 12.05.58C5.8.58.7 5.68.7 11.94c0 2 .52 3.95 1.52 5.67L.6 23.5l6.03-1.58a11.33 11.33 0 0 0 5.42 1.38h.01c6.25 0 11.35-5.1 11.35-11.36 0-3.03-1.18-5.89-3.33-8.03"/></svg></a>
 <script src="js/main.js"></script>
 <script src="js/consent.js"></script>
 <script src="js/tratamientos.js"></script>
