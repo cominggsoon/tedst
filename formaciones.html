@@ -32,8 +32,13 @@
     padding: 5rem 0; background: var(--cream);
   }
   .for-who__grid {
-    display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; margin-top: 3rem;
+    display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem; margin-top: 3rem;
   }
+  .for-who__intro { font-size: 0.85rem; line-height: 1.9; color: var(--muted); max-width: 560px; margin-top: 1.2rem; }
+  .for-who__num { font-family: 'Bebas Neue', sans-serif; font-size: 1.6rem; color: var(--wine); display: block; margin-bottom: 1rem; letter-spacing: 0.05em; }
+  .for-who__cta { margin-top: 2.5rem; }
+  @media (max-width: 1024px) { .for-who__grid { grid-template-columns: repeat(2, 1fr); } }
+  @media (max-width: 560px) { .for-who__grid { grid-template-columns: 1fr; gap: 1rem; } .for-who__card { padding: 1.6rem 1.5rem; } .for-who__num { margin-bottom: 0.5rem; } }
   .for-who__card {
     background: var(--white); padding: 2.5rem 2rem;
     border-top: 2px solid var(--wine);
@@ -70,6 +75,9 @@
   }
   .course__cta { flex-shrink: 0; }
 
+  /* Numen Academy */
+  .academy { text-align: center; max-width: 640px; }
+  .academy__text { font-size: 0.85rem; line-height: 1.9; color: rgba(255,255,255,0.55); margin: 1.2rem auto 2rem; }
   /* Próximos eventos */
   .events { padding: 5rem 0; background: var(--black); color: #fff; }
   .events__list { margin-top: 3rem; display: flex; flex-direction: column; gap: 1px; }
@@ -114,6 +122,7 @@
     font-size: 0.75rem; letter-spacing: 0.05em;
     font-family: inherit; outline: none;
   }
+  .form-contact__input option { color: #1a1a1a; }
   .form-contact__input::placeholder { color: rgba(255,255,255,0.4); }
   .form-contact__input:focus { border-color: rgba(255,255,255,0.5); }
 
@@ -181,7 +190,7 @@
     <div class="page-hero__content">
       <span class="label page-hero__label">Numen Training</span>
       <h1 class="h-display page-hero__title">Formaciones</h1>
-      <p class="page-hero__sub">Formaciones para profesionales · One to one · Online próximamente</p>
+      <p class="page-hero__sub">Para profesionales de la salud · One to one · Numen Academy online, muy pronto</p>
     </div>
   </div>
 </section>
@@ -194,7 +203,7 @@
         <span class="label">Numen Training</span>
         <h2 class="h-section">Formación práctica desde la clínica</h2>
         <p>Numen nació también con una vocación formativa. Creemos que compartir el conocimiento eleva a toda la especialidad y, en última instancia, beneficia a los pacientes.</p>
-        <p>Nuestras formaciones están pensadas para profesionales que ya ejercen y quieren incorporar técnicas avanzadas a su práctica, o para quienes quieren perfeccionar lo que ya saben.</p>
+        <p>Nuestras formaciones están pensadas para profesionales de la salud: tanto si estás empezando como si quieres perfeccionar lo que ya haces.</p>
         <div class="divider"></div>
         <a href="#contacto-form" class="btn btn--wine">Solicitar información</a>
       </div>
@@ -208,27 +217,34 @@
 <!-- PARA QUIÉN -->
 <section class="for-who">
   <div class="container">
-    <div class="reveal">
-      <span class="label">¿Para quién?</span>
-      <h2 class="h-section" style="margin-top:0.8rem">Formaciones para profesionales</h2>
+    <div class="for-who__head reveal">
+      <span class="label">Para profesionales de la salud</span>
+      <h2 class="h-section" style="margin-top:0.8rem">Formaciones para profesionales de la salud</h2>
+      <p class="for-who__intro">Te acompañamos desde el principio o en el punto en el que estés. Cuéntanos qué necesitas y te proponemos la formación que mejor encaja contigo.</p>
     </div>
     <div class="for-who__grid">
       <div class="for-who__card reveal">
-        <span class="for-who__icon">⚕️</span>
-        <div class="for-who__title">Médicos generales</div>
-        <p class="for-who__text">Que quieren incorporar la estética como área de actividad, con una base técnica sólida y segura.</p>
+        <span class="for-who__num">01</span>
+        <div class="for-who__title">Piel</div>
+        <p class="for-who__text">Diagnóstico, activos, peelings y protocolos de skincare para tratar la piel con criterio.</p>
       </div>
       <div class="for-who__card reveal d1">
-        <span class="for-who__icon">🔬</span>
-        <div class="for-who__title">Especialistas en formación</div>
-        <p class="for-who__text">Dermólogos, cirujanos o médicos de otras especialidades que quieren ampliar su técnica en estética facial.</p>
+        <span class="for-who__num">02</span>
+        <div class="for-who__title">Rellenos</div>
+        <p class="for-who__text">Anatomía, técnica y seguridad. Full face, labios o zonas concretas, en formato one to one.</p>
       </div>
       <div class="for-who__card reveal d2">
-        <span class="for-who__icon">✦</span>
-        <div class="for-who__title">Profesionales ya activos</div>
-        <p class="for-who__text">Que buscan perfeccionar técnicas concretas, aprender nuevos protocolos o trabajar con productos específicos.</p>
+        <span class="for-who__num">03</span>
+        <div class="for-who__title">Cómo montar tu centro</div>
+        <p class="for-who__text">Lo que hemos aprendido abriendo Numen: espacio, proveedores, protocolos y experiencia del paciente.</p>
+      </div>
+      <div class="for-who__card reveal d3">
+        <span class="for-who__num">04</span>
+        <div class="for-who__title">¿Por dónde empiezo?</div>
+        <p class="for-who__text">Si estás dando tus primeros pasos en estética, te ayudamos a ordenar ideas y elegir tu camino.</p>
       </div>
     </div>
+    <div class="for-who__cta reveal"><a href="#contacto-form" class="btn btn--wine">Consúltanos</a></div>
   </div>
 </section>
 
@@ -310,9 +326,9 @@
         </div>
       </div>
       <div class="course reveal">
-        <div class="course__title">Formación online</div>
+        <div class="course__title">Numen Academy online</div>
         <div class="course__meta">
-          <div class="course__desc">Contenidos teóricos para que puedas formarte desde casa, a tu ritmo. Estamos preparándola.</div>
+          <div class="course__desc">Formación online para que puedas aprender desde casa, a tu ritmo. Muy pronto. Apúntate a la newsletter para enterarte de todo.</div>
           <div class="course__tags">
             <span class="course__tag">Online</span>
           </div>
@@ -326,26 +342,13 @@
   </div>
 </section>
 
-<!-- PRÓXIMOS EVENTOS -->
+<!-- NUMEN ACADEMY -->
 <section class="events">
-  <div class="container">
-    <div class="reveal">
-      <span class="label" style="color:rgba(255,255,255,0.3)">Agenda</span>
-      <h2 class="h-section" style="color:#fff;margin-top:0.8rem">Próximas fechas</h2>
-    </div>
-    <div class="events__list">
-      <div class="event reveal">
-        <div class="event__date">
-          <span class="event__day">—</span>
-          <span class="event__month">Próximamente</span>
-        </div>
-        <div class="event__info">
-          <div class="event__title">Próximas fechas en preparación</div>
-          <div class="event__sub">Contáctanos para ser de los primeros en conocerlas</div>
-        </div>
-        <span class="event__badge event__badge--soon">Próximas fechas</span>
-      </div>
-    </div>
+  <div class="container academy reveal">
+    <span class="label" style="color:rgba(255,255,255,0.35)">Muy pronto</span>
+    <h2 class="h-section" style="color:#fff;margin-top:0.8rem">Numen Academy online</h2>
+    <p class="academy__text">Estamos preparando nuestra plataforma de formación online. Apúntate a la newsletter para estar al tanto del lanzamiento y de las próximas fechas.</p>
+    <a href="#newsletter" class="btn btn--outline-white">Apuntarme a la newsletter</a>
   </div>
 </section>
 
@@ -354,12 +357,21 @@
   <div class="container">
     <span class="label" style="color:rgba(255,255,255,0.3)">¿Te interesa?</span>
     <h2 class="h-section">Solicita información</h2>
-    <p>Deja tu correo y te contamos todo sobre próximas fechas, precios y contenidos.</p>
+    <p>Cuéntanos qué te interesa y te contamos fechas, precios y contenidos.</p>
     <form class="form-contact__form" action="https://formspree.io/f/maenbjvd" method="POST">
           <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" class="hp-field">
       <input type="hidden" name="tipo" value="Consulta formaciones">
       <input class="form-contact__input" type="text" name="nombre" placeholder="Tu nombre" required>
       <input class="form-contact__input" type="email" name="email" placeholder="Tu correo" required>
+      <select class="form-contact__input" name="tema" aria-label="¿Qué te interesa?">
+        <option value="">¿Qué te interesa? (opcional)</option>
+        <option>Piel</option>
+        <option>Rellenos · One to one</option>
+        <option>Cómo montar tu centro</option>
+        <option>¿Por dónde empiezo?</option>
+        <option>Numen Academy online</option>
+        <option>Otra cosa</option>
+      </select>
       <label class="consent-check"><input type="checkbox" name="acepta_privacidad" value="si" required><span>He leído y acepto la <a href="privacidad.html" target="_blank" rel="noopener">Política de Privacidad</a>.</span></label>
 <label class="consent-check"><input type="checkbox" name="acepta_comunicaciones" value="si"><span>Quiero recibir novedades y eventos de Numen por correo electrónico (opcional).</span></label>
 <button type="submit" class="btn btn--outline-white">Solicitar info</button>
@@ -406,7 +418,7 @@
         </div>
       </div>
     </div>
-    <div class="footer__news">
+    <div class="footer__news" id="newsletter">
       <div class="footer__news-text">
         <span class="footer__col-title">Newsletter</span>
         <p>Novedades, eventos y un tiempo para ti, directamente en tu correo. Sin saturarte.</p>
@@ -430,6 +442,7 @@
 
 <a href="https://wa.me/34746062783" class="wa-float" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35M12.05 21.5h-.01a9.4 9.4 0 0 1-4.8-1.32l-.34-.2-3.57.94.95-3.48-.22-.36a9.4 9.4 0 0 1-1.44-5.01c0-5.2 4.24-9.43 9.44-9.43a9.38 9.38 0 0 1 9.43 9.44c0 5.2-4.24 9.43-9.44 9.43M20.08 3.9A11.3 11.3 0 0 0 12.05.58C5.8.58.7 5.68.7 11.94c0 2 .52 3.95 1.52 5.67L.6 23.5l6.03-1.58a11.33 11.33 0 0 0 5.42 1.38h.01c6.25 0 11.35-5.1 11.35-11.36 0-3.03-1.18-5.89-3.33-8.03"/></svg></a>
 <script src="js/main.js"></script>
+<script src="js/forms.js"></script>
 <script src="js/consent.js"></script>
 </body>
 </html>

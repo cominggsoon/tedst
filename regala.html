@@ -64,6 +64,14 @@
   .gift-options__grid {
     display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem;
   }
+  .gift-mini { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; margin-top: 2rem; }
+  .gift-mini__item { display: flex; justify-content: space-between; align-items: center; gap: 1.5rem; border: 1px solid var(--stone); padding: 1.6rem 1.8rem; background: var(--cream); }
+  .gift-mini__name { font-size: 1rem; letter-spacing: 0.05em; margin: 0.4rem 0; }
+  .gift-mini__price { font-family: 'Bebas Neue', sans-serif; font-size: 1.4rem; color: var(--wine); margin-left: 0.4rem; letter-spacing: 0.04em; }
+  .gift-mini__text { font-size: 0.75rem; color: var(--muted); line-height: 1.7; max-width: 38ch; }
+  .gift-mini__item .btn { flex-shrink: 0; }
+  @media (max-width: 900px) { .gift-mini { grid-template-columns: 1fr; gap: 1rem; } }
+  @media (max-width: 480px) { .gift-mini__item { flex-direction: column; align-items: stretch; } .gift-mini__item .btn { text-align: center; } }
   .gift-card {
     border: 1px solid var(--stone);
     display: flex; flex-direction: column;
@@ -115,6 +123,8 @@
   .gift-custom {
     padding: 5rem 0; background: var(--black); color: #fff;
   }
+  .gift-custom__inner > * { min-width: 0; }
+  .gift-custom__field { max-width: 100%; }
   .gift-custom__inner {
     display: grid; grid-template-columns: 1fr 1fr; gap: 5rem; align-items: center;
   }
@@ -154,7 +164,9 @@
   }
   @media (max-width: 768px) {
     .gift-options__grid { grid-template-columns: 1fr; }
-    .gift-custom__inner { grid-template-columns: 1fr; }
+    .gift-custom__inner > * { min-width: 0; }
+  .gift-custom__field { max-width: 100%; }
+  .gift-custom__inner { grid-template-columns: 1fr; }
     .gift-strip { grid-template-columns: 1fr; }
     .gift-strip__img { min-height: 250px; }
     .gift-strip__text { padding: 3rem 2rem; }
@@ -258,7 +270,7 @@
           </div>
         </div>
         <div class="gift-card__bottom">
-          <a href="#solicitar-bono" class="btn btn--outline">Solicitar este bono</a>
+          <a href="#solicitar-bono" data-bono="Bono Bienestar 150€" class="btn btn--outline">Solicitar este bono</a>
         </div>
       </div>
 
@@ -275,7 +287,7 @@
           </div>
         </div>
         <div class="gift-card__bottom">
-          <a href="#solicitar-bono" class="btn">Solicitar este bono</a>
+          <a href="#solicitar-bono" data-bono="Numen Experience 300€" class="btn">Solicitar este bono</a>
         </div>
       </div>
 
@@ -293,10 +305,29 @@
           </div>
         </div>
         <div class="gift-card__bottom">
-          <a href="#solicitar-bono" class="btn btn--outline">Solicitar este bono</a>
+          <a href="#solicitar-bono" data-bono="Bono Lujo 500€" class="btn btn--outline">Solicitar este bono</a>
         </div>
       </div>
 
+    </div>
+
+    <div class="gift-mini">
+      <div class="gift-mini__item reveal">
+        <div>
+          <span class="gift-card__label">Un detalle</span>
+          <div class="gift-mini__name">Bono Detalle <span class="gift-mini__price">75€</span></div>
+          <p class="gift-mini__text">Para regalar una higiene facial o una sesión wellness. Un primer contacto con Numen. 6 meses de validez.</p>
+        </div>
+        <a href="#solicitar-bono" class="btn btn--outline" data-bono="Bono Detalle 75€">Solicitar</a>
+      </div>
+      <div class="gift-mini__item reveal d1">
+        <div>
+          <span class="gift-card__label">Tú decides</span>
+          <div class="gift-mini__name">Bono a tu medida</div>
+          <p class="gift-mini__text">Elige el importe o el tratamiento que quieres regalar y lo preparamos con la misma presentación. 6 meses de validez.</p>
+        </div>
+        <a href="#solicitar-bono" class="btn btn--outline" data-bono="Importe personalizado">Personalizar</a>
+      </div>
     </div>
   </div>
 </section>
@@ -332,12 +363,13 @@
         <input class="gift-custom__field" type="tel" name="telefono" placeholder="Tu teléfono (opcional)">
         <select class="gift-custom__field" name="bono" required style="background:rgba(255,255,255,0.07);color:rgba(255,255,255,0.7)">
           <option value="" disabled selected>¿Qué bono te interesa?</option>
+          <option value="Bono Detalle 75€">Bono Detalle — 75€</option>
           <option value="Bono Bienestar 150€">Bono Bienestar — 150€</option>
           <option value="Numen Experience 300€">Numen Experience — 300€</option>
           <option value="Bono Lujo 500€">Bono Lujo — 500€</option>
-          <option value="Importe personalizado">Importe personalizado</option>
+          <option value="Importe personalizado">Bono a tu medida</option>
         </select>
-        <textarea class="gift-custom__field" name="mensaje" placeholder="¿Algún deseo especial? (opcional)" rows="3"></textarea>
+        <textarea class="gift-custom__field" name="mensaje" placeholder="Si es a tu medida, dinos el importe o el tratamiento. ¿Algún deseo especial? (opcional)" rows="3"></textarea>
         <label class="consent-check"><input type="checkbox" name="acepta_privacidad" value="si" required><span>He leído y acepto la <a href="privacidad.html" target="_blank" rel="noopener">Política de Privacidad</a>.</span></label>
 <button type="submit" class="btn btn--wine">Solicitar bono regalo</button>
 <p class="form-legal"><strong>Responsable:</strong> Numen Medical Clinic (<a href="aviso-legal.html" target="_blank" rel="noopener">datos completos</a>). <strong>Finalidad:</strong> gestionar tu solicitud de bono regalo. <strong>Legitimación:</strong> tu consentimiento. <strong>Destinatarios:</strong> el proveedor que gestiona el envío de formularios. <strong>Derechos:</strong> acceso, rectificación, supresión y otros, como se explica en la <a href="privacidad.html" target="_blank" rel="noopener">Política de Privacidad</a>.</p>
@@ -384,7 +416,7 @@
         </div>
       </div>
     </div>
-    <div class="footer__news">
+    <div class="footer__news" id="newsletter">
       <div class="footer__news-text">
         <span class="footer__col-title">Newsletter</span>
         <p>Novedades, eventos y un tiempo para ti, directamente en tu correo. Sin saturarte.</p>
@@ -408,6 +440,7 @@
 
 <a href="https://wa.me/34746062783" class="wa-float" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35M12.05 21.5h-.01a9.4 9.4 0 0 1-4.8-1.32l-.34-.2-3.57.94.95-3.48-.22-.36a9.4 9.4 0 0 1-1.44-5.01c0-5.2 4.24-9.43 9.44-9.43a9.38 9.38 0 0 1 9.43 9.44c0 5.2-4.24 9.43-9.44 9.43M20.08 3.9A11.3 11.3 0 0 0 12.05.58C5.8.58.7 5.68.7 11.94c0 2 .52 3.95 1.52 5.67L.6 23.5l6.03-1.58a11.33 11.33 0 0 0 5.42 1.38h.01c6.25 0 11.35-5.1 11.35-11.36 0-3.03-1.18-5.89-3.33-8.03"/></svg></a>
 <script src="js/main.js"></script>
+<script src="js/forms.js"></script>
 <script src="js/consent.js"></script>
 </body>
 </html>

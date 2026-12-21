@@ -2,7 +2,7 @@
 <html lang="es">
 <head>
   <meta charset="UTF-8">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com; font-src 'self'; connect-src 'self' https://formspree.io https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; frame-src https://www.google.com; form-action 'self' https://formspree.io; base-uri 'self'; object-src 'none'; upgrade-insecure-requests">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com; font-src 'self'; connect-src 'self' https://formspree.io https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; frame-src https://www.google.com https://www.instagram.com; form-action 'self' https://formspree.io; base-uri 'self'; object-src 'none'; upgrade-insecure-requests">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Numen Medical Clinic — Medicina estética y wellness en Valdemoro, Madrid. Primera valoración gratuita.">
@@ -38,32 +38,53 @@
     object-fit: cover; object-position: center 60%;
     opacity: 0.38;
   }
-  .hero__line {
-    position: absolute; top: 50%; left: 0; right: 0;
-    height: 1px; background: rgba(255,255,255,0.06); z-index: 1;
-  }
   .hero__top { text-align: center; z-index: 2; padding: 0 2rem; max-width: 860px; }
   .hero__pre {
     font-size: 0.58rem; letter-spacing: 0.35em; text-transform: uppercase;
-    opacity: 0.4; margin-bottom: 2.4rem;
+    color: rgba(255,255,255,0.55); margin-bottom: 1.8rem;
+    display: flex; align-items: center; justify-content: center; gap: 1rem;
+  }
+  .hero__pre::before, .hero__pre::after {
+    content: ''; flex: 1; max-width: 60px; min-width: 24px; height: 1px; background: rgba(255,255,255,0.25);
   }
   .hero__logo-img { width: clamp(230px, 32vw, 400px); height: auto; margin: 0 auto; display: block; }
-  .hero__clinic { font-size: 0.6rem; letter-spacing: 0.28em; text-transform: uppercase; opacity: 0.35; margin-top: 0; }
+  .hero__clinic { font-size: clamp(0.55rem, 1.1vw, 0.7rem); letter-spacing: 0.45em; text-transform: uppercase; color: rgba(255,255,255,0.5); margin-top: 0.4rem; }
   .hero__bottom { text-align: center; z-index: 2; padding: 0 2rem; max-width: 680px; }
-  .hero__desc { font-size: clamp(0.82rem, 1.4vw, 0.95rem); line-height: 1.9; opacity: 0.6; margin-bottom: 1rem; }
+  .hero__sep { width: 1px; height: 40px; background: linear-gradient(to bottom, var(--wine-l), transparent); margin: 0 auto 1.5rem; }
+  .hero__desc { font-size: clamp(0.82rem, 1.4vw, 0.95rem); line-height: 1.9; color: rgba(255,255,255,0.65); margin-bottom: 1rem; }
+  .hero__desc--tags { font-size: 0.75rem; letter-spacing: 0.08em; color: rgba(255,255,255,0.42); }
   .hero__cta { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; margin-top: 1.5rem; }
   .hero__scroll {
     position: absolute; bottom: 2rem; left: 50%; transform: translateX(-50%);
     display: flex; flex-direction: column; align-items: center; gap: 0.5rem;
-    font-size: 0.52rem; letter-spacing: 0.25em; text-transform: uppercase; opacity: 0.25; z-index: 2;
+    font-size: 0.52rem; letter-spacing: 0.3em; text-transform: uppercase; z-index: 2;
   }
+  .hero__scroll span { color: rgba(255,255,255,0.35); }
   .hero__scroll-line {
-    width: 1px; height: 40px; background: rgba(255,255,255,0.3);
-    animation: scrollLine 2s ease-in-out infinite;
+    width: 1px; height: 36px; background: linear-gradient(to bottom, rgba(255,255,255,0.4), transparent);
+    animation: scrollPulse 2s ease-in-out infinite;
   }
-  @keyframes scrollLine {
-    0%, 100% { opacity: 0.3; transform: scaleY(1); }
-    50% { opacity: 0.8; transform: scaleY(0.6); }
+
+  /* Animación de carga (como la web original): aparición escalonada */
+  .hero__bg img { animation: heroBg 1.8s var(--ease) both; }
+  .hero__pre       { opacity: 0; animation: fadeUp 1s var(--ease) 0.2s forwards; }
+  .hero__logo-img  { opacity: 0; animation: fadeUp 1.2s var(--ease) 0.4s forwards; }
+  .hero__clinic    { opacity: 0; animation: fadeUp 1s var(--ease) 0.7s forwards; }
+  .hero__sep       { opacity: 0; animation: fadeUp 1s var(--ease) 0.9s forwards; }
+  .hero__desc      { opacity: 0; animation: fadeUp 1s var(--ease) 1.1s forwards; }
+  .hero__desc--tags{ animation-delay: 1.2s; }
+  .hero__cta       { opacity: 0; animation: fadeUp 1s var(--ease) 1.3s forwards; }
+  .hero__scroll    { opacity: 0; animation: fadeIn 1s var(--ease) 2.2s forwards; }
+  @keyframes fadeUp { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: translateY(0); } }
+  @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+  @keyframes heroBg { from { opacity: 0; transform: scale(1.04); } to { opacity: 0.38; transform: scale(1); } }
+  @keyframes scrollPulse { 0%, 100% { opacity: 0.25; } 50% { opacity: 0.7; } }
+  @media (prefers-reduced-motion: reduce) {
+    .hero__bg img, .hero__pre, .hero__logo-img, .hero__clinic, .hero__sep, .hero__desc, .hero__cta, .hero__scroll, .hero__scroll-line {
+      animation: none !important; opacity: 1; transform: none;
+    }
+    .hero__bg img { opacity: 0.38; }
+    .hero__scroll { transform: translateX(-50%); }
   }
 
   /* Strip valoración */
@@ -148,33 +169,38 @@
   .before-after { background: var(--black); color: #fff; }
   .before-after__header { text-align: center; margin-bottom: 3.5rem; }
   .ba-slider-wrap {
-    display: grid; grid-template-columns: repeat(3, 1fr); gap: 2px;
-    background: rgba(255,255,255,0.05);
+    display: grid; grid-template-columns: repeat(2, minmax(0, 460px)); gap: 1.5rem;
+    justify-content: center;
   }
-  .ba-card {
-    position: relative; aspect-ratio: 3/4; overflow: hidden; cursor: pointer;
+  .ba-card { position: relative; margin: 0; aspect-ratio: 3/4; overflow: hidden; background: #111; }
+  .ba-card img { width: 100%; height: 100%; object-fit: cover; transition: transform 1.2s var(--ease); }
+  .ba-card:hover img { transform: scale(1.02); }
+  .ba-tag {
+    position: absolute; z-index: 2; font-size: 0.55rem; letter-spacing: 0.25em; text-transform: uppercase;
+    color: #fff; background: rgba(0,0,0,0.45); padding: 0.45rem 0.8rem; backdrop-filter: blur(4px);
   }
-  .ba-card__placeholder {
-    width: 100%; height: 100%;
-    display: flex; flex-direction: column; align-items: center; justify-content: center;
-    background: rgba(255,255,255,0.03);
-    border: 1px dashed rgba(255,255,255,0.08);
-    gap: 1rem;
-  }
-  .ba-card__placeholder-icon { font-size: 2rem; opacity: 0.15; }
-  .ba-card__placeholder-text { font-size: 0.6rem; letter-spacing: 0.2em; text-transform: uppercase; opacity: 0.2; text-align: center; }
-  .ba-card__img { position: absolute; inset: 0; }
-  .ba-card__img img { width: 100%; height: 100%; object-fit: cover; }
+  .ba-card--v .ba-tag--a { top: 1rem; left: 1rem; }
+  .ba-card--v .ba-tag--b { top: calc(52.8% + 0.8rem); left: 1rem; }
+  .ba-card--h .ba-tag--a { top: 1rem; left: 1rem; }
+  .ba-card--h .ba-tag--b { top: 1rem; left: calc(50% + 1rem); }
   .ba-card__label {
-    position: absolute; bottom: 0; left: 0; right: 0;
-    padding: 1.5rem 1.2rem 1rem;
-    background: linear-gradient(to top, rgba(0,0,0,0.7), transparent);
-    font-size: 0.6rem; letter-spacing: 0.2em; text-transform: uppercase; opacity: 0;
-    transition: opacity 0.3s;
+    position: absolute; bottom: 0; left: 0; right: 0; z-index: 2;
+    padding: 2.5rem 1.2rem 1.1rem;
+    background: linear-gradient(to top, rgba(0,0,0,0.75), transparent);
+    font-size: 0.62rem; letter-spacing: 0.18em; text-transform: uppercase; color: rgba(255,255,255,0.7);
   }
-  .ba-card:hover .ba-card__label { opacity: 1; }
+  .ba-card__label strong { display: block; font-weight: 500; font-size: 0.78rem; color: #fff; margin-bottom: 0.25rem; }
   .before-after__cta { text-align: center; margin-top: 3rem; }
   .before-after__ig-note { font-size: 0.72rem; opacity: 0.3; margin-top: 1rem; }
+
+  /* Instagram */
+  .ig { background: var(--cream); }
+  .ig__header { text-align: center; margin-bottom: 2.5rem; }
+  .ig__frame { max-width: 560px; margin: 0 auto; background: #fff; }
+  .ig .consent-placeholder { background: #fff; }
+  .ig__iframe { display: block; width: 100%; height: 720px; border: 0; }
+  .ig__more { text-align: center; margin-top: 2rem; }
+  @media (max-width: 640px) { .ig__iframe { height: 620px; } }
 
   /* Espacio — galería */
   .space { background: var(--cream); }
@@ -230,15 +256,14 @@
     .about__content { padding: 4rem 2.5rem; }
     .space__grid { grid-template-columns: 1fr 1fr; grid-template-rows: auto; }
     .space-img { grid-column: auto !important; grid-row: auto !important; aspect-ratio: 4/3; }
-    .ba-slider-wrap { grid-template-columns: 1fr 1fr; }
-    .ba-card:last-child { display: none; }
   }
   @media (max-width: 640px) {
     .treats-home__grid { grid-template-columns: 1fr; }
     .hero__cta { flex-direction: column; align-items: center; }
-    .ba-slider-wrap { grid-template-columns: 1fr; }
-    .ba-card { aspect-ratio: 4/3; }
-    .ba-card:last-child { display: block; }
+    .hero__scroll { display: none; }
+    .hero__pre { letter-spacing: 0.28em; gap: 0.7rem; }
+    .hero__pre::before, .hero__pre::after { min-width: 14px; max-width: 28px; }
+    .ba-slider-wrap { grid-template-columns: 1fr; gap: 1rem; }
     .space .container { padding: 0; }
     .space__header, .space__text { padding: 0 1.25rem; }
     .space__grid {
@@ -311,9 +336,10 @@
   </div>
 
   <div class="hero__bottom">
+    <div class="hero__sep" aria-hidden="true"></div>
     <p class="hero__desc">Un espacio donde cuidar de ti es lo más importante.<br>
     Medicina estética y wellness en un mismo lugar, diseñado para ti.</p>
-    <p class="hero__desc" style="font-size:0.75rem;letter-spacing:0.08em;opacity:0.4">
+    <p class="hero__desc hero__desc--tags">
       Salud integral · Bienestar · Cuerpo · Mente · Well-aging
     </p>
     <div class="hero__cta">
@@ -323,8 +349,8 @@
   </div>
 
   <div class="hero__scroll" aria-hidden="true">
-    <div class="hero__scroll-line"></div>
     <span>Descubrir</span>
+    <div class="hero__scroll-line"></div>
   </div>
 </section>
 
@@ -357,7 +383,7 @@
       <p class="about__body reveal d2">
         Numen nace de la convicción de que la medicina estética y el bienestar deben ir de la mano.
         No tratamos síntomas: escuchamos, valoramos y diseñamos un plan personalizado para cada persona.
-        Un equipo médico especializado, tecnología de última generación y un entorno pensado para que
+        Profesionales de la salud especializados, tecnología de última generación y un entorno pensado para que
         te sientas en calma desde el primer momento.
       </p>
       <div style="display:flex;gap:1rem;flex-wrap:wrap" class="reveal d3">
@@ -424,34 +450,43 @@
       </p>
     </div>
     <div class="ba-slider-wrap">
-      <!-- Placeholder 1 — reemplazar con foto real -->
-      <div class="ba-card reveal">
-        <div class="ba-card__placeholder">
-          <span class="ba-card__placeholder-icon">◎</span>
-          <span class="ba-card__placeholder-text">Antes & Después<br>Labios</span>
-        </div>
-      </div>
-      <!-- Placeholder 2 -->
-      <div class="ba-card reveal d1">
-        <div class="ba-card__placeholder">
-          <span class="ba-card__placeholder-icon">◎</span>
-          <span class="ba-card__placeholder-text">Antes & Después<br>Facial</span>
-        </div>
-      </div>
-      <!-- Placeholder 3 -->
-      <div class="ba-card reveal d2">
-        <div class="ba-card__placeholder">
-          <span class="ba-card__placeholder-icon">◎</span>
-          <span class="ba-card__placeholder-text">Antes & Después<br>Rejuvenecimiento</span>
-        </div>
-      </div>
+      <figure class="ba-card ba-card--v reveal">
+        <img src="img/resultados/labios-640.webp" srcset="img/resultados/labios-640.webp 640w, img/resultados/labios-1080.webp 1080w" sizes="(max-width: 640px) 100vw, 460px" width="1080" height="1440" loading="lazy" decoding="async" alt="Antes y después de un tratamiento de labios con ácido hialurónico: arriba antes, abajo después">
+        <span class="ba-tag ba-tag--a">Antes</span><span class="ba-tag ba-tag--b">Después</span>
+        <figcaption class="ba-card__label"><strong>Labios</strong>Ácido hialurónico · Resultado natural</figcaption>
+      </figure>
+      <figure class="ba-card ba-card--h reveal d1">
+        <img src="img/resultados/full-face-640.webp" srcset="img/resultados/full-face-640.webp 640w, img/resultados/full-face-1080.webp 1080w" sizes="(max-width: 640px) 100vw, 460px" width="1080" height="1440" loading="lazy" decoding="async" alt="Antes y después de una armonización facial: a la izquierda antes, a la derecha después">
+        <span class="ba-tag ba-tag--a">Antes</span><span class="ba-tag ba-tag--b">Después</span>
+        <figcaption class="ba-card__label"><strong>Armonización facial</strong>Full face · Proporción y luminosidad</figcaption>
+      </figure>
     </div>
     <div class="before-after__cta reveal">
-      <a href="https://www.instagram.com/numen.clinic" target="_blank" rel="noopener" class="btn btn--outline-white">
-        Ver más en Instagram @numen.clinic
-      </a>
+      <a href="#instagram" class="btn btn--outline-white">Más resultados en Instagram</a>
       <p class="before-after__ig-note">Resultados publicados con consentimiento de los pacientes</p>
     </div>
+  </div>
+</section>
+
+<!-- ════════ INSTAGRAM ════════ -->
+<section class="ig section" id="instagram">
+  <div class="container">
+    <div class="ig__header">
+      <span class="label reveal">Síguenos</span>
+      <h2 class="h-section reveal d1" style="margin-top:0.8rem">@numen.clinic</h2>
+      <div class="divider divider--center reveal d2"></div>
+    </div>
+    <div class="ig__frame reveal">
+      <div class="consent-placeholder">
+        <p>Para ver nuestras publicaciones de Instagram aquí necesitamos tu permiso para cargar contenido de Instagram (Meta), que puede instalar cookies.</p>
+        <div class="consent-placeholder__links">
+          <button type="button" class="btn btn--wine" data-consent-accept-external>Ver publicaciones</button>
+          <a class="btn btn--outline" href="https://www.instagram.com/numen.clinic" target="_blank" rel="noopener">Abrir Instagram</a>
+        </div>
+      </div>
+      <iframe hidden class="ig__iframe" data-consent-src="https://www.instagram.com/numen.clinic/embed/" title="Publicaciones de Instagram de Numen Medical Clinic" loading="lazy" scrolling="no"></iframe>
+    </div>
+    <p class="ig__more reveal"><a href="https://www.instagram.com/numen.clinic" target="_blank" rel="noopener" class="btn btn--outline">Ver más en Instagram</a></p>
   </div>
 </section>
 
@@ -466,7 +501,7 @@
       <div class="space-img reveal"><img src="img/espacio/sala-espera-1200.webp" srcset="img/espacio/sala-espera-640.webp 640w, img/espacio/sala-espera-1200.webp 1200w, img/espacio/sala-espera-1536.webp 1536w" sizes="(max-width: 640px) 85vw, (max-width: 1024px) 50vw, 40vw" width="1200" height="1600" loading="lazy" decoding="async" alt="Sala de espera luminosa"></div>
       <div class="space-img reveal d1"><img src="img/espacio/cabina-completa-1200.webp" srcset="img/espacio/cabina-completa-640.webp 640w, img/espacio/cabina-completa-1200.webp 1200w, img/espacio/cabina-completa-1536.webp 1536w" sizes="(max-width: 640px) 85vw, (max-width: 1024px) 50vw, 40vw" width="1200" height="1600" loading="lazy" decoding="async" alt="Cabina de tratamiento con espejo de arco"></div>
       <div class="space-img reveal d2"><img src="img/espacio/hornacinas-1200.webp" srcset="img/espacio/hornacinas-640.webp 640w, img/espacio/hornacinas-1200.webp 1200w, img/espacio/hornacinas-1536.webp 1536w" sizes="(max-width: 640px) 85vw, (max-width: 1024px) 50vw, 40vw" width="1200" height="1600" loading="lazy" decoding="async" alt="Hornacinas iluminadas con cosmética"></div>
-      <div class="space-img reveal d1"><img src="img/espacio/consulta-1200.webp" srcset="img/espacio/consulta-640.webp 640w, img/espacio/consulta-1200.webp 1200w, img/espacio/consulta-1536.webp 1536w" sizes="(max-width: 640px) 85vw, (max-width: 1024px) 50vw, 40vw" width="1200" height="1600" loading="lazy" decoding="async" alt="Consulta médica"></div>
+      <div class="space-img reveal d1"><img src="img/espacio/consulta-1200.webp" srcset="img/espacio/consulta-640.webp 640w, img/espacio/consulta-1200.webp 1200w, img/espacio/consulta-1536.webp 1536w" sizes="(max-width: 640px) 85vw, (max-width: 1024px) 50vw, 40vw" width="1200" height="1600" loading="lazy" decoding="async" alt="Consulta de Numen Medical Clinic"></div>
       <div class="space-img reveal d2"><img src="img/espacio/espejo-flores-1200.webp" srcset="img/espacio/espejo-flores-640.webp 640w, img/espacio/espejo-flores-1200.webp 1200w, img/espacio/espejo-flores-1536.webp 1536w" sizes="(max-width: 640px) 85vw, (max-width: 1024px) 50vw, 40vw" width="1200" height="1600" loading="lazy" decoding="async" alt="Espejo y flores en la cabina"></div>
       <div class="space-img reveal d3"><img src="img/espacio/cafe-1200.webp" srcset="img/espacio/cafe-640.webp 640w, img/espacio/cafe-1200.webp 1200w, img/espacio/cafe-1536.webp 1536w" sizes="(max-width: 640px) 85vw, (max-width: 1024px) 50vw, 40vw" width="1200" height="1600" loading="lazy" decoding="async" alt="Café de bienvenida Numen"></div>
     </div>
@@ -594,7 +629,7 @@
         </div>
       </div>
     </div>
-    <div class="footer__news">
+    <div class="footer__news" id="newsletter">
       <div class="footer__news-text">
         <span class="footer__col-title">Newsletter</span>
         <p>Novedades, eventos y un tiempo para ti, directamente en tu correo. Sin saturarte.</p>
@@ -618,6 +653,7 @@
 
 <a href="https://wa.me/34746062783" class="wa-float" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35M12.05 21.5h-.01a9.4 9.4 0 0 1-4.8-1.32l-.34-.2-3.57.94.95-3.48-.22-.36a9.4 9.4 0 0 1-1.44-5.01c0-5.2 4.24-9.43 9.44-9.43a9.38 9.38 0 0 1 9.43 9.44c0 5.2-4.24 9.43-9.44 9.43M20.08 3.9A11.3 11.3 0 0 0 12.05.58C5.8.58.7 5.68.7 11.94c0 2 .52 3.95 1.52 5.67L.6 23.5l6.03-1.58a11.33 11.33 0 0 0 5.42 1.38h.01c6.25 0 11.35-5.1 11.35-11.36 0-3.03-1.18-5.89-3.33-8.03"/></svg></a>
 <script src="js/main.js"></script>
+<script src="js/forms.js"></script>
 <script src="js/consent.js"></script>
 </body>
 </html>

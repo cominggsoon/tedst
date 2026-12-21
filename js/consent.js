@@ -74,7 +74,7 @@
       '<div class="cc__box" role="dialog" aria-modal="false" aria-labelledby="cc-title" tabindex="-1">' +
         '<div class="cc__main">' +
           '<h2 class="cc__title" id="cc-title">Tu privacidad</h2>' +
-          '<p class="cc__text">Usamos cookies propias y de terceros para que la web funcione y, si nos lo permites, para medir cómo se usa y mostrar mapas. ' +
+          '<p class="cc__text">Usamos cookies propias y de terceros para que la web funcione y, si nos lo permites, para medir cómo se usa y mostrar mapas y publicaciones de Instagram. ' +
           'Puedes aceptarlas, rechazarlas o elegir cuáles. Más información en la <a href="cookies.html">Política de Cookies</a>.</p>' +
           '<div class="cc__actions">' +
             '<button type="button" class="cc__btn" data-cc="reject">Rechazar</button>' +
@@ -86,7 +86,7 @@
           '<h2 class="cc__title">Configurar cookies</h2>' +
           '<label class="cc__row"><span><strong>Necesarias</strong><em>Imprescindibles para recordar tu decisión. Siempre activas.</em></span><input type="checkbox" checked disabled></label>' +
           '<label class="cc__row"><span><strong>Analítica</strong><em>Google Analytics: nos ayuda a saber qué páginas se visitan. Datos agregados.</em></span><input type="checkbox" id="cc-an"></label>' +
-          '<label class="cc__row"><span><strong>Contenido externo</strong><em>Mapa de Google Maps en la página de contacto.</em></span><input type="checkbox" id="cc-ex"></label>' +
+          '<label class="cc__row"><span><strong>Contenido externo</strong><em>Mapa de Google Maps (contacto) y publicaciones de Instagram (inicio).</em></span><input type="checkbox" id="cc-ex"></label>' +
           '<div class="cc__actions">' +
             '<button type="button" class="cc__btn" data-cc="save">Guardar selección</button>' +
             '<button type="button" class="cc__btn" data-cc="back">Volver</button>' +

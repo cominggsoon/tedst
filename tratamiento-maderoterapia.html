@@ -24,6 +24,15 @@
   .tx__fact { background: var(--white); padding: 1.4rem 1.5rem; }
   .tx__fact dt { font-size: 0.58rem; letter-spacing: 0.22em; text-transform: uppercase; color: var(--muted); font-weight: 500; margin-bottom: 0.5rem; }
   .tx__fact dd { font-size: 0.86rem; line-height: 1.6; margin: 0; }
+  .tx__price { border: 1px solid var(--stone); background: var(--cream); padding: 1.4rem 1.5rem; margin: -0.5rem 0 2rem; }
+  .tx__price-main { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; }
+  .tx__price-label { font-size: 0.58rem; letter-spacing: 0.22em; text-transform: uppercase; color: var(--muted); font-weight: 500; }
+  .tx__price-val { font-family: 'Bebas Neue', sans-serif; font-size: 2rem; letter-spacing: 0.05em; color: var(--wine); line-height: 1; }
+  .tx__price-val small { font-family: 'Montserrat', sans-serif; font-size: 0.55rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--muted); margin-right: 0.3rem; }
+  .tx__price-list { list-style: none; margin: 1rem 0 0; padding: 0; border-top: 1px solid var(--stone); }
+  .tx__price-list li { display: flex; justify-content: space-between; gap: 1rem; font-size: 0.8rem; padding: 0.55rem 0; border-bottom: 1px solid var(--stone); }
+  .tx__price-list li span:last-child { color: var(--wine); white-space: nowrap; }
+  .tx__price-note { font-size: 0.66rem; color: var(--muted); line-height: 1.6; margin-top: 0.8rem; }
   .tx__block { margin-bottom: 2.2rem; }
   .tx__block h2 { font-size: 0.66rem; letter-spacing: 0.22em; text-transform: uppercase; color: var(--wine); font-weight: 500; margin-bottom: 0.7rem; }
   .tx__block p { font-size: 0.88rem; line-height: 1.9; color: #4a423c; }
@@ -114,6 +123,11 @@
         <div class="tx__content">
           <span class="label">En qué consiste</span>
           <p class="tx__lead">Masaje con utensilios de madera que moldea la silueta, activa la circulación y mejora el aspecto de la celulitis.</p>
+          <div class="tx__price">
+            <div class="tx__price-main"><span class="tx__price-label">Precio</span><span class="tx__price-val"><small>desde</small> 65&nbsp;€</span></div>
+            
+            <p class="tx__price-note">Precio orientativo. El presupuesto final se confirma en tu primera valoración, que es gratuita.</p>
+          </div>
           <dl class="tx__facts">
             <div class="tx__fact"><dt>Duración</dt><dd>60 minutos</dd></div>
             <div class="tx__fact"><dt>Sesiones</dt><dd>8 a 10 sesiones, 1 a 2 por semana</dd></div>
@@ -124,7 +138,7 @@
             <h2>¿Para quién es?</h2>
             <p>Celulitis, retención de líquidos y piel con poca firmeza.</p>
           </div>
-          <p class="tx__note">Los tiempos y el número de sesiones son orientativos. En la primera valoración, que es gratuita, la médico revisa tu caso y te confirma el plan y el presupuesto.</p>
+          <p class="tx__note">Los tiempos y el número de sesiones son orientativos. En la primera valoración, que es gratuita, revisamos tu caso y te confirmamos el plan y el presupuesto.</p>
           <div class="tx__cta">
             <a href="contacto.html" class="btn btn--wine">Pedir cita</a>
             <a href="https://wa.me/34746062783?text=Hola,%20me%20gustaría%20información%20sobre%20Maderoterapia" target="_blank" rel="noopener" class="btn btn--outline">Preguntar por WhatsApp</a>
@@ -186,7 +200,7 @@
         </div>
       </div>
     </div>
-    <div class="footer__news">
+    <div class="footer__news" id="newsletter">
       <div class="footer__news-text">
         <span class="footer__col-title">Newsletter</span>
         <p>Novedades, eventos y un tiempo para ti, directamente en tu correo. Sin saturarte.</p>
@@ -210,6 +224,7 @@
 
 <a href="https://wa.me/34746062783" class="wa-float" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35M12.05 21.5h-.01a9.4 9.4 0 0 1-4.8-1.32l-.34-.2-3.57.94.95-3.48-.22-.36a9.4 9.4 0 0 1-1.44-5.01c0-5.2 4.24-9.43 9.44-9.43a9.38 9.38 0 0 1 9.43 9.44c0 5.2-4.24 9.43-9.44 9.43M20.08 3.9A11.3 11.3 0 0 0 12.05.58C5.8.58.7 5.68.7 11.94c0 2 .52 3.95 1.52 5.67L.6 23.5l6.03-1.58a11.33 11.33 0 0 0 5.42 1.38h.01c6.25 0 11.35-5.1 11.35-11.36 0-3.03-1.18-5.89-3.33-8.03"/></svg></a>
 <script src="js/main.js"></script>
+<script src="js/forms.js"></script>
 <script src="js/consent.js"></script>
 </body>
 </html>
