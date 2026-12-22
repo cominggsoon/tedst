@@ -70,6 +70,8 @@
   .gift-mini__price { font-family: 'Bebas Neue', sans-serif; font-size: 1.4rem; color: var(--wine); margin-left: 0.4rem; letter-spacing: 0.04em; }
   .gift-mini__text { font-size: 0.75rem; color: var(--muted); line-height: 1.7; max-width: 38ch; }
   .gift-mini__item .btn { flex-shrink: 0; }
+  .gift-mini__note { font-size: 0.66rem; color: var(--wine); line-height: 1.6; margin-top: 0.6rem; max-width: 42ch; }
+  .gift-options__note { text-align: center; font-size: 0.7rem; color: var(--muted); line-height: 1.7; margin: 2rem auto 0; max-width: 60ch; }
   @media (max-width: 900px) { .gift-mini { grid-template-columns: 1fr; gap: 1rem; } }
   @media (max-width: 480px) { .gift-mini__item { flex-direction: column; align-items: stretch; } .gift-mini__item .btn { text-align: center; } }
   .gift-card {
@@ -317,6 +319,7 @@
           <span class="gift-card__label">Un detalle</span>
           <div class="gift-mini__name">Bono Detalle <span class="gift-mini__price">75€</span></div>
           <p class="gift-mini__text">Para regalar una higiene facial o una sesión wellness. Un primer contacto con Numen. 6 meses de validez.</p>
+          <p class="gift-mini__note">Si el tratamiento elegido cuesta más, se descuenta el importe del bono y se abona la diferencia en la clínica.</p>
         </div>
         <a href="#solicitar-bono" class="btn btn--outline" data-bono="Bono Detalle 75€">Solicitar</a>
       </div>
@@ -329,6 +332,7 @@
         <a href="#solicitar-bono" class="btn btn--outline" data-bono="Importe personalizado">Personalizar</a>
       </div>
     </div>
+    <p class="gift-options__note reveal">Todos los bonos se descuentan del precio del tratamiento. Si el tratamiento cuesta más que el bono, solo se abona la diferencia.</p>
   </div>
 </section>
 
